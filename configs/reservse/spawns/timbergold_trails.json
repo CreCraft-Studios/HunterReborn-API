@@ -1,0 +1,449 @@
+{
+    "populations": [
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgO-e55oJDA",
+      "index": 996,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 8,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "dog_labrador_retriever",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "dog_german_pointer",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": -1
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgIDW8Z4KDA",
+      "index": 998,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 8,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "dog_labrador_retriever",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "dog_bluetick_coonhound",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": -1
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchELEgpQb3B1bGF0aW9uGJFODA",
+      "index": 999,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 8,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "dog_labrador_retriever",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "dog_labrador_retriever",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": -1
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgOD9x5MKDA",
+      "index": 1001,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 26,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 27,
+          "enabled": 1,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        },
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 5,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 1,
+          "enabled": 1,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        },
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 3,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 2,
+          "enabled": 1,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "rocky_mountain_elk",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 60,
+        "max_females_in_group": 5,
+        "males": 25,
+        "min_group_size": 2,
+        "max_males_in_group": 2,
+        "radius": 30,
+        "average_group_size": 4,
+        "max_group_size": 6
+      },
+      "animal": "rocky_mountain_elk",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgIL8r5cKDA",
+      "index": 1002,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 28,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 24,
+          "enabled": 1,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "mule_deer",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 1,
+        "females": 37,
+        "max_females_in_group": 6,
+        "males": 29,
+        "min_group_size": 3,
+        "max_males_in_group": 5,
+        "radius": 30,
+        "average_group_size": 4,
+        "max_group_size": 6
+      },
+      "animal": "mule_deer",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgILE8tcLDA",
+      "index": 1003,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 14,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 25,
+          "enabled": 1,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "bighorn_sheep",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 66,
+        "max_females_in_group": 5,
+        "males": 25,
+        "min_group_size": 2,
+        "max_males_in_group": 5,
+        "radius": 30,
+        "average_group_size": 3,
+        "max_group_size": 5
+      },
+      "animal": "bighorn_sheep",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgILElMYKDA",
+      "index": 1004,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 0,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 0,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "ptarmigan_white_tailed",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 58,
+        "max_females_in_group": 10,
+        "males": 55,
+        "min_group_size": 5,
+        "max_males_in_group": 10,
+        "radius": 15,
+        "average_group_size": 8,
+        "max_group_size": 12
+      },
+      "animal": "ptarmigan_white_tailed",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgIKEzbMKDA",
+      "index": 1008,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 29,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 19,
+          "enabled": 1,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "grizzly_bear",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "grizzly_bear",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgOD99owKDA",
+      "index": 1009,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 4,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 7,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "wolf",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 24,
+        "max_females_in_group": 7,
+        "males": 14,
+        "min_group_size": 4,
+        "max_males_in_group": 4,
+        "radius": 15,
+        "average_group_size": 5,
+        "max_group_size": 6
+      },
+      "animal": "wolf",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgICIzZIKDA",
+      "index": 1010,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 5,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 11,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "wolf",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 27,
+        "max_females_in_group": 7,
+        "males": 13,
+        "min_group_size": 4,
+        "max_males_in_group": 4,
+        "radius": 15,
+        "average_group_size": 5,
+        "max_group_size": 6
+      },
+      "animal": "wolf",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAoMPS-5cKDA",
+      "index": 1013,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 11,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 9,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "puma",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 1,
+        "max_females_in_group": 1,
+        "males": 1,
+        "min_group_size": 1,
+        "max_males_in_group": 1,
+        "radius": 20,
+        "average_group_size": 1,
+        "max_group_size": 1
+      },
+      "animal": "puma",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 11
+    }
+  ]
+}

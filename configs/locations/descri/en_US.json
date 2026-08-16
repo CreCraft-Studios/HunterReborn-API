@@ -1,0 +1,739 @@
+{
+    "locations_descr": [
+    {
+      "description": "Tucked into a bay at the north end of Whitehart Island, The Causeway used to be the entry lodge for all hunters coming into the Evergreen Hunting Reserve. Although Logger's Point has now take over as the main landing site this is still one of the best areas to experience the thrill of stalking Roosevelt Elk.<br/><br/><b>Common Prey</b><br/>Roosevelt Elk, Blacktail, Turkey, Coyote<br/><br/><b>Ranges</b><br/>Single Rise Clay Shooting,  Pistol.",
+      "id": 0,
+      "name": "The Causeway"
+    },
+    {
+      "description": "Nestled on the rocks at the southern tip of Whitehart Island, South Cliff Lodge caters for every level of hunter, from rookie to pro. Recent geological events have created conditions very beneficial to Whitetail Deer leading to a surge in the population.<br/><br/><b>Common Prey</b><br/>Whitetail, Roosevelt Elk, Coyote, Bobcat.<br/><br/><b>Ranges</b><br/>Rifle.",
+      "id": 1,
+      "name": "South Cliff Lodge"
+    },
+    {
+      "description": null,
+      "id": 2,
+      "name": "Campsite"
+    },
+    {
+      "description": null,
+      "id": 3,
+      "name": "Awi'Usdi's Stones"
+    },
+    {
+      "description": null,
+      "id": 4,
+      "name": "Tower 1"
+    },
+    {
+      "description": null,
+      "id": 5,
+      "name": "Tower 2"
+    },
+    {
+      "description": null,
+      "id": 6,
+      "name": "Tower 3"
+    },
+    {
+      "description": null,
+      "id": 7,
+      "name": "Tower 4"
+    },
+    {
+      "description": null,
+      "id": 8,
+      "name": "Tower 5"
+    },
+    {
+      "description": null,
+      "id": 9,
+      "name": "Tower 6"
+    },
+    {
+      "description": null,
+      "id": 10,
+      "name": "Tower 7"
+    },
+    {
+      "description": null,
+      "id": 11,
+      "name": "Tower 8"
+    },
+    {
+      "description": null,
+      "id": 12,
+      "name": "Tower 9"
+    },
+    {
+      "description": null,
+      "id": 13,
+      "name": "Tower 10"
+    },
+    {
+      "description": null,
+      "id": 14,
+      "name": "Tower 11"
+    },
+    {
+      "description": null,
+      "id": 15,
+      "name": "Tower 12"
+    },
+    {
+      "description": null,
+      "id": 16,
+      "name": "Tower 13"
+    },
+    {
+      "description": null,
+      "id": 17,
+      "name": "Tower 14"
+    },
+    {
+      "description": null,
+      "id": 18,
+      "name": "Tower 15"
+    },
+    {
+      "description": null,
+      "id": 19,
+      "name": "Tower 16"
+    },
+    {
+      "description": null,
+      "id": 20,
+      "name": "Tower 17"
+    },
+    {
+      "description": null,
+      "id": 21,
+      "name": "Tower 18"
+    },
+    {
+      "description": null,
+      "id": 22,
+      "name": "Tower 19"
+    },
+    {
+      "description": "The Logger's Point field lodge is the new entry point for all hunters coming into the Evergreen Hunting Reserve. Mule Deer is the main attraction but there are also many other interesting prey in the fields including Pheasant and a large population of Feral Hogs that have been attracted by recent logging activity.<br/><br/><b>Common Prey</b><br/>Mule Deer, Pheasant, Feral Hog, Coyote, Whitetail, Cottontail Rabbit, Bobcat.<br/><br/><b>Ranges</b><br/>Double Rise Clay Shooting, Rifle.",
+      "id": 100,
+      "name": "Field Lodge"
+    },
+    {
+      "description": "Start your hunt from the narrow passage connecting the Logger's Point peninsula to the other reserves on the large Evergreen island. The area features a denser vegetation combined with the hilly landscape and open fields.<br/><br/><b>Common Prey</b><br/>Mule Deer, Pheasant, Feral Hog, Coyote, Bobcat.<br/><br/><b>Ranges</b><br/>Bow.",
+      "id": 101,
+      "name": "Border Lodge"
+    },
+    {
+      "description": null,
+      "id": 102,
+      "name": "Inland Campsite"
+    },
+    {
+      "description": null,
+      "id": 103,
+      "name": "Campsite"
+    },
+    {
+      "description": null,
+      "id": 104,
+      "name": "Tower 1"
+    },
+    {
+      "description": null,
+      "id": 105,
+      "name": "Tower 2"
+    },
+    {
+      "description": null,
+      "id": 106,
+      "name": "Tower 3"
+    },
+    {
+      "description": "Start your hunt from the Highland Lodge and enjoy some of the best views in the Evergreen Hunting Reserve. Elk and Turkey can be found uphill while Feral Hog and Whitetail roam the fields below.<br/><br/><b>Common Prey</b><br/>Roosevelt Elk, Feral Hog, Turkey, Whitetail, Black Bear, Cottontail Rabbit, Bobcat.",
+      "id": 200,
+      "name": "Highland Lodge"
+    },
+    {
+      "description": "The Homestead Lodge is a converted old farm surrounded by abandoned fields and small patches of birch. Old buildings and improvised towers provide excellent ambush opportunities for agile hunters.<br/><br/><b>Common Prey</b><br/>Feral Hog, Turkey, Whitetail, Black Bear, Cottontail Rabbit, Bobcat.",
+      "id": 201,
+      "name": "Homestead Lodge"
+    },
+    {
+      "description": null,
+      "id": 202,
+      "name": "Sergeant's Rest Campsite"
+    },
+    {
+      "description": null,
+      "id": 203,
+      "name": "Fort David"
+    },
+    {
+      "description": null,
+      "id": 204,
+      "name": "Tower 1"
+    },
+    {
+      "description": null,
+      "id": 205,
+      "name": "Tower 2"
+    },
+    {
+      "description": null,
+      "id": 206,
+      "name": "Tower 3"
+    },
+    {
+      "description": null,
+      "id": 207,
+      "name": "Tower 4"
+    },
+    {
+      "description": null,
+      "id": 208,
+      "name": "Tower 5"
+    },
+    {
+      "description": null,
+      "id": 209,
+      "name": "Tower 6"
+    },
+    {
+      "description": null,
+      "id": 210,
+      "name": "Tower 7"
+    },
+    {
+      "description": null,
+      "id": 211,
+      "name": "Tower 8"
+    },
+    {
+      "description": null,
+      "id": 212,
+      "name": "Tower 9"
+    },
+    {
+      "description": null,
+      "id": 213,
+      "name": "Tower 10"
+    },
+    {
+      "description": null,
+      "id": 214,
+      "name": "Tower 11"
+    },
+    {
+      "description": "Explore Redfeather Falls by starting out at Trapper's Rest Lodge, conveniently located near the southwest coastline. Exceptional area for whitetail hunting with occasional bear sightings to the north.<br/><br/><b>Common Prey</b><br/>Whitetail, Moose.",
+      "id": 300,
+      "name": "Trapper's Rest Lodge"
+    },
+    {
+      "description": null,
+      "id": 301,
+      "name": "Maskwawikowin River Campsite"
+    },
+    {
+      "description": null,
+      "id": 302,
+      "name": "Mihkomekwan Falls Campsite"
+    },
+    {
+      "description": "Start your expedition deep in the woods at the Darkwood Lodge. Bear encounters are common and heading north west following the border provides excellent hunting opportunities for Elk.<br/><br/><b>Common Prey</b><br/>Black Bear, Roosevelt Elk, Blacktail, Whitetail.<br/><br/><b>Ranges</b><br/>Archery Addictions Range.",
+      "id": 303,
+      "name": "Darkwood Lodge"
+    },
+    {
+      "description": null,
+      "id": 304,
+      "name": "Tower 1"
+    },
+    {
+      "description": null,
+      "id": 305,
+      "name": "Tower 2"
+    },
+    {
+      "description": null,
+      "id": 306,
+      "name": "Tower 3"
+    },
+    {
+      "description": null,
+      "id": 307,
+      "name": "Tower 4"
+    },
+    {
+      "description": null,
+      "id": 308,
+      "name": "Tower 5"
+    },
+    {
+      "description": null,
+      "id": 309,
+      "name": "Tower 6"
+    },
+    {
+      "description": "Situated in the rather wild, western part of Hirschfelden, this lodge has been the starting point of hunting expeditions for as long as anyone can remember. Easy access to both deep forests and expansive fields makes this one of the best areas in which to find the elusive Roe Deer. <br/><br/><b>Common Prey</b><br/>Red Deer, Roe Deer, Red Fox, Canada Goose, Fallow Deer, Wood Grouse",
+      "id": 400,
+      "name": "Rittersteinhütte"
+    },
+    {
+      "description": "Compared to Rittersteinhütte, Müllerwald is a fairly recent addition to Hirschfelden. Established in 1965 by an eccentric brewer it is now finally open to the public. With easy access to some of the largest fields in Hirschfelden this area is sometimes referred to as Pheasant Paradise... <br/><br/><b>Common Prey</b><br/>Pheasant, Wild Boar, Canada Goose, Fallow Deer, Wood Grouse",
+      "id": 401,
+      "name": "Müllerwaldhütte"
+    },
+    {
+      "description": null,
+      "id": 402,
+      "name": "Tower 1"
+    },
+    {
+      "description": null,
+      "id": 403,
+      "name": "Tower 2"
+    },
+    {
+      "description": null,
+      "id": 404,
+      "name": "Tower 3"
+    },
+    {
+      "description": null,
+      "id": 405,
+      "name": "Tower 4"
+    },
+    {
+      "description": null,
+      "id": 406,
+      "name": "Tower 5"
+    },
+    {
+      "description": null,
+      "id": 407,
+      "name": "Tower 6"
+    },
+    {
+      "description": null,
+      "id": 408,
+      "name": "Tower 7"
+    },
+    {
+      "description": "This secluded lodge was originally erected in 1782 as a \"knekttorp\", housing soldiers as part of the swedish army allotment system. It was then purchased by a nearby farm and used as housing for hired workers before finally being converted into a hunting lodge in 1934.<br/><br/><b>Common Prey</b><br/>Moose, Red Fox, Roe Deer, Reindeer, Willow Ptarmigan, Wood Grouse",
+      "id": 500,
+      "name": "Drängstorp"
+    },
+    {
+      "description": "This remote hunting lodge is built on the foundations of an old housing complex for workers at the nearby coppermine. Now abandoned all that remains of this industrious past is a big water-filled hole to the north east of the lodge. This lodge is an excellent place to start when looking for big game such as Brown Bear, known to roam in the hills to the north, and Moose that are commonly found in the fields and swamps to the south.<br/><br/><b>Common Prey</b><br/>Moose, Red Fox, Brown Bear, Reindeer, Willow Ptarmigan, Eurasian Lynx, Wood Grouse",
+      "id": 501,
+      "name": "Koppartorp"
+    },
+    {
+      "description": null,
+      "id": 502,
+      "name": "Tower 1"
+    },
+    {
+      "description": null,
+      "id": 503,
+      "name": "Tower 2"
+    },
+    {
+      "description": null,
+      "id": 504,
+      "name": "Tower 3"
+    },
+    {
+      "description": null,
+      "id": 505,
+      "name": "Hemmeldal Stenar"
+    },
+    {
+      "description": null,
+      "id": 506,
+      "name": "Orm's Sten"
+    },
+    {
+      "description": null,
+      "id": 507,
+      "name": "Grímulfr's Sten"
+    },
+    {
+      "description": "Whispering Woods Lodge is situated in the hills overlooking the swamp lands. It was once a trading post where trappers could trade their pelts for supplies or money. The woods surrounding the lodge are teeming with wildlife.<br/><br/><b>Common Prey</b><br/>Whitetail Deer, Black Bear, Feral Hog, Bobcat",
+      "id": 600,
+      "name": "Whispering Woods Lodge"
+    },
+    {
+      "description": "The lodge on L'île du Canard Noir is just off the edge of the deep swamps, just high up enough to avoid the yearly floods. It was built some 50 years ago by a reclusive hunter who prefered to stay away from people. When he died the house was converted to a public hunting lodge. It is the ideal base camp for a good Mallard hunt.<br/><br/><b>Common Prey</b><br/>Mallard, Black Bear, Feral Hog, Northern Pintail, American Black Duck, Gadwall",
+      "id": 601,
+      "name": "L'île du Canard Noir"
+    },
+    {
+      "description": null,
+      "id": 602,
+      "name": "Laurent’s Rest"
+    },
+    {
+      "description": null,
+      "id": 603,
+      "name": "Fort Stillwater"
+    },
+    {
+      "description": null,
+      "id": 604,
+      "name": "One-armed Thaddeus’ Place"
+    },
+    {
+      "description": null,
+      "id": 605,
+      "name": "Riverhead Landing"
+    },
+    {
+      "description": "During the war this house served as headquarters for military intelligence operations. Its location and function was kept under the utmost secrecy long after the war was over even. A few years back the house was stripped clean and sold off by the military to local hunting enthusiasts who use it as a hunting lodge. It is open for everyone who enjoys hunting but the Red Deer hunting around this lodge is particularly good.<br/><br/><b>Common Prey</b><br/>Alpine Ibex, Red Deer, Red Fox, European Rabbit, Rock Ptarmigan, Wood Grouse",
+      "id": 700,
+      "name": "Maison du Néant"
+    },
+    {
+      "description": "This remote hunting lodge was once an inn for travelers working their way up river. But after the great landslide of 1899 the valley became very difficult to travel through and few travelers came this way. The inn was abandoned and stood empty for almost fifty years until it was renovated and turned into a hunting lodge. Many Alpine Ibex hunting expeditions use this lodge as a starting point.<br/><br/><b>Common Prey</b><br/>Alpine Ibex, Brown Bear, Roe Deer, European Rabbit, Rock Ptarmigan, Wood Grouse",
+      "id": 701,
+      "name": "Chalet du Mont-Bleu"
+    },
+    {
+      "description": null,
+      "id": 702,
+      "name": "La Chapelle du Saint Perdu"
+    },
+    {
+      "description": null,
+      "id": 703,
+      "name": "L'ancien Château"
+    },
+    {
+      "description": "The name Copper Hills stems from an attempt to attract settlers here back in the 1800s. Since very little copper was found in these parts there never was any population boom. The only thing that seemed to thrive here were European Rabbits and Red Foxes. Copper Hills did not become more than a water depot for passing trains. These days it is only used by hardened hunters who dare to venture out in this arid climate.<br/><br/><b>Common Prey</b><br/>Red Fox, European Rabbit, Feral Goat, Axis Deer.",
+      "id": 800,
+      "name": "Copper Hills"
+    },
+    {
+      "description": "Over 100 years ago, Walkabout Creek was an area of farmlands. However, the old farm station was abandoned after years of drought followed by rampant animal populations. Now, hikers and hunters come here to find Axis Deer, Feral Hogs and Red Kangaroos enjoying the solitude.<br/><br/><b>Common Prey</b><br/>Feral Hog, Red Kangaroo, Feral Goat, Axis Deer.",
+      "id": 801,
+      "name": "Walkabout Creek"
+    },
+    {
+      "description": null,
+      "id": 802,
+      "name": "The Dust Farm"
+    },
+    {
+      "description": null,
+      "id": 803,
+      "name": "Ghost Pond"
+    },
+    {
+      "description": null,
+      "id": 804,
+      "name": "Desert's Eye"
+    },
+    {
+      "description": null,
+      "id": 805,
+      "name": "Bay View"
+    },
+    {
+      "description": null,
+      "id": 806,
+      "name": "Open Country"
+    },
+    {
+      "description": null,
+      "id": 807,
+      "name": "Gibber Pass"
+    },
+    {
+      "description": null,
+      "id": 808,
+      "name": "Lonely Billabong"
+    },
+    {
+      "description": null,
+      "id": 809,
+      "name": "Copper Ridge"
+    },
+    {
+      "description": null,
+      "id": 810,
+      "name": "Mimis' Beach"
+    },
+    {
+      "description": null,
+      "id": 811,
+      "name": "Yabby Bay"
+    },
+    {
+      "description": null,
+      "id": 812,
+      "name": "Kumanjayi's Butte"
+    },
+    {
+      "description": "A strange name for a strange place. The name was taken from the legend that the house is supposedly built on a holy place where ancient shamans used to speak with the spirits of the dead.The Afterland Lodge has many stories connected to it. Like the story of the small group of trappers that set out from here that got lost in the terrible avalanche of 1915 and supposedly now haunt Whiterime Ridge. Or the rumours about hunters who succumbed to the curse of the Wendigo and other terrible fates, all originating from under the creaking wooden beams of the Afterland Lodge.<br/><br/><b>Common Prey</b><br/>Bison, Sitka Deer, Moose, Dall Sheep, Snow Goose.",
+      "id": 900,
+      "name": "Afterland Lodge"
+    },
+    {
+      "description": "The Lodge was built by a man trying to escape the world. The building’s wooden interior is covered in strange geometrical carvings made by the man himself. The carvings are mostly covered up in textiles and animal skins as they have a dizzying effect on the senses. He is long gone but the house remains as a desolate hunting cabin for those who are brave enough to hunt in these wild lands.<br/><br/><b>Common Prey</b><br/>Snowshoe Hare, Arctic Fox, Polar Bear, Dall Sheep, Snow Goose.",
+      "id": 901,
+      "name": "Danforth’s Refuge"
+    },
+    {
+      "description": null,
+      "id": 902,
+      "name": "Kosatka Harbour"
+    },
+    {
+      "description": null,
+      "id": 903,
+      "name": "Tatanka Hot Springs"
+    },
+    {
+      "description": null,
+      "id": 904,
+      "name": "Bison Horns Bay"
+    },
+    {
+      "description": null,
+      "id": 905,
+      "name": "Frozen Lake"
+    },
+    {
+      "description": null,
+      "id": 906,
+      "name": "The Chute"
+    },
+    {
+      "description": null,
+      "id": 907,
+      "name": "Snaketongue Falls"
+    },
+    {
+      "description": null,
+      "id": 908,
+      "name": "Frigid Rapids"
+    },
+    {
+      "description": null,
+      "id": 909,
+      "name": "Kaner Point"
+    },
+    {
+      "description": null,
+      "id": 910,
+      "name": "Windy Hill"
+    },
+    {
+      "description": null,
+      "id": 911,
+      "name": "Raven's Pass"
+    },
+    {
+      "description": null,
+      "id": 912,
+      "name": "Sedna's Bay"
+    },
+    {
+      "description": "Surrounded by rugged wilderness and forests of coniferous trees, this busy hunting lodge offers breathtaking views and access to some of the best trails in the area. A popular choice for big game hunters, Everfall Lodge offers something for everyone, whether you came here to hunt or pan for gold. After sunset, the haunting echoes of the howling wolves will make for some interesting campfire stories.<br/><br/><b>Common Prey</b><br/>Mule Deer, Rocky Mountain Elk, Grizzly Bear, Grey Wolf, Puma<br/><b>Rare Prey</b><br/>Werewolf",
+      "id": 1000,
+      "name": "Everfall Lodge"
+    },
+    {
+      "description": "Once a home for many explorers, fur trappers and prospectors who came here in search of treasure after hearing tales of rivers overflowing with gold, this lodge is steeped in history. Originally built by a local tribe in the 1850s, Goldhorn Pass has stood the test of time and for nearly a century served as a lodge for hunters who traveled from far and near. Now abandoned, all that remains are some dusty belongings from previous hunting parties, and the haunting handwritten notes from hunters who left in search of the might grizzly bear, never to return.<br/><br/><b>Common Prey</b><br/>Rocky Mountain Elk, Grizzly Bear, Bighorn Sheep, White-tailed Ptarmigan, Grey Wolf, Puma<br/><b>Rare Prey</b><br/>Werewolf",
+      "id": 1001,
+      "name": "Goldhorn Pass"
+    },
+    {
+      "description": null,
+      "id": 1002,
+      "name": "Firewatch Tower"
+    },
+    {
+      "description": null,
+      "id": 1003,
+      "name": "The Dredge"
+    },
+    {
+      "description": null,
+      "id": 1004,
+      "name": "Fred's Last Stand"
+    },
+    {
+      "description": null,
+      "id": 1005,
+      "name": "Rimwood"
+    },
+    {
+      "description": null,
+      "id": 1006,
+      "name": "The Flats"
+    },
+    {
+      "description": null,
+      "id": 1007,
+      "name": "Dead Rose"
+    },
+    {
+      "description": null,
+      "id": 1008,
+      "name": "Riverpine Cabin"
+    },
+    {
+      "description": null,
+      "id": 1009,
+      "name": "Owl's Perch"
+    },
+    {
+      "description": null,
+      "id": 1010,
+      "name": "Porcupine Ridge"
+    },
+    {
+      "description": null,
+      "id": 1011,
+      "name": "Ol' Reynold's Lost Nugget"
+    },
+    {
+      "description": null,
+      "id": 1012,
+      "name": "Brimstone"
+    },
+    {
+      "description": null,
+      "id": 1013,
+      "name": "Dusty Paws"
+    },
+    {
+      "description": null,
+      "id": 1014,
+      "name": "Howling Heights"
+    },
+    {
+      "description": null,
+      "id": 1015,
+      "name": "Eastern Tunnel"
+    },
+    {
+      "description": null,
+      "id": 1016,
+      "name": "Ol' Reynold's Tunnel"
+    },
+    {
+      "description": null,
+      "id": 1017,
+      "name": "Brimstone Tunnel"
+    },
+    {
+      "description": null,
+      "id": 1018,
+      "name": "Eickhoff"
+    },
+    {
+      "description": null,
+      "id": 1019,
+      "name": "Niekamp"
+    },
+    {
+      "description": null,
+      "id": 1020,
+      "name": "Powerstation"
+    },
+    {
+      "description": null,
+      "id": 1021,
+      "name": "Canyon Creek"
+    },
+    {
+      "description": null,
+      "id": 1022,
+      "name": "Mysterious Cave"
+    },
+    {
+      "description": null,
+      "id": 1023,
+      "name": "Runners Peak"
+    },
+    {
+      "description": null,
+      "id": 1024,
+      "name": "Kathi Whatchi Crater"
+    },
+    {
+      "description": null,
+      "id": 1025,
+      "name": "Shipwreck"
+    },
+    {
+      "description": "Folklore suggests that Cicada Cove was once a popular mooring place for pirates. Some say the remains of a sunken galleon, along with many undiscovered treasures, can be found offshore in the dark depths of the bay. Today, the abandoned lighthouse keeps a watchful eye on the once bustling cove, now a popular destination for hunting enthusiasts looking for Rusa Deer. Be careful though, those tropical forests can get thick and there are Water Buffalo and Feral Hogs lurking within.<br/><br/><b>Common Prey</b><br/>Rusa Deer, Water Buffalo, Feral Hog",
+      "id": 1100,
+      "name": "Cicada Cove"
+    },
+    {
+      "description": "Situated on the highest point of Piccabeen Bay, Rooingong is a prime hunting location, offering breathtaking views down to the valley and the river. For generations, local villagers built their settlements in the area. Abandoned long ago, the area is now host to a wealth of exotic species, perfect for hunters that seek a unique experience and the chance to harvest magnificent creatures from immense Banteng and Water Buffalo to the elusive but regal Sambar Deer.<br/><br/><b>Common Prey</b><br/>Sambar Deer, Water Buffalo, Banteng, Feral Hog, Magpie Goose",
+      "id": 1101,
+      "name": "Rooingong"
+    },
+    {
+      "description": null,
+      "id": 1102,
+      "name": "Saint Pauli's Lighthouse"
+    },
+    {
+      "description": null,
+      "id": 1103,
+      "name": "Old Abandoned Steam Train"
+    },
+    {
+      "description": null,
+      "id": 1104,
+      "name": "Bumpy Ridge"
+    },
+    {
+      "description": null,
+      "id": 1105,
+      "name": "Banteng Bay"
+    },
+    {
+      "description": null,
+      "id": 1106,
+      "name": "The Tributary"
+    },
+    {
+      "description": null,
+      "id": 1107,
+      "name": "Dawg's Secret Spot"
+    },
+    {
+      "description": null,
+      "id": 1108,
+      "name": "Sambar Center"
+    },
+    {
+      "description": null,
+      "id": 1109,
+      "name": "The Edge"
+    },
+    {
+      "description": null,
+      "id": 1110,
+      "name": "Bunyip Lair"
+    },
+    {
+      "description": null,
+      "id": 1111,
+      "name": "The Plateau"
+    },
+    {
+      "description": null,
+      "id": 1112,
+      "name": "The Pocket"
+    }
+  ]
+}

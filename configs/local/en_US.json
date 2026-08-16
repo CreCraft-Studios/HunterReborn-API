@@ -1,0 +1,7186 @@
+{
+    "items_locale": [
+    {
+      "item_id": 0,
+      "variationName": "50 Uses",
+      "name": "Wind Indicator",
+      "define": "WIND_INDICATOR"
+    },
+    {
+      "item_id": 1,
+      "variationName": "Black",
+      "name": "8x42mm Binoculars",
+      "define": "BINOCULARS"
+    },
+    {
+      "item_id": 2,
+      "variationName": "Black",
+      "name": "4x32mm Rifle Scope",
+      "define": "RIFLE_SCOPE_32MM"
+    },
+    {
+      "item_id": 3,
+      "variationName": "Silver",
+      "name": "3-9x40mm Rifle Scope",
+      "define": "RIFLE_SCOPE_40MM"
+    },
+    {
+      "item_id": 4,
+      "variationName": "Black",
+      "name": "2x20mm Handgun Scope",
+      "define": "PISTOL_SCOPE_20MM"
+    },
+    {
+      "item_id": 5,
+      "variationName": "Wood",
+      "name": ".243 Bolt Action Rifle",
+      "define": "WIN_BOLT_ACTION_RIFLE"
+    },
+    {
+      "item_id": 6,
+      "variationName": "Composite",
+      "name": ".300 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE"
+    },
+    {
+      "item_id": 7,
+      "variationName": "Black",
+      "name": ".357 Revolver",
+      "define": "MAGNUM"
+    },
+    {
+      "item_id": 8,
+      "variationName": "Silver",
+      "name": ".44 Revolver",
+      "define": "REM_REVOLVER"
+    },
+    {
+      "item_id": 9,
+      "variationName": "Wood",
+      "name": "12 GA Pump Action Shotgun",
+      "define": "PUMP_ACTION_SHOTGUN"
+    },
+    {
+      "item_id": 10,
+      "variationName": null,
+      "name": ".243 Nosler Ballistic Tip",
+      "define": "WIN_BULLETS"
+    },
+    {
+      "item_id": 11,
+      "variationName": null,
+      "name": ".300 Nosler AccuBond",
+      "define": "WIN_MAG_BULLETS"
+    },
+    {
+      "item_id": 12,
+      "variationName": null,
+      "name": ".357 Nosler Sporting Handgun",
+      "define": "MAG_BULLETS"
+    },
+    {
+      "item_id": 13,
+      "variationName": null,
+      "name": ".44 Nosler Sporting Handgun",
+      "define": "REM_MAG_BULLETS"
+    },
+    {
+      "item_id": 14,
+      "variationName": null,
+      "name": "12 GA Birdshot Shells",
+      "define": "TURKEY_BULLETS"
+    },
+    {
+      "item_id": 16,
+      "variationName": null,
+      "name": "Whitetail Deer Urine Spray",
+      "define": "WHITETAIL_BUCK_URINE"
+    },
+    {
+      "item_id": 17,
+      "variationName": null,
+      "name": "Mule Deer Urine Spray",
+      "define": "MULEDEER_BUCK_URINE"
+    },
+    {
+      "item_id": 19,
+      "variationName": null,
+      "name": "Deer \"Grunt\" Call",
+      "define": "DEER_GRUNT_CALL"
+    },
+    {
+      "item_id": 20,
+      "variationName": null,
+      "name": "Deer \"Bleat\" Call",
+      "define": "DEER_BLEAT_CALL"
+    },
+    {
+      "item_id": 21,
+      "variationName": null,
+      "name": "Turkey Box Caller",
+      "define": "BOX_TURKEY_CALL"
+    },
+    {
+      "item_id": 22,
+      "variationName": "Khaki",
+      "name": "Basic Gloves",
+      "define": "BASIC_GLOVES_01"
+    },
+    {
+      "item_id": 23,
+      "variationName": "Black/Gray",
+      "name": "Basic Gloves",
+      "define": "BASIC_GLOVES_02"
+    },
+    {
+      "item_id": 24,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_01"
+    },
+    {
+      "item_id": 25,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_02"
+    },
+    {
+      "item_id": 26,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Basic Jacket",
+      "define": "SNEAKY3D_JACKET_01"
+    },
+    {
+      "item_id": 27,
+      "variationName": "Forest Green",
+      "name": "Basic Jacket",
+      "define": "BASIC_JACKET_03"
+    },
+    {
+      "item_id": 28,
+      "variationName": "Blazing Orange",
+      "name": "Basic Jacket",
+      "define": "BASIC_JACKET_04"
+    },
+    {
+      "item_id": 29,
+      "variationName": "Khaki",
+      "name": "Basic Jacket",
+      "define": "BASIC_JACKET_01"
+    },
+    {
+      "item_id": 30,
+      "variationName": "Olive",
+      "name": "Doc Monsignor Jacket",
+      "define": "GERMAN_JACKET_01"
+    },
+    {
+      "item_id": 31,
+      "variationName": "Fox",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_03"
+    },
+    {
+      "item_id": 32,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Basic Jacket",
+      "define": "SNEAKY3D_JACKET_02"
+    },
+    {
+      "item_id": 33,
+      "variationName": "Forest Green",
+      "name": "Happy Camper Shirt",
+      "define": "HC_SHIRT_01"
+    },
+    {
+      "item_id": 34,
+      "variationName": "Forester",
+      "name": "Happy Camper Shirt",
+      "define": "HC_SHIRT_02"
+    },
+    {
+      "item_id": 35,
+      "variationName": "Army",
+      "name": "Happy Camper Shirt",
+      "define": "HC_SHIRT_03"
+    },
+    {
+      "item_id": 36,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_01"
+    },
+    {
+      "item_id": 37,
+      "variationName": "Khaki",
+      "name": "Basic Pants",
+      "define": "BASIC_PANTS_01"
+    },
+    {
+      "item_id": 38,
+      "variationName": "Black/Gray",
+      "name": "Basic Pants",
+      "define": "BASIC_PANTS_02"
+    },
+    {
+      "item_id": 39,
+      "variationName": "Forest Green",
+      "name": "Basic Pants",
+      "define": "BASIC_PANTS_03"
+    },
+    {
+      "item_id": 40,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_02"
+    },
+    {
+      "item_id": 41,
+      "variationName": "Olive",
+      "name": "Doc Monsignor Pants",
+      "define": "GERMAN_PANTS_01"
+    },
+    {
+      "item_id": 42,
+      "variationName": "Blue",
+      "name": "Casual Jeans",
+      "define": "CASUAL_PANTS_01"
+    },
+    {
+      "item_id": 43,
+      "variationName": "Holiday Red",
+      "name": "Happy Camper Beanie",
+      "define": "HOLIDAY_BEANIE_01"
+    },
+    {
+      "item_id": 44,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Basic Cap",
+      "define": "SNEAKY3D_CAP_01"
+    },
+    {
+      "item_id": 45,
+      "variationName": "Khaki",
+      "name": "Basic Cap",
+      "define": "BASIC_CAP_01"
+    },
+    {
+      "item_id": 46,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Basic Cap",
+      "define": "SNEAKY3D_CAP_02"
+    },
+    {
+      "item_id": 47,
+      "variationName": "Forest Green",
+      "name": "Basic Cap",
+      "define": "BASIC_CAP_03"
+    },
+    {
+      "item_id": 48,
+      "variationName": "Blazing Orange",
+      "name": "Basic Cap",
+      "define": "BASIC_CAP_04"
+    },
+    {
+      "item_id": 49,
+      "variationName": "Green",
+      "name": "Happy Camper Beanie",
+      "define": "HC_BEANIE_01"
+    },
+    {
+      "item_id": 50,
+      "variationName": "Orange",
+      "name": "Happy Camper Beanie",
+      "define": "HC_BEANIE_02"
+    },
+    {
+      "item_id": 51,
+      "variationName": "Black",
+      "name": "Happy Camper Beanie",
+      "define": "HC_BEANIE_03"
+    },
+    {
+      "item_id": 52,
+      "variationName": "Brown",
+      "name": "Doc Monsignor Hat",
+      "define": "GERMAN_HAT_02"
+    },
+    {
+      "item_id": 53,
+      "variationName": "Skunk",
+      "name": "Trapper Hat",
+      "define": "DAVY_CROCKETT_HAT_02"
+    },
+    {
+      "item_id": 54,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Basic Jacket",
+      "define": "SNEAKY3D_JACKET_03"
+    },
+    {
+      "item_id": 55,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_03"
+    },
+    {
+      "item_id": 56,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Basic Cap",
+      "define": "SNEAKY3D_CAP_03"
+    },
+    {
+      "item_id": 57,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_03"
+    },
+    {
+      "item_id": 58,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_03"
+    },
+    {
+      "item_id": 59,
+      "variationName": "Black/Gray",
+      "name": "Basic Boots",
+      "define": "BASIC_BOOTS_02"
+    },
+    {
+      "item_id": 60,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_01"
+    },
+    {
+      "item_id": 61,
+      "variationName": "Brown",
+      "name": "Doc Monsignor Boots",
+      "define": "GERMAN_BOOTS_02"
+    },
+    {
+      "item_id": 62,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_02"
+    },
+    {
+      "item_id": 63,
+      "variationName": "Khaki",
+      "name": "Basic Boots",
+      "define": "BASIC_BOOTS_01"
+    },
+    {
+      "item_id": 64,
+      "variationName": "Black",
+      "name": "Compact Digital Camera",
+      "define": "DIGITAL_CAMERA"
+    },
+    {
+      "item_id": 65,
+      "variationName": "Bust Through",
+      "name": "HunterMate Minigame",
+      "define": "GAME_BUSTTHROUGH"
+    },
+    {
+      "item_id": 66,
+      "variationName": "Lane Bandit",
+      "name": "HunterMate Minigame",
+      "define": "GAME_LANEBANDIT"
+    },
+    {
+      "item_id": 67,
+      "variationName": "Wood",
+      "name": ".30-06 Lever Action Rifle",
+      "define": "LEVER_ACTION_RIFLE"
+    },
+    {
+      "item_id": 68,
+      "variationName": null,
+      "name": ".30-06 Nosler Partition",
+      "define": "AMMO_3006_SPITZER"
+    },
+    {
+      "item_id": 69,
+      "variationName": null,
+      "name": "12 GA Buckshot Shells",
+      "define": "BUCKSHOT_BULLETS"
+    },
+    {
+      "item_id": 70,
+      "variationName": "Wood",
+      "name": ".270 Bolt Action Rifle",
+      "define": "WIN_BOLT_270_RIFLE"
+    },
+    {
+      "item_id": 71,
+      "variationName": null,
+      "name": ".270 Nosler Ballistic Tip",
+      "define": "WIN_BOLT_270_BULLETS"
+    },
+    {
+      "item_id": 72,
+      "variationName": null,
+      "name": "Elk \"Bugle\" Caller",
+      "define": "ELK_BUGLE_CALL"
+    },
+    {
+      "item_id": 73,
+      "variationName": null,
+      "name": "Roosevelt Elk Urine Spray",
+      "define": "ELK_BULL_URINE"
+    },
+    {
+      "item_id": 75,
+      "variationName": "10 Pack",
+      "name": "Camping Supplies",
+      "define": "CAMPING_SUPPLIES"
+    },
+    {
+      "item_id": 76,
+      "variationName": null,
+      "name": "Turkey License (1 day)",
+      "define": "TURKEY_LICENSE_1"
+    },
+    {
+      "item_id": 77,
+      "variationName": null,
+      "name": "Turkey License (7 days)",
+      "define": "TURKEY_LICENSE_7"
+    },
+    {
+      "item_id": 78,
+      "variationName": null,
+      "name": "Turkey License (28 days)",
+      "define": "TURKEY_LICENSE_28"
+    },
+    {
+      "item_id": 79,
+      "variationName": null,
+      "name": "Whitetail License (1 day)",
+      "define": "WHITETAIL_LICENSE_1"
+    },
+    {
+      "item_id": 80,
+      "variationName": null,
+      "name": "Whitetail License (7 days)",
+      "define": "WHITETAIL_LICENSE_7"
+    },
+    {
+      "item_id": 81,
+      "variationName": null,
+      "name": "Whitetail License (28 days)",
+      "define": "WHITETAIL_LICENSE_28"
+    },
+    {
+      "item_id": 82,
+      "variationName": null,
+      "name": "Roosevelt Elk License (1 day)",
+      "define": "ELK_LICENSE_1"
+    },
+    {
+      "item_id": 83,
+      "variationName": null,
+      "name": "Roosevelt Elk License (7 days)",
+      "define": "ELK_LICENSE_7"
+    },
+    {
+      "item_id": 84,
+      "variationName": null,
+      "name": "Roosevelt Elk License (28 days)",
+      "define": "ELK_LICENSE_28"
+    },
+    {
+      "item_id": 85,
+      "variationName": "Forest Camo",
+      "name": "Compound Bow \"Snakebite\"",
+      "define": "HUNTING_BOW"
+    },
+    {
+      "item_id": 86,
+      "variationName": "Standard Broadhead",
+      "name": "Compound Arrows",
+      "define": "HUNTING_ARROW"
+    },
+    {
+      "item_id": 87,
+      "variationName": "B&C Camouflage",
+      "name": "Boone & Crockett Gloves",
+      "define": "BC_GLOVES_01"
+    },
+    {
+      "item_id": 88,
+      "variationName": "B&C Camouflage",
+      "name": "Boone & Crockett Jacket",
+      "define": "BC_JACKET_01"
+    },
+    {
+      "item_id": 89,
+      "variationName": "B&C Camouflage",
+      "name": "Boone & Crockett Pants",
+      "define": "BC_PANTS_01"
+    },
+    {
+      "item_id": 90,
+      "variationName": "B&C Camouflage",
+      "name": "Boone & Crockett Cap",
+      "define": "BC_CAP_01"
+    },
+    {
+      "item_id": 91,
+      "variationName": "B&C Camouflage",
+      "name": "Boone & Crockett Boots",
+      "define": "BC_BOOTS_01"
+    },
+    {
+      "item_id": 92,
+      "variationName": null,
+      "name": "Increased Capacity",
+      "define": "BACKPACK"
+    },
+    {
+      "item_id": 93,
+      "variationName": "Engraved",
+      "name": "9.3x62 Anschütz 1780 D FL Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_ANSCHUTZ_93X62_02"
+    },
+    {
+      "item_id": 94,
+      "variationName": "Camouflage",
+      "name": "Compound Bow \"Javelin\"",
+      "define": "HUNTING_BOW_SE"
+    },
+    {
+      "item_id": 96,
+      "variationName": null,
+      "name": "Blacktail Deer Urine Spray",
+      "define": "BLACKTAIL_BUCK_URINE"
+    },
+    {
+      "item_id": 97,
+      "variationName": null,
+      "name": "Hog Scent Spray",
+      "define": "HOG_HUNTING_SCENT"
+    },
+    {
+      "item_id": 98,
+      "variationName": null,
+      "name": "Coyote License (1 day)",
+      "define": "COYOTE_LICENSE_1"
+    },
+    {
+      "item_id": 99,
+      "variationName": null,
+      "name": "Coyote License (7 days)",
+      "define": "COYOTE_LICENSE_7"
+    },
+    {
+      "item_id": 100,
+      "variationName": null,
+      "name": "Coyote License (28 days)",
+      "define": "COYOTE_LICENSE_28"
+    },
+    {
+      "item_id": 101,
+      "variationName": "Black",
+      "name": "4-8x32mm Rifle Scope",
+      "define": "LEVER_ACTION_SCOPE_32MM"
+    },
+    {
+      "item_id": 102,
+      "variationName": "Black",
+      "name": "5x30mm Rangefinder",
+      "define": "RANGEFINDER_5X30"
+    },
+    {
+      "item_id": 103,
+      "variationName": null,
+      "name": "Pheasant Caller",
+      "define": "PHEASANT_COMMON_CALLER"
+    },
+    {
+      "item_id": 104,
+      "variationName": null,
+      "name": "Predator \"Jackrabbit\" Caller",
+      "define": "PREDATOR_JACKRABBIT_CALLER"
+    },
+    {
+      "item_id": 105,
+      "variationName": null,
+      "name": "Hog \"Squeal\" Caller",
+      "define": "HOG_SQUEALER"
+    },
+    {
+      "item_id": 106,
+      "variationName": null,
+      "name": "Feral Hog License (1 day)",
+      "define": "FERAL_HOG_LICENSE_1"
+    },
+    {
+      "item_id": 107,
+      "variationName": null,
+      "name": "Feral Hog License (7 days)",
+      "define": "FERAL_HOG_LICENSE_7"
+    },
+    {
+      "item_id": 108,
+      "variationName": null,
+      "name": "Feral Hog License (28 days)",
+      "define": "FERAL_HOG_LICENSE_28"
+    },
+    {
+      "item_id": 109,
+      "variationName": null,
+      "name": "Blacktail License (1 day)",
+      "define": "BLACKTAIL_LICENSE_1"
+    },
+    {
+      "item_id": 110,
+      "variationName": null,
+      "name": "Blacktail License (7 days)",
+      "define": "BLACKTAIL_LICENSE_7"
+    },
+    {
+      "item_id": 111,
+      "variationName": null,
+      "name": "Blacktail License (28 days)",
+      "define": "BLACKTAIL_LICENSE_28"
+    },
+    {
+      "item_id": 112,
+      "variationName": "Wood",
+      "name": "12 GA Side By Side Shotgun",
+      "define": "SIDE_BY_SIDE_SHOTGUN"
+    },
+    {
+      "item_id": 113,
+      "variationName": null,
+      "name": "12 GA Slug Shells",
+      "define": "SLUG_BULLETS"
+    },
+    {
+      "item_id": 114,
+      "variationName": null,
+      "name": "Pheasant License (1 day)",
+      "define": "PHEASANT_LICENSE_1"
+    },
+    {
+      "item_id": 115,
+      "variationName": null,
+      "name": "Pheasant License (7 days)",
+      "define": "PHEASANT_LICENSE_7"
+    },
+    {
+      "item_id": 116,
+      "variationName": null,
+      "name": "Pheasant License (28 days)",
+      "define": "PHEASANT_LICENSE_28"
+    },
+    {
+      "item_id": 117,
+      "variationName": "50 Uses",
+      "name": "Scent Eliminator",
+      "define": "SCENT_ELIMINATOR"
+    },
+    {
+      "item_id": 118,
+      "variationName": "Black",
+      "name": "2x Red Dot Shotgun Scope",
+      "define": "SHOTGUN_PUMPACTION_SCOPE"
+    },
+    {
+      "item_id": 119,
+      "variationName": "Basic Camo",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND01"
+    },
+    {
+      "item_id": 120,
+      "variationName": "Basic Camo",
+      "name": "Tree Stand",
+      "define": "TREE_STAND01"
+    },
+    {
+      "item_id": 121,
+      "variationName": null,
+      "name": "Moose Caller",
+      "define": "MOOSE_BUGLE_CALL"
+    },
+    {
+      "item_id": 122,
+      "variationName": "10 Uses",
+      "name": "First Aid Kit",
+      "define": "MEDPACK"
+    },
+    {
+      "item_id": 123,
+      "variationName": null,
+      "name": "Black Bear License (1 day)",
+      "define": "BLACK_BEAR_LICENSE_1"
+    },
+    {
+      "item_id": 124,
+      "variationName": null,
+      "name": "Black Bear License (7 days)",
+      "define": "BLACK_BEAR_LICENSE_7"
+    },
+    {
+      "item_id": 125,
+      "variationName": null,
+      "name": "Black Bear License (28 days)",
+      "define": "BLACK_BEAR_LICENSE_28"
+    },
+    {
+      "item_id": 126,
+      "variationName": "Camo",
+      "name": "Tenpoint Carbon Fusion Crossbow",
+      "define": "CROSSBOW_CARBON_FUSION"
+    },
+    {
+      "item_id": 127,
+      "variationName": "Black",
+      "name": "3x Tenpoint Crossbow Scope",
+      "define": "CROSSBOW_SCOPE_RANGEMASTER"
+    },
+    {
+      "item_id": 128,
+      "variationName": "Standard Broadhead",
+      "name": "Crossbow Arrows",
+      "define": "CROSSBOW_BOLTS"
+    },
+    {
+      "item_id": 129,
+      "variationName": "Heartwood",
+      "name": ".308 Anschütz 1780 D FL Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_ANSCHUTZ"
+    },
+    {
+      "item_id": 130,
+      "variationName": "Black",
+      "name": "3-9x40mm Anschütz Rifle Scope",
+      "define": "RIFLE_SCOPE_ANSCHUTZ"
+    },
+    {
+      "item_id": 131,
+      "variationName": "Handgun Edition",
+      "name": ".308 Nosler Partition",
+      "define": "AMMUNITION_308"
+    },
+    {
+      "item_id": 132,
+      "variationName": null,
+      "name": "Moose License (1 day)",
+      "define": "MOOSE_LICENSE_1"
+    },
+    {
+      "item_id": 133,
+      "variationName": null,
+      "name": "Moose License (7 days)",
+      "define": "MOOSE_LICENSE_7"
+    },
+    {
+      "item_id": 134,
+      "variationName": null,
+      "name": "Moose License (28 days)",
+      "define": "MOOSE_LICENSE_28"
+    },
+    {
+      "item_id": 135,
+      "variationName": "Orange",
+      "name": "Happy Camper Tent",
+      "define": "TENT"
+    },
+    {
+      "item_id": 136,
+      "variationName": "Blue",
+      "name": "Bear Bait Barrel",
+      "define": "BEAR_BAIT_BARREL"
+    },
+    {
+      "item_id": 137,
+      "variationName": null,
+      "name": "Bear Bait",
+      "define": "BEAR_BAIT"
+    },
+    {
+      "item_id": 138,
+      "variationName": "Modern",
+      "name": "Recurve Bow",
+      "define": "RECURVE_BOW_01"
+    },
+    {
+      "item_id": 139,
+      "variationName": "Standard Broadhead",
+      "name": "Recurve Arrows",
+      "define": "RECURVE_ARROWS_01"
+    },
+    {
+      "item_id": 140,
+      "variationName": null,
+      "name": "Wild Boar License (1 day)",
+      "define": "WILD_BOAR_LICENSE_1"
+    },
+    {
+      "item_id": 141,
+      "variationName": null,
+      "name": "Wild Boar License (7 days)",
+      "define": "WILD_BOAR_LICENSE_7"
+    },
+    {
+      "item_id": 142,
+      "variationName": null,
+      "name": "Wild Boar License (28 days)",
+      "define": "WILD_BOAR_LICENSE_28"
+    },
+    {
+      "item_id": 143,
+      "variationName": null,
+      "name": "Roe Deer License (1 day)",
+      "define": "ROE_DEER_LICENSE_1"
+    },
+    {
+      "item_id": 144,
+      "variationName": null,
+      "name": "Roe Deer License (7 days)",
+      "define": "ROE_DEER_LICENSE_7"
+    },
+    {
+      "item_id": 145,
+      "variationName": null,
+      "name": "Roe Deer License (28 days)",
+      "define": "ROE_DEER_LICENSE_28"
+    },
+    {
+      "item_id": 146,
+      "variationName": null,
+      "name": "Roe Deer Scent",
+      "define": "ROE_SCENT_01"
+    },
+    {
+      "item_id": 147,
+      "variationName": null,
+      "name": "Roe Deer Caller",
+      "define": "ROE_DEER_CALLER_01"
+    },
+    {
+      "item_id": 148,
+      "variationName": "SOFT-Grip Wood Orange",
+      "name": "8x57 IS Anschütz 1780 D FL Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_ANSCHUTZ_8X57"
+    },
+    {
+      "item_id": 149,
+      "variationName": null,
+      "name": "8x57 IS Nosler Partition",
+      "define": "AMMUNITION_8X57"
+    },
+    {
+      "item_id": 150,
+      "variationName": null,
+      "name": "Red Deer Caller",
+      "define": "RED_DEER_CALLER_01"
+    },
+    {
+      "item_id": 151,
+      "variationName": null,
+      "name": "Red Deer License (1 day)",
+      "define": "RED_DEER_LICENSE_1"
+    },
+    {
+      "item_id": 152,
+      "variationName": null,
+      "name": "Red Deer License (7 days)",
+      "define": "RED_DEER_LICENSE_7"
+    },
+    {
+      "item_id": 153,
+      "variationName": null,
+      "name": "Red Deer License (28 days)",
+      "define": "RED_DEER_LICENSE_28"
+    },
+    {
+      "item_id": 154,
+      "variationName": "Classic",
+      "name": ".50 Cap Lock Muzzleloader",
+      "define": "CAP_LOCK_MUZZLELOADER_01"
+    },
+    {
+      "item_id": 155,
+      "variationName": null,
+      "name": ".50 Patched Round Ball",
+      "define": "AMMUNITION_MUZZLELOADER_BALL_01"
+    },
+    {
+      "item_id": 156,
+      "variationName": "Basic Camo",
+      "name": "Tripod Stand",
+      "define": "TRIPOD_STAND01"
+    },
+    {
+      "item_id": 157,
+      "variationName": "Forest Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT02"
+    },
+    {
+      "item_id": 158,
+      "variationName": "Orange Tracer Flare",
+      "name": "Recurve Tracer Arrows",
+      "define": "RECURVE_ARROWS_02"
+    },
+    {
+      "item_id": 159,
+      "variationName": "Red Tracer Flare",
+      "name": "Compound Tracer Arrows",
+      "define": "HUNTING_ARROW_02"
+    },
+    {
+      "item_id": 160,
+      "variationName": null,
+      "name": "Moose Scent",
+      "define": "MOOSE_SCENT_01"
+    },
+    {
+      "item_id": 161,
+      "variationName": "10 Uses",
+      "name": "Scent Eliminator Mini",
+      "define": "SCENT_ELIMINATOR_02"
+    },
+    {
+      "item_id": 162,
+      "variationName": "Camo",
+      "name": "Compound Bow \"Parker Python\"",
+      "define": "COMPOUND_BOW_02"
+    },
+    {
+      "item_id": 163,
+      "variationName": "Red Tracer Flare",
+      "name": "Cupid Arrows",
+      "define": "VALENTINE_ARROW_01"
+    },
+    {
+      "item_id": 164,
+      "variationName": "SOFT-Grip Wood Green",
+      "name": "9.3x62 Anschütz 1780 D FL Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_ANSCHUTZ_93X62"
+    },
+    {
+      "item_id": 165,
+      "variationName": null,
+      "name": "9.3x62 Nosler Partition",
+      "define": "AMMUNITION_93X62"
+    },
+    {
+      "item_id": 166,
+      "variationName": "Blue Tracer Flare",
+      "name": "Crossbow Tracer Arrows",
+      "define": "CROSSBOW_BOLTS_02"
+    },
+    {
+      "item_id": 167,
+      "variationName": "Silver",
+      "name": "3-9x40mm Anschütz Rifle Scope",
+      "define": "RIFLE_SCOPE_ANSCHUTZ_02"
+    },
+    {
+      "item_id": 168,
+      "variationName": "Engraved",
+      "name": "12 GA Side By Side Shotgun",
+      "define": "SIDE_BY_SIDE_SHOTGUN_02"
+    },
+    {
+      "item_id": 169,
+      "variationName": null,
+      "name": "Brown Bear License (1 day)",
+      "define": "BROWN_BEAR_LICENSE_1"
+    },
+    {
+      "item_id": 170,
+      "variationName": null,
+      "name": "Brown Bear License (7 days)",
+      "define": "BROWN_BEAR_LICENSE_7"
+    },
+    {
+      "item_id": 171,
+      "variationName": null,
+      "name": "Brown Bear License (28 days)",
+      "define": "BROWN_BEAR_LICENSE_28"
+    },
+    {
+      "item_id": 172,
+      "variationName": "Winter Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT03"
+    },
+    {
+      "item_id": 173,
+      "variationName": "Forest Green",
+      "name": "7x42mm Rangefinder Binoculars",
+      "define": "BINOCULARS_02"
+    },
+    {
+      "item_id": 174,
+      "variationName": "Pilot",
+      "name": "Sunglasses",
+      "define": "BASIC_SUNGLASSES_01"
+    },
+    {
+      "item_id": 175,
+      "variationName": "Black",
+      "name": "Sunglasses",
+      "define": "BASIC_SUNGLASSES_02"
+    },
+    {
+      "item_id": 176,
+      "variationName": "Black",
+      "name": "Basic Glasses",
+      "define": "BASIC_GLASSES_02"
+    },
+    {
+      "item_id": 177,
+      "variationName": "Gray",
+      "name": "Basic Glasses",
+      "define": "BASIC_GLASSES_03"
+    },
+    {
+      "item_id": 178,
+      "variationName": null,
+      "name": "Small Equipment Pouch 4",
+      "define": "SMALL_ITEM_POUCH_01"
+    },
+    {
+      "item_id": 179,
+      "variationName": null,
+      "name": "Small Equipment Pouch 5",
+      "define": "SMALL_ITEM_POUCH_02"
+    },
+    {
+      "item_id": 180,
+      "variationName": null,
+      "name": "Small Equipment Pouch 6",
+      "define": "SMALL_ITEM_POUCH_03"
+    },
+    {
+      "item_id": 181,
+      "variationName": null,
+      "name": "Small Weapon Holster",
+      "define": "SMALL_WEAPON_HOLSTER_01"
+    },
+    {
+      "item_id": 182,
+      "variationName": "Plain White",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_01"
+    },
+    {
+      "item_id": 183,
+      "variationName": "theHunter",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_02"
+    },
+    {
+      "item_id": 184,
+      "variationName": "Warden",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_03"
+    },
+    {
+      "item_id": 185,
+      "variationName": "Pioneer",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_04"
+    },
+    {
+      "item_id": 186,
+      "variationName": "Älgsamtal",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_05"
+    },
+    {
+      "item_id": 187,
+      "variationName": "Blazing Orange",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_06"
+    },
+    {
+      "item_id": 188,
+      "variationName": "Plain Grey",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_07"
+    },
+    {
+      "item_id": 189,
+      "variationName": "Plain Orange",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_08"
+    },
+    {
+      "item_id": 190,
+      "variationName": "Plain Green",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_09"
+    },
+    {
+      "item_id": 191,
+      "variationName": "Plain Brown",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_10"
+    },
+    {
+      "item_id": 192,
+      "variationName": "Plain Khaki",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_11"
+    },
+    {
+      "item_id": 193,
+      "variationName": "Sneaky 3D Winter Forest Camo",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND02"
+    },
+    {
+      "item_id": 194,
+      "variationName": "Marble",
+      "name": ".223 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_223_01"
+    },
+    {
+      "item_id": 195,
+      "variationName": null,
+      "name": ".223 Nosler Ballistic Tip",
+      "define": "AMMUNITION_223"
+    },
+    {
+      "item_id": 196,
+      "variationName": "Brown",
+      "name": "Doc Monsignor Gloves",
+      "define": "GERMAN_GLOVES_02"
+    },
+    {
+      "item_id": 197,
+      "variationName": "Multiplayer Tester",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_12"
+    },
+    {
+      "item_id": 198,
+      "variationName": "Green",
+      "name": "Hog Feeder",
+      "define": "BROADCAST_FEEDER_01"
+    },
+    {
+      "item_id": 199,
+      "variationName": null,
+      "name": "Hog Bait",
+      "define": "HOG_BAIT_01"
+    },
+    {
+      "item_id": 200,
+      "variationName": "Wood",
+      "name": ".223 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_223_02"
+    },
+    {
+      "item_id": 201,
+      "variationName": "Black",
+      "name": "2-6x26mm Rifle Scope",
+      "define": "RIFLE_SCOPE_01"
+    },
+    {
+      "item_id": 202,
+      "variationName": "Black",
+      "name": "12x50mm Rifle Scope",
+      "define": "RIFLE_SCOPE_02"
+    },
+    {
+      "item_id": 203,
+      "variationName": "Standard",
+      "name": "12 GA Blaser F3 Game O/U Shotgun",
+      "define": "OVER_AND_UNDER_SHOTGUN_BLASER_01"
+    },
+    {
+      "item_id": 204,
+      "variationName": "USA",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_13"
+    },
+    {
+      "item_id": 205,
+      "variationName": "Magic",
+      "name": "Dev Jacket",
+      "define": "DEV_JACKET_01"
+    },
+    {
+      "item_id": 206,
+      "variationName": "Custom Grade V",
+      "name": "12 GA Blaser F3 Game O/U Shotgun",
+      "define": "OVER_AND_UNDER_SHOTGUN_BLASER_02"
+    },
+    {
+      "item_id": 207,
+      "variationName": null,
+      "name": "Red Fox License (1 day)",
+      "define": "RED_FOX_LICENSE_1"
+    },
+    {
+      "item_id": 208,
+      "variationName": null,
+      "name": "Red Fox License (7 days)",
+      "define": "RED_FOX_LICENSE_7"
+    },
+    {
+      "item_id": 209,
+      "variationName": null,
+      "name": "Red Fox License (28 days)",
+      "define": "RED_FOX_LICENSE_28"
+    },
+    {
+      "item_id": 210,
+      "variationName": "Khaki",
+      "name": "Trapper Jacket",
+      "define": "DAVY_CROCKETT_JACKET_01"
+    },
+    {
+      "item_id": 211,
+      "variationName": "Khaki",
+      "name": "Trapper Pants",
+      "define": "DAVY_CROCKETT_PANTS_01"
+    },
+    {
+      "item_id": 212,
+      "variationName": "Khaki",
+      "name": "Trapper Hat",
+      "define": "DAVY_CROCKETT_HAT_01"
+    },
+    {
+      "item_id": 213,
+      "variationName": "Khaki",
+      "name": "Trapper Gloves",
+      "define": "DAVY_CROCKETT_GLOVES_01"
+    },
+    {
+      "item_id": 214,
+      "variationName": "Khaki",
+      "name": "Trapper Boots",
+      "define": "DAVY_CROCKETT_BOOTS_01"
+    },
+    {
+      "item_id": 215,
+      "variationName": "Black",
+      "name": ".308 \"Rival\" Handgun",
+      "define": "SINGLE_SHOT_HANDGUN_308_01"
+    },
+    {
+      "item_id": 216,
+      "variationName": "Sneaky 3D Fall Forest Camo",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND03"
+    },
+    {
+      "item_id": 217,
+      "variationName": "15 Pack",
+      "name": "Camping Supplies",
+      "define": "CAMPING_SUPPLIES_02"
+    },
+    {
+      "item_id": 218,
+      "variationName": "50 Pack",
+      "name": "Camping Supplies",
+      "define": "CAMPING_SUPPLIES_03"
+    },
+    {
+      "item_id": 219,
+      "variationName": "100 Pack",
+      "name": "Camping Supplies",
+      "define": "CAMPING_SUPPLIES_04"
+    },
+    {
+      "item_id": 220,
+      "variationName": "InstinctiveArcher",
+      "name": "Heavy Recurve Bow",
+      "define": "RECURVE_BOW_02"
+    },
+    {
+      "item_id": 221,
+      "variationName": null,
+      "name": "Reset All Missions",
+      "define": "MISSION_RESET"
+    },
+    {
+      "item_id": 222,
+      "variationName": "Black",
+      "name": "2-4x20mm Handgun Scope",
+      "define": "PISTOL_SCOPE_01"
+    },
+    {
+      "item_id": 223,
+      "variationName": "Standard",
+      "name": "6.5x55 Blaser R8 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_BLASER_01"
+    },
+    {
+      "item_id": 224,
+      "variationName": null,
+      "name": "Laura Francese Avatar",
+      "define": "LAURA_FRANCESE_AVATAR_01"
+    },
+    {
+      "item_id": 225,
+      "variationName": "Black",
+      "name": "3-9x42mm Rifle Scope with Blaser Saddle Mount",
+      "define": "RIFLE_SCOPE_03"
+    },
+    {
+      "item_id": 226,
+      "variationName": null,
+      "name": "6.5x55 Nosler AccuBond",
+      "define": "AMMUNITION_65X55"
+    },
+    {
+      "item_id": 227,
+      "variationName": "Custom",
+      "name": ".44 Magnum Revolver",
+      "define": "REVOLVER_44_01"
+    },
+    {
+      "item_id": 228,
+      "variationName": "Der Elchjäger",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_01"
+    },
+    {
+      "item_id": 229,
+      "variationName": "Moose Hunter Black",
+      "name": "Casual Cap",
+      "define": "CASUAL_CAP_01"
+    },
+    {
+      "item_id": 230,
+      "variationName": "Moose Hunter Red",
+      "name": "Casual Cap",
+      "define": "CASUAL_CAP_02"
+    },
+    {
+      "item_id": 231,
+      "variationName": "Moose Hunter",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_02"
+    },
+    {
+      "item_id": 232,
+      "variationName": "Classic",
+      "name": "Longbow",
+      "define": "LONGBOW_01"
+    },
+    {
+      "item_id": 233,
+      "variationName": "Classic",
+      "name": "Longbow Arrows",
+      "define": "LONGBOW_ARROWS_01"
+    },
+    {
+      "item_id": 234,
+      "variationName": "Wood",
+      "name": "Mallard Long Range Caller",
+      "define": "MALLARD_CALLER_01"
+    },
+    {
+      "item_id": 235,
+      "variationName": "Plastic",
+      "name": "Mallard Short Range Caller",
+      "define": "MALLARD_CALLER_02"
+    },
+    {
+      "item_id": 236,
+      "variationName": "Fall Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT04"
+    },
+    {
+      "item_id": 237,
+      "variationName": "Idle Water",
+      "name": "Male Mallard Decoy",
+      "define": "MALLARD_DECOY_01"
+    },
+    {
+      "item_id": 238,
+      "variationName": "Idle Water",
+      "name": "Female Mallard Decoy",
+      "define": "MALLARD_DECOY_02"
+    },
+    {
+      "item_id": 239,
+      "variationName": "This Waterfowl blind is not used",
+      "name": "Not Used Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_01"
+    },
+    {
+      "item_id": 240,
+      "variationName": "Swamp Camo",
+      "name": "20 GA Semi-Automatic Shotgun",
+      "define": "SEMI_AUTOMATIC_SHOTGUN_01"
+    },
+    {
+      "item_id": 241,
+      "variationName": null,
+      "name": "20 GA Birdshot Shells",
+      "define": "AMMUNITION_20GA_BIRDSHOT_01"
+    },
+    {
+      "item_id": 242,
+      "variationName": "Brown",
+      "name": "Classic Cowboy Hat",
+      "define": "COWBOY_HAT_01"
+    },
+    {
+      "item_id": 243,
+      "variationName": "Black",
+      "name": "Classic Cowboy Hat",
+      "define": "COWBOY_HAT_02"
+    },
+    {
+      "item_id": 244,
+      "variationName": "Brown",
+      "name": "Doc Monsignor Jacket",
+      "define": "GERMAN_JACKET_02"
+    },
+    {
+      "item_id": 245,
+      "variationName": "Brown",
+      "name": "Doc Monsignor Pants",
+      "define": "GERMAN_PANTS_02"
+    },
+    {
+      "item_id": 246,
+      "variationName": "Black",
+      "name": "Doc Monsignor Hat",
+      "define": "GERMAN_HAT_03"
+    },
+    {
+      "item_id": 247,
+      "variationName": "Black",
+      "name": "Doc Monsignor Gloves",
+      "define": "GERMAN_GLOVES_03"
+    },
+    {
+      "item_id": 248,
+      "variationName": "Black",
+      "name": "Doc Monsignor Boots",
+      "define": "GERMAN_BOOTS_03"
+    },
+    {
+      "item_id": 249,
+      "variationName": "Sneaky 3D Summer Swamp Camo",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_02"
+    },
+    {
+      "item_id": 250,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Basic Jacket",
+      "define": "SNEAKY3D_JACKET_04"
+    },
+    {
+      "item_id": 251,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Basic Wading Pants",
+      "define": "SNEAKY3D_WADING_PANTS_04"
+    },
+    {
+      "item_id": 252,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Basic Boonie Hat",
+      "define": "SNEAKY3D_BOONIE_HAT_04"
+    },
+    {
+      "item_id": 253,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_04"
+    },
+    {
+      "item_id": 254,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Basic Wellington Boots",
+      "define": "SNEAKY3D_WELLINGTONS_04"
+    },
+    {
+      "item_id": 255,
+      "variationName": "Black",
+      "name": "Aimpoint Micro H-1",
+      "define": "AIMPOINT_SCOPE_01"
+    },
+    {
+      "item_id": 256,
+      "variationName": "Black",
+      "name": "Aimpoint H34L",
+      "define": "AIMPOINT_SCOPE_02"
+    },
+    {
+      "item_id": 257,
+      "variationName": "Wood",
+      "name": "12 GA Single Shot Shotgun",
+      "define": "SINGLE_SHOT_SHOTGUN_01"
+    },
+    {
+      "item_id": 258,
+      "variationName": null,
+      "name": "Mallard License (1 day)",
+      "define": "MALLARD_LICENSE_1"
+    },
+    {
+      "item_id": 259,
+      "variationName": null,
+      "name": "Mallard License (7 days)",
+      "define": "MALLARD_LICENSE_7"
+    },
+    {
+      "item_id": 260,
+      "variationName": null,
+      "name": "Mallard License (28 days)",
+      "define": "MALLARD_LICENSE_28"
+    },
+    {
+      "item_id": 261,
+      "variationName": "Classic",
+      "name": "3x20mm Muzzleloader Scope",
+      "define": "MUZZLELOADER_SCOPE_01"
+    },
+    {
+      "item_id": 262,
+      "variationName": "Wood",
+      "name": "Canada Goose Long Range Caller",
+      "define": "CANADA_GOOSE_CALLER_01"
+    },
+    {
+      "item_id": 263,
+      "variationName": "Army Camo",
+      "name": "Army Jacket",
+      "define": "ARMY_JACKET_01"
+    },
+    {
+      "item_id": 264,
+      "variationName": "Army Camo",
+      "name": "Army Pants",
+      "define": "ARMY_PANTS_01"
+    },
+    {
+      "item_id": 265,
+      "variationName": "Army Camo",
+      "name": "Army Cap",
+      "define": "ARMY_CAP_01"
+    },
+    {
+      "item_id": 266,
+      "variationName": "Army Camo",
+      "name": "Army Gloves",
+      "define": "ARMY_GLOVES_01"
+    },
+    {
+      "item_id": 267,
+      "variationName": "Army Camo",
+      "name": "Army Boots",
+      "define": "ARMY_BOOTS_01"
+    },
+    {
+      "item_id": 268,
+      "variationName": "Active Land",
+      "name": "Canada Goose Decoy",
+      "define": "CANADA_GOOSE_DECOY_01"
+    },
+    {
+      "item_id": 269,
+      "variationName": "Sentry Land",
+      "name": "Canada Goose Decoy",
+      "define": "CANADA_GOOSE_DECOY_02"
+    },
+    {
+      "item_id": 270,
+      "variationName": "Feeder Land",
+      "name": "Canada Goose Decoy",
+      "define": "CANADA_GOOSE_DECOY_03"
+    },
+    {
+      "item_id": 271,
+      "variationName": "Plastic",
+      "name": "Canada Goose Short Range Caller",
+      "define": "CANADA_GOOSE_CALLER_02"
+    },
+    {
+      "item_id": 272,
+      "variationName": "Black",
+      "name": "Canada Goose Flag Lure",
+      "define": "CANADA_GOOSE_FLAG_01"
+    },
+    {
+      "item_id": 273,
+      "variationName": "Army Camo",
+      "name": "Army Boonie Hat",
+      "define": "ARMY_BOONIE_01"
+    },
+    {
+      "item_id": 274,
+      "variationName": "Tradition",
+      "name": "Doc Monsignor Felt Hat",
+      "define": "GERMAN_HUNTING_HAT_01"
+    },
+    {
+      "item_id": 275,
+      "variationName": "Black With Emblem",
+      "name": "Ushanka Hat",
+      "define": "RUSSIAN_USHANKA_HAT_01"
+    },
+    {
+      "item_id": 276,
+      "variationName": "Grey",
+      "name": "Ushanka Hat",
+      "define": "RUSSIAN_USHANKA_HAT_02"
+    },
+    {
+      "item_id": 277,
+      "variationName": "Classic",
+      "name": "8x57 IS K98k Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_98K_01"
+    },
+    {
+      "item_id": 278,
+      "variationName": "Brazil",
+      "name": "Army Cap",
+      "define": "ARMY_CAP_02"
+    },
+    {
+      "item_id": 279,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_03"
+    },
+    {
+      "item_id": 280,
+      "variationName": null,
+      "name": "Canada Goose License (1 day)",
+      "define": "CANADA_GOOSE_LICENSE_1"
+    },
+    {
+      "item_id": 281,
+      "variationName": null,
+      "name": "Canada Goose License (7 days)",
+      "define": "CANADA_GOOSE_LICENSE_7"
+    },
+    {
+      "item_id": 282,
+      "variationName": null,
+      "name": "Canada Goose License (28 days)",
+      "define": "CANADA_GOOSE_LICENSE_28"
+    },
+    {
+      "item_id": 283,
+      "variationName": "First Lady",
+      "name": ".357 Revolver",
+      "define": "MAGNUM_02"
+    },
+    {
+      "item_id": 284,
+      "variationName": "Shamrock",
+      "name": "Flat Cap",
+      "define": "FLAT_CAP_01"
+    },
+    {
+      "item_id": 285,
+      "variationName": "Black",
+      "name": "4x42mm Classic Rifle Scope",
+      "define": "RIFLE_SCOPE_04"
+    },
+    {
+      "item_id": 286,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Basic Jacket",
+      "define": "SNEAKY3D_JACKET_05"
+    },
+    {
+      "item_id": 287,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_05"
+    },
+    {
+      "item_id": 288,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Basic Boonie Hat",
+      "define": "SNEAKY3D_BOONIE_HAT_05"
+    },
+    {
+      "item_id": 289,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_05"
+    },
+    {
+      "item_id": 290,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_05"
+    },
+    {
+      "item_id": 291,
+      "variationName": "Summer Leaf Camo",
+      "name": "Ghillie Jacket",
+      "define": "GHILLIE_JACKET_01"
+    },
+    {
+      "item_id": 292,
+      "variationName": "Summer Leaf Camo",
+      "name": "Ghillie Pants",
+      "define": "GHILLIE_PANTS_01"
+    },
+    {
+      "item_id": 293,
+      "variationName": "Summer Leaf Camo",
+      "name": "Ghillie Hat",
+      "define": "GHILLIE_HAT_01"
+    },
+    {
+      "item_id": 294,
+      "variationName": "Summer Leaf Camo",
+      "name": "Ghillie Gloves",
+      "define": "GHILLIE_GLOVES_01"
+    },
+    {
+      "item_id": 295,
+      "variationName": "Summer Leaf Camo",
+      "name": "Ghillie Boots",
+      "define": "GHILLIE_BOOTS_01"
+    },
+    {
+      "item_id": 296,
+      "variationName": "Carbon",
+      "name": ".300 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_300_02"
+    },
+    {
+      "item_id": 297,
+      "variationName": "Huginn",
+      "name": ".22 Air Rifle",
+      "define": "AIR_RIFLE_22_01"
+    },
+    {
+      "item_id": 298,
+      "variationName": null,
+      "name": ".22 Air Rifle Pellet",
+      "define": "AMMUNITION_22_AIR_RIFLE_PELLET_01"
+    },
+    {
+      "item_id": 299,
+      "variationName": "Idle",
+      "name": "Male Turkey Decoy",
+      "define": "TURKEY_DECOY_01"
+    },
+    {
+      "item_id": 300,
+      "variationName": "Idle",
+      "name": "Female Turkey Decoy",
+      "define": "TURKEY_DECOY_02"
+    },
+    {
+      "item_id": 301,
+      "variationName": "Owl",
+      "name": "Turkey Locator Caller",
+      "define": "TURKEY_LOCATOR_CALLER_01"
+    },
+    {
+      "item_id": 302,
+      "variationName": "Liberator",
+      "name": ".30-30 Lever Action Rifle",
+      "define": "LEVER_ACTION_RIFLE_3030_01"
+    },
+    {
+      "item_id": 303,
+      "variationName": null,
+      "name": ".30-30 Nosler Partition",
+      "define": "AMMUNITION_3030"
+    },
+    {
+      "item_id": 304,
+      "variationName": "Camo",
+      "name": "5-Pin Range Finder Bow Sight",
+      "define": "BOW_SIGHT_01"
+    },
+    {
+      "item_id": 305,
+      "variationName": null,
+      "name": "Cottontail Rabbit License (1 day)",
+      "define": "COTTONTAIL_RABBIT_LICENSE_1"
+    },
+    {
+      "item_id": 306,
+      "variationName": null,
+      "name": "Cottontail Rabbit License (7 days)",
+      "define": "COTTONTAIL_RABBIT_LICENSE_7"
+    },
+    {
+      "item_id": 307,
+      "variationName": null,
+      "name": "Cottontail Rabbit License (28 days)",
+      "define": "COTTONTAIL_RABBIT_LICENSE_28"
+    },
+    {
+      "item_id": 308,
+      "variationName": "Forest Green",
+      "name": ".50 Inline Muzzleloader",
+      "define": "INLINE_MUZZLELOADER_01"
+    },
+    {
+      "item_id": 309,
+      "variationName": "TODO: ML Scope variation name",
+      "name": "TODO: ML scope name",
+      "define": "MUZZLELOADER_SCOPE_02"
+    },
+    {
+      "item_id": 310,
+      "variationName": "Unknown",
+      "name": "Unknown",
+      "define": "WEAPON_UNKNOWN_01"
+    },
+    {
+      "item_id": 311,
+      "variationName": "Black",
+      "name": "3-9x32mm Air Rifle Scope",
+      "define": "AIR_RIFLE_SCOPE_01"
+    },
+    {
+      "item_id": 312,
+      "variationName": "Algeria",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_01"
+    },
+    {
+      "item_id": 313,
+      "variationName": "Argentina",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_02"
+    },
+    {
+      "item_id": 314,
+      "variationName": "Australia",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_03"
+    },
+    {
+      "item_id": 315,
+      "variationName": "Belgium",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_04"
+    },
+    {
+      "item_id": 316,
+      "variationName": "Bosnia and Herzegovina",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_05"
+    },
+    {
+      "item_id": 317,
+      "variationName": "Brazil",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_06"
+    },
+    {
+      "item_id": 318,
+      "variationName": "Cameroon",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_07"
+    },
+    {
+      "item_id": 319,
+      "variationName": "Chile",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_08"
+    },
+    {
+      "item_id": 320,
+      "variationName": "Colombia",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_09"
+    },
+    {
+      "item_id": 321,
+      "variationName": "Costa Rica",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_10"
+    },
+    {
+      "item_id": 322,
+      "variationName": "Côte d'Ivoire",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_11"
+    },
+    {
+      "item_id": 323,
+      "variationName": "Croatia",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_12"
+    },
+    {
+      "item_id": 324,
+      "variationName": "Ecuador",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_13"
+    },
+    {
+      "item_id": 325,
+      "variationName": "England",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_14"
+    },
+    {
+      "item_id": 326,
+      "variationName": "France",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_15"
+    },
+    {
+      "item_id": 327,
+      "variationName": "Germany",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_16"
+    },
+    {
+      "item_id": 328,
+      "variationName": "Ghana",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_17"
+    },
+    {
+      "item_id": 329,
+      "variationName": "Greece",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_18"
+    },
+    {
+      "item_id": 330,
+      "variationName": "Honduras",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_19"
+    },
+    {
+      "item_id": 331,
+      "variationName": "Iran",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_20"
+    },
+    {
+      "item_id": 332,
+      "variationName": "Italy",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_21"
+    },
+    {
+      "item_id": 333,
+      "variationName": "Japan",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_22"
+    },
+    {
+      "item_id": 334,
+      "variationName": "Mexico",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_23"
+    },
+    {
+      "item_id": 335,
+      "variationName": "Netherlands",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_24"
+    },
+    {
+      "item_id": 336,
+      "variationName": "Nigeria",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_25"
+    },
+    {
+      "item_id": 337,
+      "variationName": "Portugal",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_26"
+    },
+    {
+      "item_id": 338,
+      "variationName": "Russia",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_27"
+    },
+    {
+      "item_id": 339,
+      "variationName": "Korea Republic",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_28"
+    },
+    {
+      "item_id": 340,
+      "variationName": "Spain",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_29"
+    },
+    {
+      "item_id": 341,
+      "variationName": "Switzerland",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_30"
+    },
+    {
+      "item_id": 342,
+      "variationName": "Uruguay",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_31"
+    },
+    {
+      "item_id": 343,
+      "variationName": "USA",
+      "name": "Football Jamboree 2014 Cap",
+      "define": "NATIONAL_HAT_32"
+    },
+    {
+      "item_id": 344,
+      "variationName": null,
+      "name": ".454 Nosler Custom Handgun",
+      "define": "AMMUNITION_454_01"
+    },
+    {
+      "item_id": 345,
+      "variationName": "El Toro",
+      "name": ".454 Revolver",
+      "define": "REVOLVER_454_01"
+    },
+    {
+      "item_id": 346,
+      "variationName": null,
+      "name": ".50 Conical Bullet",
+      "define": "AMMUNITION_MUZZLELOADER_CONICAL_01"
+    },
+    {
+      "item_id": 347,
+      "variationName": null,
+      "name": ".45 Saboted Bullet",
+      "define": "AMMUNITION_MUZZLELOADER_SABOT_01"
+    },
+    {
+      "item_id": 348,
+      "variationName": "Raptor",
+      "name": "7mm Magnum Bullpup Rifle",
+      "define": "BULLPUP_01"
+    },
+    {
+      "item_id": 349,
+      "variationName": null,
+      "name": "7mm Magnum",
+      "define": "AMMUNITION_7MM_01"
+    },
+    {
+      "item_id": 350,
+      "variationName": "Royal Edition",
+      "name": "12 GA Pump Action Shotgun",
+      "define": "PUMP_ACTION_SHOTGUN_02"
+    },
+    {
+      "item_id": 351,
+      "variationName": "Lone Star",
+      "name": ".30-30 Lever Action Rifle",
+      "define": "LEVER_ACTION_RIFLE_3030_02"
+    },
+    {
+      "item_id": 352,
+      "variationName": null,
+      "name": "Deer Rattle",
+      "define": "REINDEER_RATTLE_01"
+    },
+    {
+      "item_id": 353,
+      "variationName": "Shapeless",
+      "name": "Face Paint",
+      "define": "FACE_PAINT_01"
+    },
+    {
+      "item_id": 354,
+      "variationName": "20 Units",
+      "name": "Climbing Gear",
+      "define": "CLIMBING_GEAR_01"
+    },
+    {
+      "item_id": 355,
+      "variationName": "Distortion",
+      "name": "Face Paint",
+      "define": "FACE_PAINT_02"
+    },
+    {
+      "item_id": 356,
+      "variationName": "Crosscut",
+      "name": "Face Paint",
+      "define": "FACE_PAINT_03"
+    },
+    {
+      "item_id": 357,
+      "variationName": "Woodland Green",
+      "name": "Deployable Hunting Tower",
+      "define": "DEPLOYABLE_HUNTING_TOWER_01"
+    },
+    {
+      "item_id": 358,
+      "variationName": null,
+      "name": "Reindeer License (1 day)",
+      "define": "REINDEER_LICENSE_1"
+    },
+    {
+      "item_id": 359,
+      "variationName": null,
+      "name": "Reindeer License (7 days)",
+      "define": "REINDEER_LICENSE_7"
+    },
+    {
+      "item_id": 360,
+      "variationName": null,
+      "name": "Reindeer License (28 days)",
+      "define": "REINDEER_LICENSE_28"
+    },
+    {
+      "item_id": 361,
+      "variationName": "Engraved",
+      "name": ".308 \"Highwayman\" Handgun",
+      "define": "SINGLE_SHOT_HANDGUN_308_02"
+    },
+    {
+      "item_id": 362,
+      "variationName": "Swamp Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT05"
+    },
+    {
+      "item_id": 363,
+      "variationName": "Translator",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_14"
+    },
+    {
+      "item_id": 364,
+      "variationName": "Moderator",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_15"
+    },
+    {
+      "item_id": 365,
+      "variationName": "TheHunter",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_16"
+    },
+    {
+      "item_id": 366,
+      "variationName": "Halloween",
+      "name": "Face Paint",
+      "define": "FACE_PAINT_04"
+    },
+    {
+      "item_id": 367,
+      "variationName": "Canvas",
+      "name": "Trapper Tent",
+      "define": "TENT06"
+    },
+    {
+      "item_id": 368,
+      "variationName": "Winter Camo",
+      "name": "Compound Bow \"Snakebite\"",
+      "define": "HUNTING_BOW_02"
+    },
+    {
+      "item_id": 369,
+      "variationName": "Grasshopper",
+      "name": ".22 Pistol",
+      "define": "HUNTING_PISTOL_01"
+    },
+    {
+      "item_id": 370,
+      "variationName": null,
+      "name": ".22 LR Ammunition",
+      "define": "AMMUNITION_22_01"
+    },
+    {
+      "item_id": 371,
+      "variationName": null,
+      "name": "Alpine Ibex License (1 day)",
+      "define": "ALPINE_IBEX_LICENSE_1"
+    },
+    {
+      "item_id": 372,
+      "variationName": null,
+      "name": "Alpine Ibex License (7 days)",
+      "define": "ALPINE_IBEX_LICENSE_7"
+    },
+    {
+      "item_id": 373,
+      "variationName": null,
+      "name": "Alpine Ibex License (28 days)",
+      "define": "ALPINE_IBEX_LICENSE_28"
+    },
+    {
+      "item_id": 374,
+      "variationName": "Stambecco",
+      "name": "7mm Magnum Break Action Rifle",
+      "define": "BREAK_ACTION_RIFLE_01"
+    },
+    {
+      "item_id": 375,
+      "variationName": "Developer special",
+      "name": "Face Paint",
+      "define": "FACE_PAINT_05"
+    },
+    {
+      "item_id": 376,
+      "variationName": "Light",
+      "name": "Rollie",
+      "define": "MOVEMBER_MOUSTACHE_01"
+    },
+    {
+      "item_id": 377,
+      "variationName": "Dark",
+      "name": "Rollie",
+      "define": "MOVEMBER_MOUSTACHE_02"
+    },
+    {
+      "item_id": 378,
+      "variationName": "Light",
+      "name": "Hulk",
+      "define": "MOVEMBER_MOUSTACHE_03"
+    },
+    {
+      "item_id": 379,
+      "variationName": "Dark",
+      "name": "Hulk",
+      "define": "MOVEMBER_MOUSTACHE_04"
+    },
+    {
+      "item_id": 380,
+      "variationName": "Light",
+      "name": "Magnum",
+      "define": "MOVEMBER_MOUSTACHE_05"
+    },
+    {
+      "item_id": 381,
+      "variationName": "Dark",
+      "name": "Magnum",
+      "define": "MOVEMBER_MOUSTACHE_06"
+    },
+    {
+      "item_id": 382,
+      "variationName": "theHunter Wiki Team",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_17"
+    },
+    {
+      "item_id": 383,
+      "variationName": "Knitted",
+      "name": "Holiday Sweater",
+      "define": "HOLIDAY_SHIRT_01"
+    },
+    {
+      "item_id": 384,
+      "variationName": "Carbon",
+      "name": "20 GA Semi-Automatic Shotgun",
+      "define": "SEMI_AUTOMATIC_SHOTGUN_02"
+    },
+    {
+      "item_id": 385,
+      "variationName": "Primal",
+      "name": "12 GA Pump Action Shotgun",
+      "define": "PUMP_ACTION_SHOTGUN_03"
+    },
+    {
+      "item_id": 386,
+      "variationName": "Carbon",
+      "name": "Recurve Bow",
+      "define": "RECURVE_BOW_03"
+    },
+    {
+      "item_id": 387,
+      "variationName": "Outback",
+      "name": "Basic Shirt",
+      "define": "OUTBACK_SHIRT_01"
+    },
+    {
+      "item_id": 388,
+      "variationName": "Outback",
+      "name": "Basic Pants",
+      "define": "OUTBACK_PANTS_01"
+    },
+    {
+      "item_id": 389,
+      "variationName": "Outback",
+      "name": "Basic Hat",
+      "define": "OUTBACK_HAT_01"
+    },
+    {
+      "item_id": 390,
+      "variationName": "Outback",
+      "name": "Basic Boots",
+      "define": "OUTBACK_BOOTS_01"
+    },
+    {
+      "item_id": 391,
+      "variationName": null,
+      "name": "Red Kangaroo License (1 day)",
+      "define": "RED_KANGAROO_LICENSE_1"
+    },
+    {
+      "item_id": 392,
+      "variationName": null,
+      "name": "Red Kangaroo License (7 days)",
+      "define": "RED_KANGAROO_LICENSE_7"
+    },
+    {
+      "item_id": 393,
+      "variationName": null,
+      "name": "Red Kangaroo License (28 days)",
+      "define": "RED_KANGAROO_LICENSE_28"
+    },
+    {
+      "item_id": 394,
+      "variationName": "Celebration Edition",
+      "name": "Happy Camper Casual Shirt",
+      "define": "HC_SHIRT_04"
+    },
+    {
+      "item_id": 395,
+      "variationName": "Arid Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT07"
+    },
+    {
+      "item_id": 396,
+      "variationName": "Sneaky 3D Arid Camo",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND04"
+    },
+    {
+      "item_id": 397,
+      "variationName": "Sneaky 3D Arid Camouflage",
+      "name": "Basic Vest",
+      "define": "SNEAKY3D_JACKET_06"
+    },
+    {
+      "item_id": 398,
+      "variationName": "Sneaky 3D Arid Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_07"
+    },
+    {
+      "item_id": 399,
+      "variationName": "Sneaky 3D Arid Camouflage",
+      "name": "Basic Boonie Hat",
+      "define": "SNEAKY3D_HAT_04"
+    },
+    {
+      "item_id": 400,
+      "variationName": "Sneaky 3D Arid Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_06"
+    },
+    {
+      "item_id": 401,
+      "variationName": "Sneaky 3D Arid Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_04"
+    },
+    {
+      "item_id": 402,
+      "variationName": "Classic",
+      "name": ".303 British Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_303_01"
+    },
+    {
+      "item_id": 403,
+      "variationName": null,
+      "name": ".303 British Ammunition",
+      "define": "AMMUNITION_303_01"
+    },
+    {
+      "item_id": 404,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Basic Jacket",
+      "define": "SNEAKY3D_JACKET_07"
+    },
+    {
+      "item_id": 405,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_08"
+    },
+    {
+      "item_id": 406,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Basic Cap",
+      "define": "SNEAKY3D_HAT_05"
+    },
+    {
+      "item_id": 407,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_07"
+    },
+    {
+      "item_id": 408,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_06"
+    },
+    {
+      "item_id": 409,
+      "variationName": "Alpine Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT08"
+    },
+    {
+      "item_id": 410,
+      "variationName": "Sneaky 3D Alpine Camo",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND05"
+    },
+    {
+      "item_id": 411,
+      "variationName": null,
+      "name": "Red Deer Scent Spray",
+      "define": "RED_DEER_SCENT"
+    },
+    {
+      "item_id": 412,
+      "variationName": "Black",
+      "name": "2-6x32mm Slug Scope",
+      "define": "SHOTGUN_PUMPACTION_SLUG_SCOPE"
+    },
+    {
+      "item_id": 413,
+      "variationName": "Blue Marble",
+      "name": ".22 \"Plinkington\" Semi-Automatic Rifle",
+      "define": "RIFLE_SEMI_AUTO_01"
+    },
+    {
+      "item_id": 414,
+      "variationName": "Black",
+      "name": "Reverse Draw Crossbow",
+      "define": "CROSSBOW_02"
+    },
+    {
+      "item_id": 415,
+      "variationName": "Black",
+      "name": "2x20mm Reverse Draw Crossbow Scope",
+      "define": "CROSSBOW_SCOPE_02"
+    },
+    {
+      "item_id": 416,
+      "variationName": "Forest Camo",
+      "name": "Reverse Draw Crossbow",
+      "define": "CROSSBOW_03"
+    },
+    {
+      "item_id": 417,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Basic Vest",
+      "define": "SNEAKY3D_JACKET_08"
+    },
+    {
+      "item_id": 418,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Basic Pants",
+      "define": "SNEAKY3D_PANTS_09"
+    },
+    {
+      "item_id": 419,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Basic Boonie Hat",
+      "define": "SNEAKY3D_HAT_06"
+    },
+    {
+      "item_id": 420,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Basic Gloves",
+      "define": "SNEAKY3D_GLOVES_08"
+    },
+    {
+      "item_id": 421,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Basic Boots",
+      "define": "SNEAKY3D_BOOTS_07"
+    },
+    {
+      "item_id": 422,
+      "variationName": "Composite",
+      "name": ".270 Bolt Action Rifle",
+      "define": "WIN_BOLT_270_RIFLE_02"
+    },
+    {
+      "item_id": 423,
+      "variationName": "Bouquetin",
+      "name": "7mm Magnum Break Action Rifle",
+      "define": "BREAK_ACTION_RIFLE_02"
+    },
+    {
+      "item_id": 424,
+      "variationName": "Blazing Orange",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_01"
+    },
+    {
+      "item_id": 425,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_02"
+    },
+    {
+      "item_id": 426,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_03"
+    },
+    {
+      "item_id": 427,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_04"
+    },
+    {
+      "item_id": 428,
+      "variationName": "Exclusive",
+      "name": "Retriever Founder Collar",
+      "define": "DOG_COLLAR_01"
+    },
+    {
+      "item_id": 429,
+      "variationName": "Swamp Camo",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_02"
+    },
+    {
+      "item_id": 430,
+      "variationName": "Summer Field Camo",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_03"
+    },
+    {
+      "item_id": 431,
+      "variationName": "Fall Field Camo",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_04"
+    },
+    {
+      "item_id": 432,
+      "variationName": "Blazing Orange",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_05"
+    },
+    {
+      "item_id": 433,
+      "variationName": "Yellow",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_06"
+    },
+    {
+      "item_id": 434,
+      "variationName": "Red",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_07"
+    },
+    {
+      "item_id": 435,
+      "variationName": "Purple",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_08"
+    },
+    {
+      "item_id": 436,
+      "variationName": "Pink",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_09"
+    },
+    {
+      "item_id": 437,
+      "variationName": "Green",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_10"
+    },
+    {
+      "item_id": 438,
+      "variationName": "Blue",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_11"
+    },
+    {
+      "item_id": 439,
+      "variationName": "Yellow",
+      "name": "Dog Scarf",
+      "define": "SCARF_DOG_01"
+    },
+    {
+      "item_id": 440,
+      "variationName": "Summer",
+      "name": "Dog Scarf",
+      "define": "SCARF_DOG_02"
+    },
+    {
+      "item_id": 441,
+      "variationName": "Red",
+      "name": "Dog Scarf",
+      "define": "SCARF_DOG_03"
+    },
+    {
+      "item_id": 442,
+      "variationName": "Green",
+      "name": "Dog Scarf",
+      "define": "SCARF_DOG_04"
+    },
+    {
+      "item_id": 443,
+      "variationName": "Blue",
+      "name": "Dog Scarf",
+      "define": "SCARF_DOG_05"
+    },
+    {
+      "item_id": 444,
+      "variationName": "Black",
+      "name": "Dog Scarf",
+      "define": "SCARF_DOG_06"
+    },
+    {
+      "item_id": 445,
+      "variationName": "Winter Camo",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_01"
+    },
+    {
+      "item_id": 446,
+      "variationName": "Arid Camo",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_02"
+    },
+    {
+      "item_id": 447,
+      "variationName": "NOT USED",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_03"
+    },
+    {
+      "item_id": 448,
+      "variationName": "Stars and Stripes",
+      "name": "Bandana",
+      "define": "BANDANA_01"
+    },
+    {
+      "item_id": 449,
+      "variationName": "Brown",
+      "name": "Bandana",
+      "define": "BANDANA_02"
+    },
+    {
+      "item_id": 450,
+      "variationName": "Green",
+      "name": "Bandana",
+      "define": "BANDANA_03"
+    },
+    {
+      "item_id": 451,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_05"
+    },
+    {
+      "item_id": 452,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_06"
+    },
+    {
+      "item_id": 453,
+      "variationName": "Sneaky 3D Fall Forest Camo",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_07"
+    },
+    {
+      "item_id": 454,
+      "variationName": "El Bisonte",
+      "name": ".454 Revolver",
+      "define": "REVOLVER_454_02"
+    },
+    {
+      "item_id": 455,
+      "variationName": "Sneaky 3D Arid Camo",
+      "name": "Dog Vest",
+      "define": "DOG_VEST_08"
+    },
+    {
+      "item_id": 456,
+      "variationName": "Black",
+      "name": "16x50mm Spotting Scope",
+      "define": "SPOTTING_SCOPE_01"
+    },
+    {
+      "item_id": 457,
+      "variationName": "Red",
+      "name": "Marker Flag",
+      "define": "MARKER_FLAG_01"
+    },
+    {
+      "item_id": 458,
+      "variationName": "Blue",
+      "name": "Marker Flag",
+      "define": "MARKER_FLAG_02"
+    },
+    {
+      "item_id": 459,
+      "variationName": "Black",
+      "name": "Marker Flag",
+      "define": "MARKER_FLAG_03"
+    },
+    {
+      "item_id": 460,
+      "variationName": "Orange",
+      "name": "Marker Flag",
+      "define": "MARKER_FLAG_04"
+    },
+    {
+      "item_id": 461,
+      "variationName": "Yellow",
+      "name": "Marker Flag",
+      "define": "MARKER_FLAG_05"
+    },
+    {
+      "item_id": 462,
+      "variationName": "White",
+      "name": "Marker Flag",
+      "define": "MARKER_FLAG_06"
+    },
+    {
+      "item_id": 463,
+      "variationName": "Small Pack",
+      "name": "Dog Treats",
+      "define": "DOG_TREAT_01"
+    },
+    {
+      "item_id": 464,
+      "variationName": "Clear",
+      "name": "Hunting Glasses",
+      "define": "HUNTING_GLASSES_01"
+    },
+    {
+      "item_id": 465,
+      "variationName": "Tinted",
+      "name": "Hunting Glasses",
+      "define": "HUNTING_GLASSES_02"
+    },
+    {
+      "item_id": 466,
+      "variationName": "Yellow",
+      "name": "Hunting Glasses",
+      "define": "HUNTING_GLASSES_03"
+    },
+    {
+      "item_id": 467,
+      "variationName": "Black Leather",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_12"
+    },
+    {
+      "item_id": 468,
+      "variationName": "Brown Leather",
+      "name": "Dog Collar",
+      "define": "DOG_COLLAR_13"
+    },
+    {
+      "item_id": 469,
+      "variationName": "Fox Red",
+      "name": "Male Retriever",
+      "define": "DOG_RETRIEVER_07"
+    },
+    {
+      "item_id": 470,
+      "variationName": "Fox Red",
+      "name": "Female Retriever",
+      "define": "DOG_RETRIEVER_08"
+    },
+    {
+      "item_id": 471,
+      "variationName": "Silver",
+      "name": "2-6x20mm Handgun Scope",
+      "define": "HANDGUN_SCOPE_03"
+    },
+    {
+      "item_id": 472,
+      "variationName": "Black",
+      "name": "2-6x20mm Handgun Scope",
+      "define": "HANDGUN_SCOPE_04"
+    },
+    {
+      "item_id": 473,
+      "variationName": "White",
+      "name": "Male Retriever",
+      "define": "DOG_RETRIEVER_09"
+    },
+    {
+      "item_id": 474,
+      "variationName": "White",
+      "name": "Female Retriever",
+      "define": "DOG_RETRIEVER_10"
+    },
+    {
+      "item_id": 475,
+      "variationName": "Medium Pack",
+      "name": "Dog Treats",
+      "define": "DOG_TREAT_02"
+    },
+    {
+      "item_id": 476,
+      "variationName": "Large Pack",
+      "name": "Dog Treats",
+      "define": "DOG_TREAT_03"
+    },
+    {
+      "item_id": 477,
+      "variationName": "Extra Large Pack",
+      "name": "Dog Treats",
+      "define": "DOG_TREAT_04"
+    },
+    {
+      "item_id": 478,
+      "variationName": "Red",
+      "name": "Lumberjack Hat",
+      "define": "LUMBERJACK_HAT_01"
+    },
+    {
+      "item_id": 479,
+      "variationName": "Brown",
+      "name": "Lumberjack Hat",
+      "define": "LUMBERJACK_HAT_02"
+    },
+    {
+      "item_id": 480,
+      "variationName": "Spinning Wings",
+      "name": "Male Mallard Decoy",
+      "define": "MALLARD_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 481,
+      "variationName": "Flapping Wings",
+      "name": "Canada Goose Decoy",
+      "define": "GOOSE_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 482,
+      "variationName": "Laminated Wood",
+      "name": ".45-70 Government Lever Action Rifle",
+      "define": "LEVER_ACTION_RIFLE_4570_01"
+    },
+    {
+      "item_id": 483,
+      "variationName": null,
+      "name": ".45-70 Government",
+      "define": "AMMUNITION_4570"
+    },
+    {
+      "item_id": 484,
+      "variationName": null,
+      "name": "Arctic Fox License (1 day)",
+      "define": "ARCTIC_FOX_LICENSE_1"
+    },
+    {
+      "item_id": 485,
+      "variationName": null,
+      "name": "Arctic Fox License (7 days)",
+      "define": "ARCTIC_FOX_LICENSE_7"
+    },
+    {
+      "item_id": 486,
+      "variationName": null,
+      "name": "Arctic Fox License (28 days)",
+      "define": "ARCTIC_FOX_LICENSE_28"
+    },
+    {
+      "item_id": 487,
+      "variationName": null,
+      "name": "Bison License (1 day)",
+      "define": "BISON_LICENSE_1"
+    },
+    {
+      "item_id": 488,
+      "variationName": null,
+      "name": "Bison License (7 days)",
+      "define": "BISON_LICENSE_7"
+    },
+    {
+      "item_id": 489,
+      "variationName": null,
+      "name": "Bison License (28 days)",
+      "define": "BISON_LICENSE_28"
+    },
+    {
+      "item_id": 490,
+      "variationName": null,
+      "name": "Snowshoe Hare License (1 day)",
+      "define": "SNOWSHOE_HARE_LICENSE_1"
+    },
+    {
+      "item_id": 491,
+      "variationName": null,
+      "name": "Snowshoe Hare License (7 days)",
+      "define": "SNOWSHOE_HARE_LICENSE_7"
+    },
+    {
+      "item_id": 492,
+      "variationName": null,
+      "name": "Snowshoe Hare License (28 days)",
+      "define": "SNOWSHOE_HARE_LICENSE_28"
+    },
+    {
+      "item_id": 493,
+      "variationName": null,
+      "name": "Sitka License (1 day)",
+      "define": "SITKA_DEER_LICENSE_1"
+    },
+    {
+      "item_id": 494,
+      "variationName": null,
+      "name": "Sitka License (7 days)",
+      "define": "SITKA_DEER_LICENSE_7"
+    },
+    {
+      "item_id": 495,
+      "variationName": null,
+      "name": "Sitka License (28 days)",
+      "define": "SITKA_DEER_LICENSE_28"
+    },
+    {
+      "item_id": 496,
+      "variationName": "Engraved",
+      "name": ".45-70 Government Lever Action Rifle",
+      "define": "LEVER_ACTION_RIFLE_4570_02"
+    },
+    {
+      "item_id": 497,
+      "variationName": "Blue",
+      "name": "Basic Arctic Jacket",
+      "define": "ARCTIC_JACKET_01"
+    },
+    {
+      "item_id": 498,
+      "variationName": "Dark Blue",
+      "name": "Basic Arctic Pants",
+      "define": "ARCTIC_PANTS_01"
+    },
+    {
+      "item_id": 499,
+      "variationName": "Blue",
+      "name": "Basic Arctic Boots",
+      "define": "ARCTIC_BOOTS_01"
+    },
+    {
+      "item_id": 500,
+      "variationName": "Orange",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT09"
+    },
+    {
+      "item_id": 501,
+      "variationName": "Yellow",
+      "name": "Male Retriever",
+      "define": "DOG_RETRIEVER_01"
+    },
+    {
+      "item_id": 502,
+      "variationName": "Yellow",
+      "name": "Female Retriever",
+      "define": "DOG_RETRIEVER_02"
+    },
+    {
+      "item_id": 503,
+      "variationName": "Chocolate",
+      "name": "Male Retriever",
+      "define": "DOG_RETRIEVER_03"
+    },
+    {
+      "item_id": 504,
+      "variationName": "Chocolate",
+      "name": "Female Retriever",
+      "define": "DOG_RETRIEVER_04"
+    },
+    {
+      "item_id": 505,
+      "variationName": "Black",
+      "name": "Male Retriever",
+      "define": "DOG_RETRIEVER_05"
+    },
+    {
+      "item_id": 506,
+      "variationName": "Black",
+      "name": "Female Retriever",
+      "define": "DOG_RETRIEVER_06"
+    },
+    {
+      "item_id": 507,
+      "variationName": "Hematite",
+      "name": "Summer Fiesta Tournament Tier 1 Ticket",
+      "define": "TOURNAMENT_HEMATITE_TICKET_EVENT"
+    },
+    {
+      "item_id": 508,
+      "variationName": "Bronze",
+      "name": "Summer Fiesta Tournament Tier 2 Ticket",
+      "define": "TOURNAMENT_BRONZE_TICKET_EVENT"
+    },
+    {
+      "item_id": 509,
+      "variationName": "Silver",
+      "name": "Summer Fiesta Tournament Tier 3 Ticket",
+      "define": "TOURNAMENT_SILVER_TICKET_EVENT"
+    },
+    {
+      "item_id": 510,
+      "variationName": "Gold",
+      "name": "Summer Fiesta Tournament Tier 4 Ticket",
+      "define": "TOURNAMENT_GOLD_TICKET_EVENT"
+    },
+    {
+      "item_id": 511,
+      "variationName": "Silver",
+      "name": "Whiterime Warm-Up Marathon Ticket",
+      "define": "WHITERIME_CLOTHING_COMPETITION"
+    },
+    {
+      "item_id": 512,
+      "variationName": "Blue",
+      "name": "Basic Arctic Hat",
+      "define": "ARCTIC_HAT_01"
+    },
+    {
+      "item_id": 513,
+      "variationName": "Dark Blue",
+      "name": "Basic Arctic Scarf",
+      "define": "ARCTIC_FACE_SCARF_01"
+    },
+    {
+      "item_id": 514,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Basic Arctic Jacket",
+      "define": "ARCTIC_JACKET_02"
+    },
+    {
+      "item_id": 515,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Basic Arctic Pants",
+      "define": "ARCTIC_PANTS_02"
+    },
+    {
+      "item_id": 516,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Basic Arctic Boots",
+      "define": "ARCTIC_BOOTS_02"
+    },
+    {
+      "item_id": 517,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Basic Arctic Gloves",
+      "define": "ARCTIC_GLOVES_02"
+    },
+    {
+      "item_id": 518,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Basic Arctic Hat",
+      "define": "ARCTIC_HAT_02"
+    },
+    {
+      "item_id": 519,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Basic Arctic Scarf",
+      "define": "ARCTIC_FACE_SCARF_02"
+    },
+    {
+      "item_id": 520,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND06"
+    },
+    {
+      "item_id": 521,
+      "variationName": "Winter Camo",
+      "name": "Tree Stand",
+      "define": "TREE_STAND02"
+    },
+    {
+      "item_id": 522,
+      "variationName": "Winter Camo",
+      "name": "Tripod Stand",
+      "define": "TRIPOD_STAND02"
+    },
+    {
+      "item_id": 523,
+      "variationName": "Winter Camo",
+      "name": ".300 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_WINTER_01"
+    },
+    {
+      "item_id": 524,
+      "variationName": "Winter Camo",
+      "name": ".22 \"Plinkington\" Semi-Automatic Rifle",
+      "define": "RIFLE_SEMI_AUTO_02"
+    },
+    {
+      "item_id": 525,
+      "variationName": "Blue",
+      "name": "Basic Arctic Gloves",
+      "define": "ARCTIC_GLOVES_01"
+    },
+    {
+      "item_id": 526,
+      "variationName": "Bare Wood",
+      "name": "Deployable Hunting Tower",
+      "define": "DEPLOYABLE_HUNTING_TOWER_02"
+    },
+    {
+      "item_id": 527,
+      "variationName": "The Mule",
+      "name": ".45 Long Colt Revolver",
+      "define": "REVOLVER_454_03"
+    },
+    {
+      "item_id": 528,
+      "variationName": "The Stallion",
+      "name": ".45 Long Colt Revolver",
+      "define": "REVOLVER_454_04"
+    },
+    {
+      "item_id": 529,
+      "variationName": "Red",
+      "name": "Basic Arctic Boots",
+      "define": "ARCTIC_BOOTS_03"
+    },
+    {
+      "item_id": 530,
+      "variationName": "Red",
+      "name": "Basic Arctic Gloves",
+      "define": "ARCTIC_GLOVES_03"
+    },
+    {
+      "item_id": 531,
+      "variationName": "Red",
+      "name": "Basic Arctic Hat",
+      "define": "ARCTIC_HAT_03"
+    },
+    {
+      "item_id": 532,
+      "variationName": "Red",
+      "name": "Basic Arctic Jacket",
+      "define": "ARCTIC_JACKET_03"
+    },
+    {
+      "item_id": 533,
+      "variationName": "Red",
+      "name": "Basic Arctic Pants",
+      "define": "ARCTIC_PANTS_03"
+    },
+    {
+      "item_id": 534,
+      "variationName": "Black",
+      "name": "Basic Arctic Scarf",
+      "define": "ARCTIC_FACE_SCARF_03"
+    },
+    {
+      "item_id": 535,
+      "variationName": "Green",
+      "name": "Basic Arctic Boots",
+      "define": "ARCTIC_BOOTS_04"
+    },
+    {
+      "item_id": 536,
+      "variationName": "Green",
+      "name": "Basic Arctic Gloves",
+      "define": "ARCTIC_GLOVES_04"
+    },
+    {
+      "item_id": 537,
+      "variationName": "Green",
+      "name": "Basic Arctic Hat",
+      "define": "ARCTIC_HAT_04"
+    },
+    {
+      "item_id": 538,
+      "variationName": "Green",
+      "name": "Basic Arctic Jacket",
+      "define": "ARCTIC_JACKET_04"
+    },
+    {
+      "item_id": 539,
+      "variationName": "Green",
+      "name": "Basic Arctic Pants",
+      "define": "ARCTIC_PANTS_04"
+    },
+    {
+      "item_id": 540,
+      "variationName": "Green",
+      "name": "Basic Arctic Scarf",
+      "define": "ARCTIC_FACE_SCARF_04"
+    },
+    {
+      "item_id": 541,
+      "variationName": "Beige",
+      "name": "Basic Arctic Boots",
+      "define": "ARCTIC_BOOTS_05"
+    },
+    {
+      "item_id": 542,
+      "variationName": "Beige",
+      "name": "Basic Arctic Gloves",
+      "define": "ARCTIC_GLOVES_05"
+    },
+    {
+      "item_id": 543,
+      "variationName": "Beige",
+      "name": "Basic Arctic Hat",
+      "define": "ARCTIC_HAT_05"
+    },
+    {
+      "item_id": 544,
+      "variationName": "Beige",
+      "name": "Basic Arctic Jacket",
+      "define": "ARCTIC_JACKET_05"
+    },
+    {
+      "item_id": 545,
+      "variationName": "Beige",
+      "name": "Basic Arctic Pants",
+      "define": "ARCTIC_PANTS_05"
+    },
+    {
+      "item_id": 546,
+      "variationName": "Beige",
+      "name": "Basic Arctic Scarf",
+      "define": "ARCTIC_FACE_SCARF_05"
+    },
+    {
+      "item_id": 547,
+      "variationName": "Idle Water",
+      "name": "Male Northern Pintail Decoy",
+      "define": "PINTAIL_DECOY_01"
+    },
+    {
+      "item_id": 548,
+      "variationName": "Idle Water",
+      "name": "Female Northern Pintail Decoy",
+      "define": "PINTAIL_DECOY_02"
+    },
+    {
+      "item_id": 549,
+      "variationName": "Plastic",
+      "name": "Northern Pintail Long Range Caller",
+      "define": "PINTAIL_CALLER_01"
+    },
+    {
+      "item_id": 550,
+      "variationName": "Dark",
+      "name": "Artisan",
+      "define": "MOVEMBER_MOUSTACHE_07"
+    },
+    {
+      "item_id": 551,
+      "variationName": "Light",
+      "name": "Artisan",
+      "define": "MOVEMBER_MOUSTACHE_08"
+    },
+    {
+      "item_id": 552,
+      "variationName": "Dark",
+      "name": "Showstopper",
+      "define": "MOVEMBER_MOUSTACHE_09"
+    },
+    {
+      "item_id": 553,
+      "variationName": "Light",
+      "name": "Showstopper",
+      "define": "MOVEMBER_MOUSTACHE_10"
+    },
+    {
+      "item_id": 554,
+      "variationName": "Dark",
+      "name": "The Bat",
+      "define": "MOVEMBER_MOUSTACHE_11"
+    },
+    {
+      "item_id": 555,
+      "variationName": "Light",
+      "name": "The Bat",
+      "define": "MOVEMBER_MOUSTACHE_12"
+    },
+    {
+      "item_id": 556,
+      "variationName": "Dark",
+      "name": "Walrus",
+      "define": "MOVEMBER_MOUSTACHE_13"
+    },
+    {
+      "item_id": 557,
+      "variationName": "Light",
+      "name": "Walrus",
+      "define": "MOVEMBER_MOUSTACHE_14"
+    },
+    {
+      "item_id": 558,
+      "variationName": null,
+      "name": "Sitka Deer Scent Spray",
+      "define": "SITKA_DEER_SCENT"
+    },
+    {
+      "item_id": 559,
+      "variationName": "Idle Water",
+      "name": "Male American Black Duck Decoy",
+      "define": "AMERICAN_BLACK_DUCK_DECOY_01"
+    },
+    {
+      "item_id": 560,
+      "variationName": "Idle Water",
+      "name": "Female American Black Duck Decoy",
+      "define": "AMERICAN_BLACK_DUCK_DECOY_02"
+    },
+    {
+      "item_id": 561,
+      "variationName": "not used",
+      "name": "American Black Duck Long Range Caller",
+      "define": "AMERICAN_BLACK_DUCK_CALLER_01"
+    },
+    {
+      "item_id": 562,
+      "variationName": "not used",
+      "name": "American Black Duck Short Range Caller",
+      "define": "AMERICAN_BLACK_DUCK_CALLER_02"
+    },
+    {
+      "item_id": 563,
+      "variationName": "Green",
+      "name": "Dog Winter Vest",
+      "define": "DOG_VEST_09"
+    },
+    {
+      "item_id": 564,
+      "variationName": "Beige",
+      "name": "Dog Winter Vest",
+      "define": "DOG_VEST_10"
+    },
+    {
+      "item_id": 565,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Dog Winter Vest",
+      "define": "DOG_VEST_11"
+    },
+    {
+      "item_id": 566,
+      "variationName": "Blue",
+      "name": "Dog Winter Vest",
+      "define": "DOG_VEST_12"
+    },
+    {
+      "item_id": 567,
+      "variationName": "Red",
+      "name": "Dog Winter Vest",
+      "define": "DOG_VEST_13"
+    },
+    {
+      "item_id": 568,
+      "variationName": "Winter Camo",
+      "name": "Reverse Draw Crossbow",
+      "define": "CROSSBOW_04"
+    },
+    {
+      "item_id": 569,
+      "variationName": "Polished Wood",
+      "name": "Gadwall Short Range Caller",
+      "define": "GADWALL_SHORT_RANGE_CALLER_01"
+    },
+    {
+      "item_id": 570,
+      "variationName": "Idle Water",
+      "name": "Male Gadwall Decoy",
+      "define": "GADWALL_DECOY_01"
+    },
+    {
+      "item_id": 571,
+      "variationName": "Idle Water",
+      "name": "Female Gadwall Decoy",
+      "define": "GADWALL_DECOY_02"
+    },
+    {
+      "item_id": 572,
+      "variationName": null,
+      "name": "Northern Pintail License (1 day)",
+      "define": "PINTAIL_LICENSE_1"
+    },
+    {
+      "item_id": 573,
+      "variationName": null,
+      "name": "Northern Pintail License (7 days)",
+      "define": "PINTAIL_LICENSE_7"
+    },
+    {
+      "item_id": 574,
+      "variationName": null,
+      "name": "Northern Pintail License (28 days)",
+      "define": "PINTAIL_LICENSE_28"
+    },
+    {
+      "item_id": 575,
+      "variationName": null,
+      "name": "American Black Duck License (1 day)",
+      "define": "AMERICAN_BLACK_DUCK_LICENSE_1"
+    },
+    {
+      "item_id": 576,
+      "variationName": null,
+      "name": "American Black Duck License (7 days)",
+      "define": "AMERICAN_BLACK_DUCK_LICENSE_7"
+    },
+    {
+      "item_id": 577,
+      "variationName": null,
+      "name": "American Black Duck License (28 days)",
+      "define": "AMERICAN_BLACK_DUCK_LICENSE_28"
+    },
+    {
+      "item_id": 578,
+      "variationName": null,
+      "name": "Gadwall License (1 day)",
+      "define": "GADWALL_LICENSE_1"
+    },
+    {
+      "item_id": 579,
+      "variationName": null,
+      "name": "Gadwall License (7 days)",
+      "define": "GADWALL_LICENSE_7"
+    },
+    {
+      "item_id": 580,
+      "variationName": null,
+      "name": "Gadwall License (28 days)",
+      "define": "GADWALL_LICENSE_28"
+    },
+    {
+      "item_id": 581,
+      "variationName": "Knitted",
+      "name": "Holiday Mittens",
+      "define": "HOLIDAY_GLOVES_01"
+    },
+    {
+      "item_id": 582,
+      "variationName": "Traditional",
+      "name": "Arctic Jacket",
+      "define": "TRADITIONAL_ARCTIC_JACKET_01"
+    },
+    {
+      "item_id": 583,
+      "variationName": "Traditional",
+      "name": "Arctic Pants",
+      "define": "TRADITIONAL_ARCTIC_PANTS_01"
+    },
+    {
+      "item_id": 584,
+      "variationName": "Traditional",
+      "name": "Arctic Hat",
+      "define": "TRADITIONAL_ARCTIC_HAT_01"
+    },
+    {
+      "item_id": 585,
+      "variationName": "Traditional",
+      "name": "Arctic Gloves",
+      "define": "TRADITIONAL_ARCTIC_GLOVES_01"
+    },
+    {
+      "item_id": 586,
+      "variationName": "Traditional",
+      "name": "Arctic Boots",
+      "define": "TRADITIONAL_ARCTIC_BOOTS_01"
+    },
+    {
+      "item_id": 587,
+      "variationName": "Traditional",
+      "name": "Snow Goggles",
+      "define": "TRADITIONAL_ARCTIC_SUNGLASSES_01"
+    },
+    {
+      "item_id": 588,
+      "variationName": "Classic",
+      "name": "7.62x54R Bolt Action Rifle",
+      "define": "MOSIN_NAGANT_01"
+    },
+    {
+      "item_id": 589,
+      "variationName": null,
+      "name": "7.62x54R SP Ammunition",
+      "define": "AMMUNITION_762_01"
+    },
+    {
+      "item_id": 590,
+      "variationName": "Classic",
+      "name": "3.5x Rifle Scope",
+      "define": "RIFLE_SCOPE_MOSIN_NAGANT_01"
+    },
+    {
+      "item_id": 591,
+      "variationName": null,
+      "name": "Mule Deer License (1 day)",
+      "define": "MULE_DEER_LICENSE_1"
+    },
+    {
+      "item_id": 592,
+      "variationName": null,
+      "name": "Mule Deer License (7 days)",
+      "define": "MULE_DEER_LICENSE_7"
+    },
+    {
+      "item_id": 593,
+      "variationName": null,
+      "name": "Mule Deer License (28 days)",
+      "define": "MULE_DEER_LICENSE_28"
+    },
+    {
+      "item_id": 594,
+      "variationName": "Classic",
+      "name": ".45-70 Buffalo Rifle",
+      "define": "BUFFALO_RIFLE_4570_01"
+    },
+    {
+      "item_id": 595,
+      "variationName": "Classic",
+      "name": "6x20mm Scope",
+      "define": "BUFFALO_RIFLE_SCOPE_01"
+    },
+    {
+      "item_id": 596,
+      "variationName": null,
+      "name": ".45 Long Colt Handgun",
+      "define": "AMMUNITION_45_LONG_COLT_01"
+    },
+    {
+      "item_id": 597,
+      "variationName": null,
+      "name": "Polar Bear License (1 day)",
+      "define": "POLAR_BEAR_LICENSE_1"
+    },
+    {
+      "item_id": 598,
+      "variationName": null,
+      "name": "Polar Bear License (7 days)",
+      "define": "POLAR_BEAR_LICENSE_7"
+    },
+    {
+      "item_id": 599,
+      "variationName": null,
+      "name": "Polar Bear License (28 days)",
+      "define": "POLAR_BEAR_LICENSE_28"
+    },
+    {
+      "item_id": 600,
+      "variationName": "Winter Camo",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT10"
+    },
+    {
+      "item_id": 601,
+      "variationName": "Spinning Wings",
+      "name": "Male Gadwall Decoy",
+      "define": "GADWALL_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 602,
+      "variationName": "Spinning Wings",
+      "name": "Male American Black Duck Decoy",
+      "define": "AMERICAN_BLACK_DUCK_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 603,
+      "variationName": "Spinning Wings",
+      "name": "Male Northern Pintail Decoy",
+      "define": "PINTAIL_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 604,
+      "variationName": "Forest Green",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT11"
+    },
+    {
+      "item_id": 605,
+      "variationName": "Wood",
+      "name": ".22 \"Plinkington\" Semi-Automatic Rifle",
+      "define": "RIFLE_SEMI_AUTO_03"
+    },
+    {
+      "item_id": 606,
+      "variationName": "Classic",
+      "name": ".30-06 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_3006_01"
+    },
+    {
+      "item_id": 607,
+      "variationName": null,
+      "name": ".30-06 Round Nose Ammunition",
+      "define": "LEVER_ACTION_BULLETS"
+    },
+    {
+      "item_id": 608,
+      "variationName": "Black",
+      "name": "Compound Bow \"Pulsar\"",
+      "define": "COMPOUND_BOW_03"
+    },
+    {
+      "item_id": 609,
+      "variationName": "Winter Camo",
+      "name": "Compound Bow \"Pulsar\"",
+      "define": "COMPOUND_BOW_04"
+    },
+    {
+      "item_id": 610,
+      "variationName": "Forest Camo",
+      "name": "Compound Bow \"Pulsar\"",
+      "define": "COMPOUND_BOW_05"
+    },
+    {
+      "item_id": 611,
+      "variationName": "Black",
+      "name": "5 Pin Compound Bow Sight",
+      "define": "BOW_SIGHT_02"
+    },
+    {
+      "item_id": 612,
+      "variationName": "Mishka",
+      "name": "Ushanka Hat",
+      "define": "RUSSIAN_USHANKA_HAT_03"
+    },
+    {
+      "item_id": 613,
+      "variationName": "Basic Camo",
+      "name": "Two Person Tree Stand",
+      "define": "DUAL_TREE_STAND_01"
+    },
+    {
+      "item_id": 614,
+      "variationName": "Carbon",
+      "name": ".243 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_243_01"
+    },
+    {
+      "item_id": 615,
+      "variationName": "Black",
+      "name": "2-10x42 Rifle Scope",
+      "define": "BASIC_RIFLE_SCOPE_01"
+    },
+    {
+      "item_id": 616,
+      "variationName": "Silver",
+      "name": "2-10x42 Rifle Scope",
+      "define": "BASIC_RIFLE_SCOPE_02"
+    },
+    {
+      "item_id": 617,
+      "variationName": "Traditional",
+      "name": "Cable-backed Bow",
+      "define": "CABLE_BACKED_BOW_01"
+    },
+    {
+      "item_id": 618,
+      "variationName": "Traditional",
+      "name": "Cable Backed Bow Arrows",
+      "define": "CABLE_BACK_BOW_ARROWS_01"
+    },
+    {
+      "item_id": 619,
+      "variationName": null,
+      "name": "Hunting Horn",
+      "define": "HUNTING_HORN_01"
+    },
+    {
+      "item_id": 620,
+      "variationName": "Wood",
+      "name": ".340 Weatherby Magnum Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_340_01"
+    },
+    {
+      "item_id": 621,
+      "variationName": null,
+      "name": ".340 Weatherby Magnum Ammunition",
+      "define": "AMMUNITION_340_01"
+    },
+    {
+      "item_id": 622,
+      "variationName": "Dark Coat",
+      "name": "Male Scent Hound",
+      "define": "DOG_SCENT_HOUND_01"
+    },
+    {
+      "item_id": 623,
+      "variationName": "Dark Coat",
+      "name": "Female Scent Hound",
+      "define": "DOG_SCENT_HOUND_02"
+    },
+    {
+      "item_id": 624,
+      "variationName": "Light Coat",
+      "name": "Male Scent Hound",
+      "define": "DOG_SCENT_HOUND_03"
+    },
+    {
+      "item_id": 625,
+      "variationName": "Light Coat",
+      "name": "Female Scent Hound",
+      "define": "DOG_SCENT_HOUND_04"
+    },
+    {
+      "item_id": 626,
+      "variationName": "Exclusive",
+      "name": "Almost Dev Jacket",
+      "define": "ALMOST_DEV_JACKET_01"
+    },
+    {
+      "item_id": 627,
+      "variationName": "Forest Camo",
+      "name": ".30-06 Lever Action Rifle",
+      "define": "LEVER_ACTION_RIFLE_02"
+    },
+    {
+      "item_id": 628,
+      "variationName": "Forest Camo",
+      "name": ".223 Semi-Automatic Rifle",
+      "define": "SEMI_AUTO_RIFLE_223_01"
+    },
+    {
+      "item_id": 629,
+      "variationName": "Forest Camo",
+      "name": "2-10x42 Rifle Scope",
+      "define": "BASIC_RIFLE_SCOPE_03"
+    },
+    {
+      "item_id": 630,
+      "variationName": "Fall Leaf Camo",
+      "name": "Ghillie Jacket",
+      "define": "GHILLIE_JACKET_02"
+    },
+    {
+      "item_id": 631,
+      "variationName": "Fall Leaf Camo",
+      "name": "Ghillie Pants",
+      "define": "GHILLIE_PANTS_02"
+    },
+    {
+      "item_id": 632,
+      "variationName": "Fall Leaf Camo",
+      "name": "Ghillie Hat",
+      "define": "GHILLIE_HAT_02"
+    },
+    {
+      "item_id": 633,
+      "variationName": "Fall Leaf Camo",
+      "name": "Ghillie Gloves",
+      "define": "GHILLIE_GLOVES_02"
+    },
+    {
+      "item_id": 634,
+      "variationName": "Fall Leaf Camo",
+      "name": "Ghillie Boots",
+      "define": "GHILLIE_BOOTS_02"
+    },
+    {
+      "item_id": 635,
+      "variationName": "Carved Wood",
+      "name": "Deer \"Grunt\" Call",
+      "define": "DEER_GRUNT_CALL_02"
+    },
+    {
+      "item_id": 636,
+      "variationName": null,
+      "name": "Sneakathon 2016 Entry Ticket",
+      "define": "SNEAKATHON_COMPETITION_TICKET_01"
+    },
+    {
+      "item_id": 637,
+      "variationName": "Engraved",
+      "name": ".308 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_308"
+    },
+    {
+      "item_id": 638,
+      "variationName": "Carbon",
+      "name": ".308 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_308_02"
+    },
+    {
+      "item_id": 639,
+      "variationName": null,
+      "name": "Classic Showdown: Team .30-06 Bolt Action Rifle Entry Ticket",
+      "define": "CLASSIC_SHOWDOWN_COMPETITION_TICKET_01"
+    },
+    {
+      "item_id": 640,
+      "variationName": null,
+      "name": "Classic Showdown: Team 7.62x54R Bolt Action Rifle Entry Ticket",
+      "define": "CLASSIC_SHOWDOWN_COMPETITION_TICKET_02"
+    },
+    {
+      "item_id": 641,
+      "variationName": null,
+      "name": "Classic Showdown: Team .303 British Bolt Action Rifle Entry Ticket",
+      "define": "CLASSIC_SHOWDOWN_COMPETITION_TICKET_03"
+    },
+    {
+      "item_id": 642,
+      "variationName": null,
+      "name": "Classic Showdown: Team 8x57 IS K98k Bolt Action Rifle Entry Ticket",
+      "define": "CLASSIC_SHOWDOWN_COMPETITION_TICKET_04"
+    },
+    {
+      "item_id": 643,
+      "variationName": "Forest Camo Mesh",
+      "name": "Two Person Tree Stand",
+      "define": "DUAL_TREE_STAND_02"
+    },
+    {
+      "item_id": 644,
+      "variationName": null,
+      "name": "European Rabbit License (1 day)",
+      "define": "EUROPEAN_RABBIT_LICENSE_1"
+    },
+    {
+      "item_id": 645,
+      "variationName": null,
+      "name": "European Rabbit License (7 days)",
+      "define": "EUROPEAN_RABBIT_LICENSE_7"
+    },
+    {
+      "item_id": 646,
+      "variationName": null,
+      "name": "European Rabbit License (28 days)",
+      "define": "EUROPEAN_RABBIT_LICENSE_28"
+    },
+    {
+      "item_id": 647,
+      "variationName": "Royal Edition",
+      "name": "7mm Magnum Bullpup Rifle",
+      "define": "BULLPUP_02"
+    },
+    {
+      "item_id": 648,
+      "variationName": "Exclusive",
+      "name": "Scent Hound Founder Collar",
+      "define": "DOG_COLLAR_14"
+    },
+    {
+      "item_id": 649,
+      "variationName": "Wood",
+      "name": ".243 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_243_02"
+    },
+    {
+      "item_id": 650,
+      "variationName": "Albania",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_01"
+    },
+    {
+      "item_id": 651,
+      "variationName": "Austria",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_02"
+    },
+    {
+      "item_id": 652,
+      "variationName": "Belgium",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_03"
+    },
+    {
+      "item_id": 653,
+      "variationName": "Croatia",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_04"
+    },
+    {
+      "item_id": 654,
+      "variationName": "Czech Republic",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_05"
+    },
+    {
+      "item_id": 655,
+      "variationName": "England",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_06"
+    },
+    {
+      "item_id": 656,
+      "variationName": "France",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_07"
+    },
+    {
+      "item_id": 657,
+      "variationName": "Germany",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_08"
+    },
+    {
+      "item_id": 658,
+      "variationName": "Hungary",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_09"
+    },
+    {
+      "item_id": 659,
+      "variationName": "Iceland",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_10"
+    },
+    {
+      "item_id": 660,
+      "variationName": "Italy",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_11"
+    },
+    {
+      "item_id": 661,
+      "variationName": "Northern Ireland",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_12"
+    },
+    {
+      "item_id": 662,
+      "variationName": "Poland",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_13"
+    },
+    {
+      "item_id": 663,
+      "variationName": "Portugal",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_14"
+    },
+    {
+      "item_id": 664,
+      "variationName": "Republic of Ireland",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_15"
+    },
+    {
+      "item_id": 665,
+      "variationName": "Romania",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_16"
+    },
+    {
+      "item_id": 666,
+      "variationName": "Sweden",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_17"
+    },
+    {
+      "item_id": 667,
+      "variationName": "Slovakia",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_18"
+    },
+    {
+      "item_id": 668,
+      "variationName": "Spain",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_19"
+    },
+    {
+      "item_id": 669,
+      "variationName": "Russia",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_20"
+    },
+    {
+      "item_id": 670,
+      "variationName": "Switzerland",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_21"
+    },
+    {
+      "item_id": 671,
+      "variationName": "Turkey",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_22"
+    },
+    {
+      "item_id": 672,
+      "variationName": "Ukraine",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_23"
+    },
+    {
+      "item_id": 673,
+      "variationName": "Wales",
+      "name": "Football Jamboree 2016 Shirt",
+      "define": "NATIONAL_SHIRT_24"
+    },
+    {
+      "item_id": 674,
+      "variationName": "South Paw",
+      "name": "Dog GPS",
+      "define": "DOG_GPS_COLLAR_01"
+    },
+    {
+      "item_id": 675,
+      "variationName": null,
+      "name": "Rock Ptarmigan License (1 day)",
+      "define": "ROCK_PTARMIGAN_LICENSE_1"
+    },
+    {
+      "item_id": 676,
+      "variationName": null,
+      "name": "Rock Ptarmigan License (7 days)",
+      "define": "ROCK_PTARMIGAN_LICENSE_7"
+    },
+    {
+      "item_id": 677,
+      "variationName": null,
+      "name": "Rock Ptarmigan License (28 days)",
+      "define": "ROCK_PTARMIGAN_LICENSE_28"
+    },
+    {
+      "item_id": 678,
+      "variationName": null,
+      "name": "Willow Ptarmigan License (1 day)",
+      "define": "WILLOW_PTARMIGAN_LICENSE_1"
+    },
+    {
+      "item_id": 679,
+      "variationName": null,
+      "name": "Willow Ptarmigan License (7 days)",
+      "define": "WILLOW_PTARMIGAN_LICENSE_7"
+    },
+    {
+      "item_id": 680,
+      "variationName": null,
+      "name": "Willow Ptarmigan License (28 days)",
+      "define": "WILLOW_PTARMIGAN_LICENSE_28"
+    },
+    {
+      "item_id": 681,
+      "variationName": "Forest Green",
+      "name": "Two Person Tripod Stand",
+      "define": "DUAL_TRIPOD_STAND_01"
+    },
+    {
+      "item_id": 682,
+      "variationName": "Black",
+      "name": "Deployable Target - Deer",
+      "define": "DEPLOYABLE_TARGET_01"
+    },
+    {
+      "item_id": 683,
+      "variationName": null,
+      "name": "Summer Fiesta 2016 Hardcore Competition Ticket",
+      "define": "SUMMER_FIESTA_2016_HARDCORE_TICKET_01"
+    },
+    {
+      "item_id": 684,
+      "variationName": "Blazing Orange",
+      "name": "Dog Backpack",
+      "define": "DOG_BACKPACK_01"
+    },
+    {
+      "item_id": 685,
+      "variationName": null,
+      "name": "Compound Showdown: Team Snakebite Entry Ticket",
+      "define": "COMPOUND_SHOWDOWN_COMPETITION_TICKET_01"
+    },
+    {
+      "item_id": 686,
+      "variationName": null,
+      "name": "Compound Showdown: Team Parker Python Entry Ticket",
+      "define": "COMPOUND_SHOWDOWN_COMPETITION_TICKET_02"
+    },
+    {
+      "item_id": 687,
+      "variationName": null,
+      "name": "Compound Showdown: Team Pulsar Entry Ticket",
+      "define": "COMPOUND_SHOWDOWN_COMPETITION_TICKET_03"
+    },
+    {
+      "item_id": 688,
+      "variationName": null,
+      "name": "Rocky Mountain Elk Scent Spray",
+      "define": "ROCKY_MOUNTAIN_ELK_SCENT"
+    },
+    {
+      "item_id": 689,
+      "variationName": "10 Uses",
+      "name": "Bear Repellent",
+      "define": "BEAR_REPELLENT_01"
+    },
+    {
+      "item_id": 690,
+      "variationName": null,
+      "name": "White-tailed Ptarmigan License (1 day)",
+      "define": "WHITE_TAILED_PTARMIGAN_LICENSE_1"
+    },
+    {
+      "item_id": 691,
+      "variationName": null,
+      "name": "White-tailed Ptarmigan License (7 days)",
+      "define": "WHITE_TAILED_PTARMIGAN_LICENSE_7"
+    },
+    {
+      "item_id": 692,
+      "variationName": null,
+      "name": "White-tailed Ptarmigan License (28 days)",
+      "define": "WHITE_TAILED_PTARMIGAN_LICENSE_28"
+    },
+    {
+      "item_id": 693,
+      "variationName": null,
+      "name": "Grizzly Bear License (1 day)",
+      "define": "GRIZZLY_BEAR_LICENSE_1"
+    },
+    {
+      "item_id": 694,
+      "variationName": null,
+      "name": "Grizzly Bear License (7 days)",
+      "define": "GRIZZLY_BEAR_LICENSE_7"
+    },
+    {
+      "item_id": 695,
+      "variationName": null,
+      "name": "Grizzly Bear License (28 days)",
+      "define": "GRIZZLY_BEAR_LICENSE_28"
+    },
+    {
+      "item_id": 696,
+      "variationName": null,
+      "name": "Bighorn Sheep License (1 day)",
+      "define": "BIGHORN_SHEEP_LICENSE_1"
+    },
+    {
+      "item_id": 697,
+      "variationName": null,
+      "name": "Bighorn Sheep License (7 days)",
+      "define": "BIGHORN_SHEEP_LICENSE_7"
+    },
+    {
+      "item_id": 698,
+      "variationName": null,
+      "name": "Bighorn Sheep License (28 days)",
+      "define": "BIGHORN_SHEEP_LICENSE_28"
+    },
+    {
+      "item_id": 699,
+      "variationName": null,
+      "name": "Rocky Mountain Elk License (1 day)",
+      "define": "ROCKY_MOUNTAIN_ELK_LICENSE_1"
+    },
+    {
+      "item_id": 700,
+      "variationName": null,
+      "name": "Rocky Mountain Elk License (7 days)",
+      "define": "ROCKY_MOUNTAIN_ELK_LICENSE_7"
+    },
+    {
+      "item_id": 701,
+      "variationName": null,
+      "name": "Rocky Mountain Elk License (28 days)",
+      "define": "ROCKY_MOUNTAIN_ELK_LICENSE_28"
+    },
+    {
+      "item_id": 702,
+      "variationName": null,
+      "name": "Feral Goat License (1 day)",
+      "define": "FERAL_GOAT_LICENSE_1"
+    },
+    {
+      "item_id": 703,
+      "variationName": "Dasher",
+      "name": "HunterMate Minigame",
+      "define": "GAME_DASHER"
+    },
+    {
+      "item_id": 704,
+      "variationName": null,
+      "name": "Wolf \"Elk Calf\" Caller",
+      "define": "WOLF_CALLER"
+    },
+    {
+      "item_id": 705,
+      "variationName": "Grey Wolf",
+      "name": ".270 Bolt Action Rifle",
+      "define": "WIN_BOLT_270_RIFLE_03"
+    },
+    {
+      "item_id": 706,
+      "variationName": null,
+      "name": "Grey Wolf License (1 day)",
+      "define": "GREY_WOLF_LICENSE_1"
+    },
+    {
+      "item_id": 707,
+      "variationName": null,
+      "name": "Grey Wolf License (7 days)",
+      "define": "GREY_WOLF_LICENSE_7"
+    },
+    {
+      "item_id": 708,
+      "variationName": null,
+      "name": "Grey Wolf License (28 days)",
+      "define": "GREY_WOLF_LICENSE_28"
+    },
+    {
+      "item_id": 709,
+      "variationName": "Charcoal",
+      "name": "Holiday Sweater",
+      "define": "HolidaySweater02"
+    },
+    {
+      "item_id": 710,
+      "variationName": "Charcoal",
+      "name": "Holiday Beanie",
+      "define": "HolidayBeanie02"
+    },
+    {
+      "item_id": 711,
+      "variationName": "Charcoal",
+      "name": "Holiday Mittens",
+      "define": "Holiday_Mittens_02"
+    },
+    {
+      "item_id": 712,
+      "variationName": "Constant",
+      "name": "Shooting Tripod Rest",
+      "define": "TRIPOD_REST_01"
+    },
+    {
+      "item_id": 713,
+      "variationName": null,
+      "name": "Feral Goat License (7 days)",
+      "define": "FERAL_GOAT_LICENSE_7"
+    },
+    {
+      "item_id": 714,
+      "variationName": null,
+      "name": "Feral Goat License (28 days)",
+      "define": "FERAL_GOAT_LICENSE_28"
+    },
+    {
+      "item_id": 715,
+      "variationName": null,
+      "name": "Dall Sheep License (1 day)",
+      "define": "DALL_SHEEP_LICENSE_1"
+    },
+    {
+      "item_id": 716,
+      "variationName": null,
+      "name": "Dall Sheep License (7 days)",
+      "define": "DALL_SHEEP_LICENSE_7"
+    },
+    {
+      "item_id": 717,
+      "variationName": null,
+      "name": "Dall Sheep License (28 days)",
+      "define": "DALL_SHEEP_LICENSE_28"
+    },
+    {
+      "item_id": 718,
+      "variationName": "Standard",
+      "name": "16 GA Side By Side Shotgun",
+      "define": "16GA_SIDE_BY_SIDE_SHOTGUN"
+    },
+    {
+      "item_id": 719,
+      "variationName": null,
+      "name": "16 GA Slug Shells",
+      "define": "16GA_SLUG_BULLETS"
+    },
+    {
+      "item_id": 720,
+      "variationName": null,
+      "name": "16 GA Buckshot Shells",
+      "define": "16GA_BUCKSHOT_BULLETS"
+    },
+    {
+      "item_id": 721,
+      "variationName": null,
+      "name": "16 GA Birdshot Shells",
+      "define": "16GA_TURKEY_BULLETS"
+    },
+    {
+      "item_id": 722,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Dog Backpack",
+      "define": "DOG_BACKPACK_02"
+    },
+    {
+      "item_id": 723,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Dog backpack",
+      "define": "DOG_BACKPACK_03"
+    },
+    {
+      "item_id": 724,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Dog backpack",
+      "define": "DOG_BACKPACK_04"
+    },
+    {
+      "item_id": 725,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Dog backpack",
+      "define": "DOG_BACKPACK_05"
+    },
+    {
+      "item_id": 726,
+      "variationName": "Happy Camper",
+      "name": "Dog backpack",
+      "define": "DOG_BACKPACK_06"
+    },
+    {
+      "item_id": 727,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Dog backpack",
+      "define": "DOG_BACKPACK_07"
+    },
+    {
+      "item_id": 728,
+      "variationName": "Call of the Wild",
+      "name": ".270 Bolt Action Rifle",
+      "define": "WIN_BOLT_270_RIFLE_04"
+    },
+    {
+      "item_id": 729,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Dog Backpack",
+      "define": "DOG_BACKPACK_08"
+    },
+    {
+      "item_id": 730,
+      "variationName": "Heartful",
+      "name": "Dog Backpack",
+      "define": "DOG_BACKPACK_09"
+    },
+    {
+      "item_id": 731,
+      "variationName": "Pensive Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_1"
+    },
+    {
+      "item_id": 732,
+      "variationName": "Solemn Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_2"
+    },
+    {
+      "item_id": 733,
+      "variationName": "Weary Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_3"
+    },
+    {
+      "item_id": 734,
+      "variationName": "Small Game Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_4"
+    },
+    {
+      "item_id": 735,
+      "variationName": "Gregarious Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_5"
+    },
+    {
+      "item_id": 736,
+      "variationName": "Reverent Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_6"
+    },
+    {
+      "item_id": 737,
+      "variationName": "Casual Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_7"
+    },
+    {
+      "item_id": 738,
+      "variationName": "Humble Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_8"
+    },
+    {
+      "item_id": 739,
+      "variationName": "Deer Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_9"
+    },
+    {
+      "item_id": 740,
+      "variationName": "Serene Hunter",
+      "name": "Trophy Shot Pose",
+      "define": "TROPHY_SHOT_POSE_10"
+    },
+    {
+      "item_id": 741,
+      "variationName": "Blue",
+      "name": "Goat Mineral Feeder",
+      "define": "GOAT_MINERAL_FEEDER"
+    },
+    {
+      "item_id": 742,
+      "variationName": null,
+      "name": "Mineral Block",
+      "define": "MINERAL_BLOCK"
+    },
+    {
+      "item_id": 744,
+      "variationName": null,
+      "name": "Taxidermy (immediate)",
+      "define": "TAXIDERMIZE_IMMEDIATE"
+    },
+    {
+      "item_id": 745,
+      "variationName": null,
+      "name": "Taxidermy (delayed)",
+      "define": "TAXIDERMIZE_DELAYED"
+    },
+    {
+      "item_id": 746,
+      "variationName": "Classy",
+      "name": "Trophy Lodge",
+      "define": "TROPHY_LODGE_CLASSY"
+    },
+    {
+      "item_id": 747,
+      "variationName": "Sneaky 3D Arctic Winter Camo",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_01"
+    },
+    {
+      "item_id": 748,
+      "variationName": "Blazing Orange",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_02"
+    },
+    {
+      "item_id": 749,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_03"
+    },
+    {
+      "item_id": 750,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_04"
+    },
+    {
+      "item_id": 751,
+      "variationName": "Basic",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_BASIC"
+    },
+    {
+      "item_id": 752,
+      "variationName": "Sneaky 3D Winter Forest Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_05"
+    },
+    {
+      "item_id": 753,
+      "variationName": "Happy Camper",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_06"
+    },
+    {
+      "item_id": 754,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_07"
+    },
+    {
+      "item_id": 755,
+      "variationName": "Heartful",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_08"
+    },
+    {
+      "item_id": 756,
+      "variationName": "Rabbit",
+      "name": "Motion Predator Decoy",
+      "define": "MOTION_PREDATOR_DECOY_1"
+    },
+    {
+      "item_id": 757,
+      "variationName": "Double Tail",
+      "name": "Motion Predator Decoy",
+      "define": "MOTION_PREDATOR_DECOY_2"
+    },
+    {
+      "item_id": 758,
+      "variationName": "Army Camo",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_04"
+    },
+    {
+      "item_id": 759,
+      "variationName": "B&C Camouflage",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_05"
+    },
+    {
+      "item_id": 760,
+      "variationName": "Sneaky 3D Summer Forest Camouflage",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_06"
+    },
+    {
+      "item_id": 761,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_07"
+    },
+    {
+      "item_id": 762,
+      "variationName": "Sneaky 3D Fall Forest Camouflage",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_08"
+    },
+    {
+      "item_id": 763,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_09"
+    },
+    {
+      "item_id": 764,
+      "variationName": "Sneaky 3D Summer Swamp Camouflage",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_10"
+    },
+    {
+      "item_id": 765,
+      "variationName": "Blazing Orange",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_11"
+    },
+    {
+      "item_id": 766,
+      "variationName": "Happy Camper",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_12"
+    },
+    {
+      "item_id": 767,
+      "variationName": "Black",
+      "name": "10mm Semi-Automatic Pistol",
+      "define": "PISTOL_10MM"
+    },
+    {
+      "item_id": 768,
+      "variationName": null,
+      "name": "10mm Auto Ammunition",
+      "define": "AMMUNITION_10MM"
+    },
+    {
+      "item_id": 770,
+      "variationName": "Standard",
+      "name": ".17 HMR Lever Action Rifle",
+      "define": "RIFLE_17HMR"
+    },
+    {
+      "item_id": 771,
+      "variationName": null,
+      "name": ".17 HMR",
+      "define": "AMMUNITION_17HMR"
+    },
+    {
+      "item_id": 772,
+      "variationName": "Deluxe",
+      "name": "Shooting Tripod Rest",
+      "define": "TRIPOD_REST_02"
+    },
+    {
+      "item_id": 773,
+      "variationName": "Round",
+      "name": "Sunglasses",
+      "define": "BASIC_SUNGLASSES_04"
+    },
+    {
+      "item_id": 774,
+      "variationName": "Ace",
+      "name": "Sunglasses",
+      "define": "BASIC_SUNGLASSES_05"
+    },
+    {
+      "item_id": 775,
+      "variationName": "Speed",
+      "name": "Sunglasses",
+      "define": "BASIC_SUNGLASSES_06"
+    },
+    {
+      "item_id": 776,
+      "variationName": "Standard",
+      "name": "10 GA Lever Action Shotgun",
+      "define": "LEVER_ACTION_SHOTGUN"
+    },
+    {
+      "item_id": 777,
+      "variationName": null,
+      "name": "Sneakathon 2017 Entry Ticket",
+      "define": "SNEAKATHON_COMPETITION_TICKET_02"
+    },
+    {
+      "item_id": 778,
+      "variationName": "Galleon",
+      "name": "Classic Binoculars",
+      "define": "BINOCULARS_CLASSIC"
+    },
+    {
+      "item_id": 779,
+      "variationName": "Wood",
+      "name": "Duck Comeback Caller",
+      "define": "GADWALL_COMEBACK_CALLER_01"
+    },
+    {
+      "item_id": 780,
+      "variationName": "Rustic",
+      "name": "Trophy Lodge",
+      "define": "TROPHY_LODGE_RUSTIC"
+    },
+    {
+      "item_id": 781,
+      "variationName": null,
+      "name": "Midsummer Smorgasbord Competition 2017 Entry Ticket",
+      "define": "MIDSUMMER_COMPETITION_TICKET_01"
+    },
+    {
+      "item_id": 782,
+      "variationName": null,
+      "name": "Duck Caller Lanyard",
+      "define": "WATERFOWL_CALLER_NECKLACE"
+    },
+    {
+      "item_id": 783,
+      "variationName": "Black",
+      "name": "Red Dot Pistol Scope",
+      "define": "RED_DOT_PISTOL_SCOPE_01"
+    },
+    {
+      "item_id": 784,
+      "variationName": null,
+      "name": "10 GA Birdshot Shells",
+      "define": "TURKEY_10GA"
+    },
+    {
+      "item_id": 785,
+      "variationName": null,
+      "name": "10 GA Buckshot Shells",
+      "define": "BUCK_10GA"
+    },
+    {
+      "item_id": 786,
+      "variationName": null,
+      "name": "10 GA Slug Shells",
+      "define": "SLUG_10GA"
+    },
+    {
+      "item_id": 787,
+      "variationName": "25 Pack",
+      "name": "Bait Site Refill",
+      "define": "FEEDER_REFILL_PACK_01"
+    },
+    {
+      "item_id": 788,
+      "variationName": "50 Pack",
+      "name": "Bait Site Refill",
+      "define": "FEEDER_REFILL_PACK_02"
+    },
+    {
+      "item_id": 789,
+      "variationName": "100 Pack",
+      "name": "Bait Site Refill",
+      "define": "FEEDER_REFILL_PACK_03"
+    },
+    {
+      "item_id": 790,
+      "variationName": "Panther",
+      "name": "6.5x55 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_PANTHER"
+    },
+    {
+      "item_id": 791,
+      "variationName": null,
+      "name": "Bait Site Refill",
+      "define": "FEEDER_REFILL"
+    },
+    {
+      "item_id": 792,
+      "variationName": "Shockwave",
+      "name": "Electronic Caller",
+      "define": "ELECTRONIC_CALLER"
+    },
+    {
+      "item_id": 793,
+      "variationName": "Classic",
+      "name": ".30-06 Stutzen Bolt Action Rifle",
+      "define": "STUTZEN_MANLY_LUXURY"
+    },
+    {
+      "item_id": 794,
+      "variationName": "Sneaky 3D Summer Field Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_09"
+    },
+    {
+      "item_id": 795,
+      "variationName": null,
+      "name": "Bobcat License (1 day)",
+      "define": "BOBCAT_LICENSE_1"
+    },
+    {
+      "item_id": 796,
+      "variationName": null,
+      "name": "Bobcat License (7 days)",
+      "define": "BOBCAT_LICENSE_7"
+    },
+    {
+      "item_id": 797,
+      "variationName": null,
+      "name": "Bobcat License (28 days)",
+      "define": "BOBCAT_LICENSE_28"
+    },
+    {
+      "item_id": 798,
+      "variationName": "Wood",
+      "name": ".30 R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_30R_RIFLE"
+    },
+    {
+      "item_id": 799,
+      "variationName": null,
+      "name": ".30 R Ammunition",
+      "define": "AMMUNITION_30R"
+    },
+    {
+      "item_id": 800,
+      "variationName": "Emerald",
+      "name": "Classy Gun Rack",
+      "define": "TROPHY_LODGE_CLASSY_GUNRACK"
+    },
+    {
+      "item_id": 801,
+      "variationName": "Maroon",
+      "name": "Rustic Gun Rack",
+      "define": "TROPHY_LODGE_RUSTIC_GUNRACK"
+    },
+    {
+      "item_id": 802,
+      "variationName": "Winchester",
+      "name": "Classy Style",
+      "define": "TROPHY_LODGE_CLASSY_STYLE_1"
+    },
+    {
+      "item_id": 803,
+      "variationName": "Montana",
+      "name": "Classy Style",
+      "define": "TROPHY_LODGE_CLASSY_STYLE_2"
+    },
+    {
+      "item_id": 804,
+      "variationName": "Alpine",
+      "name": "Classy Style",
+      "define": "TROPHY_LODGE_CLASSY_STYLE_3"
+    },
+    {
+      "item_id": 805,
+      "variationName": "Aspen",
+      "name": "Rustic Style",
+      "define": "TROPHY_LODGE_RUSTIC_STYLE_1"
+    },
+    {
+      "item_id": 806,
+      "variationName": "Luna",
+      "name": "Rustic Style",
+      "define": "TROPHY_LODGE_RUSTIC_STYLE_2"
+    },
+    {
+      "item_id": 807,
+      "variationName": "Alba",
+      "name": "Rustic Style",
+      "define": "TROPHY_LODGE_RUSTIC_STYLE_3"
+    },
+    {
+      "item_id": 808,
+      "variationName": null,
+      "name": "Water Buffalo License (1 day)",
+      "define": "WATER_BUFFALO_LICENSE_1"
+    },
+    {
+      "item_id": 809,
+      "variationName": null,
+      "name": "Water Buffalo License (7 days)",
+      "define": "WATER_BUFFALO_LICENSE_7"
+    },
+    {
+      "item_id": 810,
+      "variationName": null,
+      "name": "Water Buffalo License (28 days)",
+      "define": "WATER_BUFFALO_LICENSE_28"
+    },
+    {
+      "item_id": 811,
+      "variationName": null,
+      "name": "Inventory Loadout",
+      "define": "INVENTORY_LOADOUTS"
+    },
+    {
+      "item_id": 812,
+      "variationName": "AquaUrge",
+      "name": "Water Bottle",
+      "define": "WATER_BOTTLE"
+    },
+    {
+      "item_id": 815,
+      "variationName": "Werewolf",
+      "name": "Halloween 2017 T-Shirt",
+      "define": "HALLOWEEN_2017_SHIRT"
+    },
+    {
+      "item_id": 816,
+      "variationName": "Standard",
+      "name": ".405 Lever Action Rifle",
+      "define": "LEVER_ACTION_405"
+    },
+    {
+      "item_id": 817,
+      "variationName": null,
+      "name": ".405 Ammunition",
+      "define": "AMMUNITION_405"
+    },
+    {
+      "item_id": 818,
+      "variationName": null,
+      "name": "Sambar Deer License (1 day)",
+      "define": "SAMBAR_DEER_LICENSE_1"
+    },
+    {
+      "item_id": 819,
+      "variationName": null,
+      "name": "Sambar Deer License (7 days)",
+      "define": "SAMBAR_DEER_LICENSE_7"
+    },
+    {
+      "item_id": 820,
+      "variationName": null,
+      "name": "Sambar Deer License (28 days)",
+      "define": "SAMBAR_DEER_LICENSE_28"
+    },
+    {
+      "item_id": 821,
+      "variationName": null,
+      "name": "Rusa Deer License (1 day)",
+      "define": "RUSA_DEER_LICENSE_1"
+    },
+    {
+      "item_id": 822,
+      "variationName": null,
+      "name": "Rusa Deer License (7 days)",
+      "define": "RUSA_DEER_LICENSE_7"
+    },
+    {
+      "item_id": 823,
+      "variationName": null,
+      "name": "Rusa Deer License (28 days)",
+      "define": "RUSA_DEER_LICENSE_28"
+    },
+    {
+      "item_id": 824,
+      "variationName": null,
+      "name": "Rusa Deer \"Grunt\" Call",
+      "define": "RUSA_GRUNT_CALL"
+    },
+    {
+      "item_id": 825,
+      "variationName": null,
+      "name": "Banteng License (1 day)",
+      "define": "BANTENG_LICENSE_1"
+    },
+    {
+      "item_id": 826,
+      "variationName": null,
+      "name": "Banteng License (7 days)",
+      "define": "BANTENG_LICENSE_7"
+    },
+    {
+      "item_id": 827,
+      "variationName": null,
+      "name": "Banteng License (28 days)",
+      "define": "BANTENG_LICENSE_28"
+    },
+    {
+      "item_id": 828,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Boonie Hat",
+      "define": "TROPICAL_HAT_01"
+    },
+    {
+      "item_id": 829,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Basic Boots",
+      "define": "TROPICAL_BOOTS_01"
+    },
+    {
+      "item_id": 830,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Basic Gloves",
+      "define": "TROPICAL_GLOVES_01"
+    },
+    {
+      "item_id": 831,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Basic Pants",
+      "define": "TROPICAL_PANTS_01"
+    },
+    {
+      "item_id": 832,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Basic Jacket",
+      "define": "TROPICAL_JACKET_01"
+    },
+    {
+      "item_id": 833,
+      "variationName": "Black",
+      "name": "1.1-8x30 Rifle Scope",
+      "define": "SCOPE_VICTORY"
+    },
+    {
+      "item_id": 834,
+      "variationName": "Standard",
+      "name": "9.3x74R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_93X74R"
+    },
+    {
+      "item_id": 835,
+      "variationName": null,
+      "name": "9.3x74R Ammunition",
+      "define": "AMMUNITION_93X74R"
+    },
+    {
+      "item_id": 836,
+      "variationName": "Holidays",
+      "name": "Classy Style",
+      "define": "TROPHY_LODGE_CLASSY_CHRISTMAS_1"
+    },
+    {
+      "item_id": 837,
+      "variationName": "Holidays",
+      "name": "Rustic Style",
+      "define": "TROPHY_LODGE_RUSTIC_CHRISTMAS_1"
+    },
+    {
+      "item_id": 838,
+      "variationName": "Silver",
+      "name": ".50 Inline Muzzleloading Pistol",
+      "define": "MUZZLE_PISTOL"
+    },
+    {
+      "item_id": 839,
+      "variationName": null,
+      "name": ".50 Lead Bullet",
+      "define": "AMMUNITION_MUZZLELOADER_LEAD_01"
+    },
+    {
+      "item_id": 840,
+      "variationName": null,
+      "name": "Rusa Deer Scent Spray",
+      "define": "RUSA_SCENT"
+    },
+    {
+      "item_id": 841,
+      "variationName": null,
+      "name": "Sambar Deer Scent Spray",
+      "define": "SAMBAR_SCENT"
+    },
+    {
+      "item_id": 842,
+      "variationName": "Brown/White Spotted",
+      "name": "Male German Pointer",
+      "define": "DOG_POINTER_01"
+    },
+    {
+      "item_id": 843,
+      "variationName": "Brown/White Spotted",
+      "name": "Female German Pointer",
+      "define": "DOG_POINTER_02"
+    },
+    {
+      "item_id": 844,
+      "variationName": "Chocolate Milk",
+      "name": "Male German Pointer",
+      "define": "DOG_POINTER_03"
+    },
+    {
+      "item_id": 845,
+      "variationName": "Chocolate Milk",
+      "name": "Female German Pointer",
+      "define": "DOG_POINTER_04"
+    },
+    {
+      "item_id": 846,
+      "variationName": "Tropical",
+      "name": "Trophy Lodge",
+      "define": "TROPHY_LODGE_TROPICAL"
+    },
+    {
+      "item_id": 847,
+      "variationName": "Bamboo",
+      "name": "Tropical Gun Rack",
+      "define": "TROPHY_LODGE_TROPICAL_GUNRACK"
+    },
+    {
+      "item_id": 848,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Ground Blind",
+      "define": "GROUND_BLIND07"
+    },
+    {
+      "item_id": 849,
+      "variationName": "Wood",
+      "name": "7x64mm Bolt Action Rifle",
+      "define": "BOLT_ACTION_7X64"
+    },
+    {
+      "item_id": 850,
+      "variationName": null,
+      "name": "7x64mm Ammunition",
+      "define": "AMMUNITION_7X64"
+    },
+    {
+      "item_id": 851,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Dog Backpack",
+      "define": "DOG_BACKPACK_10"
+    },
+    {
+      "item_id": 852,
+      "variationName": "Sneaky 3D Tropical Forest Camo",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_10"
+    },
+    {
+      "item_id": 853,
+      "variationName": "Tropical Camo",
+      "name": "Happy Camper Tent",
+      "define": "TENT12"
+    },
+    {
+      "item_id": 854,
+      "variationName": "Carved Aspen",
+      "name": "Magpie Goose Short Range Caller",
+      "define": "MAGPIE_GOOSE_SHORT_RANGE_01"
+    },
+    {
+      "item_id": 855,
+      "variationName": "Refined Wood",
+      "name": "Magpie Goose Long Range Caller",
+      "define": "MAGPIE_GOOSE_LONG_RANGE_01"
+    },
+    {
+      "item_id": 856,
+      "variationName": "Flapping Wings",
+      "name": "Magpie Goose Decoy",
+      "define": "MAGPIE_GOOSE_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 857,
+      "variationName": "Active Water",
+      "name": "Magpie Goose Decoy",
+      "define": "MAGPIE_GOOSE_DECOY_01"
+    },
+    {
+      "item_id": 858,
+      "variationName": "Sentry Water",
+      "name": "Magpie Goose Decoy",
+      "define": "MAGPIE_GOOSE_DECOY_02"
+    },
+    {
+      "item_id": 859,
+      "variationName": "Feeder Water",
+      "name": "Magpie Goose Decoy",
+      "define": "MAGPIE_GOOSE_DECOY_03"
+    },
+    {
+      "item_id": 860,
+      "variationName": "Black",
+      "name": "Magpie Goose Flag Lure",
+      "define": "MAGPIE_GOOSE_FLAG_01"
+    },
+    {
+      "item_id": 861,
+      "variationName": "Sneaky 3D Tropical Forest Camouflage",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_04"
+    },
+    {
+      "item_id": 862,
+      "variationName": null,
+      "name": ".17 HMR HV",
+      "define": "AMMUNITION_17HMR_HV"
+    },
+    {
+      "item_id": 863,
+      "variationName": "Black",
+      "name": "Deployable Target - Bear",
+      "define": "DEPLOYABLE_TARGET_02"
+    },
+    {
+      "item_id": 864,
+      "variationName": "Red Outline",
+      "name": "Deployable Target - Bear",
+      "define": "DEPLOYABLE_TARGET_03"
+    },
+    {
+      "item_id": 865,
+      "variationName": "White",
+      "name": "Deployable Target - Bear",
+      "define": "DEPLOYABLE_TARGET_04"
+    },
+    {
+      "item_id": 866,
+      "variationName": "White",
+      "name": "Deployable Target - Deer",
+      "define": "DEPLOYABLE_TARGET_05"
+    },
+    {
+      "item_id": 867,
+      "variationName": "Red Outline",
+      "name": "Deployable Target - Deer",
+      "define": "DEPLOYABLE_TARGET_06"
+    },
+    {
+      "item_id": 868,
+      "variationName": "Black",
+      "name": "Deployable Target - Rabbit",
+      "define": "DEPLOYABLE_TARGET_07"
+    },
+    {
+      "item_id": 869,
+      "variationName": "Red Outline",
+      "name": "Deployable Target - Rabbit",
+      "define": "DEPLOYABLE_TARGET_08"
+    },
+    {
+      "item_id": 870,
+      "variationName": "White",
+      "name": "Deployable Target - Rabbit",
+      "define": "DEPLOYABLE_TARGET_09"
+    },
+    {
+      "item_id": 874,
+      "variationName": "Beige",
+      "name": "Deployable Target - Field",
+      "define": "DEPLOYABLE_TARGET_13"
+    },
+    {
+      "item_id": 875,
+      "variationName": "Circles",
+      "name": "Deployable Target - Field",
+      "define": "DEPLOYABLE_TARGET_14"
+    },
+    {
+      "item_id": 876,
+      "variationName": "Colored - Accurate",
+      "name": "Deployable Target - Field",
+      "define": "DEPLOYABLE_TARGET_15"
+    },
+    {
+      "item_id": 877,
+      "variationName": "Colored - Simple",
+      "name": "Deployable Target - Field",
+      "define": "DEPLOYABLE_TARGET_16"
+    },
+    {
+      "item_id": 878,
+      "variationName": "Nostalgic",
+      "name": "Deployable Target - Field",
+      "define": "DEPLOYABLE_TARGET_17"
+    },
+    {
+      "item_id": 880,
+      "variationName": "White",
+      "name": "Deployable Target - Field",
+      "define": "DEPLOYABLE_TARGET_19"
+    },
+    {
+      "item_id": 881,
+      "variationName": "Beige",
+      "name": "Deployable Shooting Mat",
+      "define": "DEPLOYABLE_SHOOTING_MAT_01"
+    },
+    {
+      "item_id": 882,
+      "variationName": null,
+      "name": ".45 Copper Bullet",
+      "define": "AMMUNITION_MUZZLELOADER_COPPER_01"
+    },
+    {
+      "item_id": 883,
+      "variationName": null,
+      "name": "Magpie Goose License (1 day)",
+      "define": "MAGPIE_GOOSE_LICENSE_1"
+    },
+    {
+      "item_id": 884,
+      "variationName": null,
+      "name": "Magpie Goose License (7 days)",
+      "define": "MAGPIE_GOOSE_LICENSE_7"
+    },
+    {
+      "item_id": 885,
+      "variationName": null,
+      "name": "Magpie Goose License (28 days)",
+      "define": "MAGPIE_GOOSE_LICENSE_28"
+    },
+    {
+      "item_id": 886,
+      "variationName": "Black",
+      "name": "6x20mm Vintage Scope",
+      "define": "VINTAGE_SCOPE"
+    },
+    {
+      "item_id": 887,
+      "variationName": "Dark Brown",
+      "name": "Male German Pointer",
+      "define": "DOG_POINTER_05"
+    },
+    {
+      "item_id": 888,
+      "variationName": "Dark Brown",
+      "name": "Female German Pointer",
+      "define": "DOG_POINTER_06"
+    },
+    {
+      "item_id": 889,
+      "variationName": "Eagle Mk I",
+      "name": "5.5-22x56mm Rifle Scope",
+      "define": "RIFLE_SCOPE_LONG_RANGE_56MM"
+    },
+    {
+      "item_id": 890,
+      "variationName": "Predator",
+      "name": "Deployable Shooting Mat",
+      "define": "DEPLOYABLE_SHOOTING_MAT_02"
+    },
+    {
+      "item_id": 891,
+      "variationName": "Army",
+      "name": "Deployable Shooting Mat",
+      "define": "DEPLOYABLE_SHOOTING_MAT_03"
+    },
+    {
+      "item_id": 892,
+      "variationName": "Gunmetal Black",
+      "name": "30x65mm Spotting Scope",
+      "define": "SPOTTING_SCOPE_02"
+    },
+    {
+      "item_id": 893,
+      "variationName": "Tweed",
+      "name": "English Hunting Jacket",
+      "define": "ENGLISH_JACKET_01"
+    },
+    {
+      "item_id": 894,
+      "variationName": "Tweed",
+      "name": "English Hunting Pants",
+      "define": "ENGLISH_PANTS_01"
+    },
+    {
+      "item_id": 895,
+      "variationName": "Tweed",
+      "name": "English Hunting Brogues",
+      "define": "ENGLISH_BOOTS_01"
+    },
+    {
+      "item_id": 896,
+      "variationName": "Elegant Wood",
+      "name": "16GA/9.3x74R Drilling Combination Gun",
+      "define": "COMBINATION_GUN_93X74R_16GA"
+    },
+    {
+      "item_id": 897,
+      "variationName": "Exclusive",
+      "name": "German Pointer Founder Collar",
+      "define": "DOG_COLLAR_15"
+    },
+    {
+      "item_id": 898,
+      "variationName": "Egypt",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_01"
+    },
+    {
+      "item_id": 899,
+      "variationName": "Morocco",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_02"
+    },
+    {
+      "item_id": 900,
+      "variationName": "Nigeria",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_03"
+    },
+    {
+      "item_id": 901,
+      "variationName": "Senegal",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_04"
+    },
+    {
+      "item_id": 902,
+      "variationName": "Tunisia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_05"
+    },
+    {
+      "item_id": 903,
+      "variationName": "Australia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_06"
+    },
+    {
+      "item_id": 904,
+      "variationName": "IR Iran",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_07"
+    },
+    {
+      "item_id": 905,
+      "variationName": "Japan",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_08"
+    },
+    {
+      "item_id": 906,
+      "variationName": "Korea Republic",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_09"
+    },
+    {
+      "item_id": 907,
+      "variationName": "Saudi Arabia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_10"
+    },
+    {
+      "item_id": 908,
+      "variationName": "Belgium",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_11"
+    },
+    {
+      "item_id": 909,
+      "variationName": "Croatia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_12"
+    },
+    {
+      "item_id": 910,
+      "variationName": "Denmark",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_13"
+    },
+    {
+      "item_id": 911,
+      "variationName": "England",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_14"
+    },
+    {
+      "item_id": 912,
+      "variationName": "France",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_15"
+    },
+    {
+      "item_id": 913,
+      "variationName": "Germany",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_16"
+    },
+    {
+      "item_id": 914,
+      "variationName": "Iceland",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_17"
+    },
+    {
+      "item_id": 915,
+      "variationName": "Poland",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_18"
+    },
+    {
+      "item_id": 916,
+      "variationName": "Portugal",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_19"
+    },
+    {
+      "item_id": 917,
+      "variationName": "Russia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_20"
+    },
+    {
+      "item_id": 918,
+      "variationName": "Serbia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_21"
+    },
+    {
+      "item_id": 919,
+      "variationName": "Spain",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_22"
+    },
+    {
+      "item_id": 920,
+      "variationName": "Sweden",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_23"
+    },
+    {
+      "item_id": 921,
+      "variationName": "Switzerland",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_24"
+    },
+    {
+      "item_id": 922,
+      "variationName": "Costa Rica",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_25"
+    },
+    {
+      "item_id": 923,
+      "variationName": "Mexico",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_26"
+    },
+    {
+      "item_id": 924,
+      "variationName": "Panama",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_27"
+    },
+    {
+      "item_id": 925,
+      "variationName": "Argentina",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_28"
+    },
+    {
+      "item_id": 926,
+      "variationName": "Brazil",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_29"
+    },
+    {
+      "item_id": 927,
+      "variationName": "Colombia",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_30"
+    },
+    {
+      "item_id": 928,
+      "variationName": "Peru",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_31"
+    },
+    {
+      "item_id": 929,
+      "variationName": "Uruguay",
+      "name": "Football Jamboree 2018 Pants",
+      "define": "NATIONAL_PANTS_32"
+    },
+    {
+      "item_id": 930,
+      "variationName": null,
+      "name": "Grand Sneakathon 2018 Entry Ticket",
+      "define": "GRAND_SNEAKATHON_COMPETITION_TICKET_01"
+    },
+    {
+      "item_id": 931,
+      "variationName": "25m / 82ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_01"
+    },
+    {
+      "item_id": 932,
+      "variationName": "50m / 164ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_02"
+    },
+    {
+      "item_id": 933,
+      "variationName": "75m / 246ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_03"
+    },
+    {
+      "item_id": 934,
+      "variationName": "100m / 328ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_04"
+    },
+    {
+      "item_id": 935,
+      "variationName": "150m / 492ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_05"
+    },
+    {
+      "item_id": 936,
+      "variationName": "200m / 656ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_06"
+    },
+    {
+      "item_id": 937,
+      "variationName": "250m / 820ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_07"
+    },
+    {
+      "item_id": 938,
+      "variationName": "300m / 984ft",
+      "name": "Deployable Target Marker Flag",
+      "define": "DISTANCE_MARKER_FLAG_08"
+    },
+    {
+      "item_id": 939,
+      "variationName": "Royal Edition",
+      "name": "10 GA Lever Action Shotgun",
+      "define": "LEVER_ACTION_SHOTGUN_PREMIUM"
+    },
+    {
+      "item_id": 940,
+      "variationName": "Tweed",
+      "name": "English Hunting Flat Cap",
+      "define": "ENGLISH_FLATCAP_01"
+    },
+    {
+      "item_id": 941,
+      "variationName": "Tweed",
+      "name": "English Hunting Gloves",
+      "define": "ENGLISH_GLOVES_01"
+    },
+    {
+      "item_id": 942,
+      "variationName": "Engraved",
+      "name": ".30 R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_30R_RIFLE_PREMIUM"
+    },
+    {
+      "item_id": 943,
+      "variationName": "Exclusive",
+      "name": "3-18x44mm Rifle Scope",
+      "define": "RIFLE_SCOPE_LONG_RANGE_44MM"
+    },
+    {
+      "item_id": 944,
+      "variationName": "Standard",
+      "name": "7mm-08 Scout Bolt Action Rifle",
+      "define": "SCOUT_RIFLE_243"
+    },
+    {
+      "item_id": 945,
+      "variationName": "Elite",
+      "name": "7mm-08 Scout Bolt Action Rifle",
+      "define": "SCOUT_RIFLE_ELITE_243"
+    },
+    {
+      "item_id": 946,
+      "variationName": null,
+      "name": "Eurasian Lynx License (1 day)",
+      "define": "LYNX_EURASIAN_LICENSE_1"
+    },
+    {
+      "item_id": 947,
+      "variationName": null,
+      "name": "Eurasian Lynx License (7 days)",
+      "define": "LYNX_EURASIAN_LICENSE_7"
+    },
+    {
+      "item_id": 948,
+      "variationName": null,
+      "name": "Eurasian Lynx License (28 days)",
+      "define": "LYNX_EURASIAN_LICENSE_28"
+    },
+    {
+      "item_id": 949,
+      "variationName": "Beige",
+      "name": "Park Ranger",
+      "define": "VEHICLE_JEEP_01"
+    },
+    {
+      "item_id": 950,
+      "variationName": "Black",
+      "name": "Park Ranger",
+      "define": "VEHICLE_JEEP_02"
+    },
+    {
+      "item_id": 951,
+      "variationName": "Army",
+      "name": "Park Ranger",
+      "define": "VEHICLE_JEEP_03"
+    },
+    {
+      "item_id": 952,
+      "variationName": "Stallion",
+      "name": "Park Ranger",
+      "define": "VEHICLE_JEEP_04"
+    },
+    {
+      "item_id": 953,
+      "variationName": null,
+      "name": "Vehicle Fuel - 25 Units",
+      "define": "JEEP_GASOLINE_25"
+    },
+    {
+      "item_id": 954,
+      "variationName": null,
+      "name": "Vehicle Fuel - 50 Units",
+      "define": "JEEP_GASOLINE_50"
+    },
+    {
+      "item_id": 955,
+      "variationName": null,
+      "name": "Vehicle Fuel - 100 Units",
+      "define": "JEEP_GASOLINE_100"
+    },
+    {
+      "item_id": 956,
+      "variationName": "Eurasian Lynx",
+      "name": "Electronic Caller Add-on",
+      "define": "ELECTRONIC_CALLER_LYNX_USB"
+    },
+    {
+      "item_id": 957,
+      "variationName": "Bobcat",
+      "name": "Electronic Caller Add-on",
+      "define": "ELECTRONIC_CALLER_BOBCAT_USB"
+    },
+    {
+      "item_id": 958,
+      "variationName": null,
+      "name": "Bobcat Scent Spray",
+      "define": "BOBCAT_SCENT"
+    },
+    {
+      "item_id": 959,
+      "variationName": null,
+      "name": "Eurasian Lynx Scent Spray",
+      "define": "LYNX_SCENT"
+    },
+    {
+      "item_id": 960,
+      "variationName": "Wolfsbane",
+      "name": ".308 \"Wolfsbane\" Handgun",
+      "define": "SINGLE_SHOT_HANDGUN_308_HALLOWEEN"
+    },
+    {
+      "item_id": 961,
+      "variationName": "Standard",
+      "name": "Crossbow Pistol",
+      "define": "CROSSBOW_PISTOL_01"
+    },
+    {
+      "item_id": 962,
+      "variationName": "Mythical",
+      "name": "Silver .308 Bullets",
+      "define": "AMMUNITION_SILVER_308"
+    },
+    {
+      "item_id": 963,
+      "variationName": "Mythical",
+      "name": "Silver Crossbow Bolts",
+      "define": "AMMUNITION_SILVER_BOLTS"
+    },
+    {
+      "item_id": 964,
+      "variationName": "Standard",
+      "name": "Crossbow Bolts",
+      "define": "AMMUNITION_CROSSBOW_PISTOL_BOLTS_01"
+    },
+    {
+      "item_id": 965,
+      "variationName": "Black",
+      "name": "2x Crossbow Pistol Scope",
+      "define": "CROSSBOW_PISTOL_SCOPE_01"
+    },
+    {
+      "item_id": 967,
+      "variationName": "Wolfsbane",
+      "name": "Crossbow Pistol",
+      "define": "CROSSBOW_PISTOL_HALLOWEEN"
+    },
+    {
+      "item_id": 969,
+      "variationName": "Horror Edition",
+      "name": "Hockey Mask",
+      "define": "HALLOWEEN_2018_MASK"
+    },
+    {
+      "item_id": 970,
+      "variationName": "High Velocity",
+      "name": "7mm-08 Ammunition (HV)",
+      "define": "AMMUNITION_7MM_02"
+    },
+    {
+      "item_id": 971,
+      "variationName": "Christmas",
+      "name": "Santa Hat",
+      "define": "HOLIDAYS_SANTA_HAT"
+    },
+    {
+      "item_id": 972,
+      "variationName": "High Power",
+      "name": "7mm-08 Ammunition (HP)",
+      "define": "AMMUNITION_7MM_02_HEAVY"
+    },
+    {
+      "item_id": 973,
+      "variationName": "Christmas",
+      "name": "Santa Beard",
+      "define": "HOLIDAYS_SANTA_BEARD"
+    },
+    {
+      "item_id": 974,
+      "variationName": "Holidays 2018 Edition",
+      "name": "8x57 IS Anschütz 1780 D FL Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_ANSCHUTZ_8X57_HOLIDAYS"
+    },
+    {
+      "item_id": 975,
+      "variationName": "Rifle Edition",
+      "name": ".308 Nosler Partition",
+      "define": "AMMUNITION_308_RIFLES"
+    },
+    {
+      "item_id": 977,
+      "variationName": "Engraved",
+      "name": "7x64mm Bolt Action Rifle",
+      "define": "BOLT_ACTION_7X64_ENGRAVED"
+    },
+    {
+      "item_id": 978,
+      "variationName": "Blazing Orange",
+      "name": "Compound Bow \"Pulsar\"",
+      "define": "COMPOUND_BOW_06"
+    },
+    {
+      "item_id": 979,
+      "variationName": "Oriental",
+      "name": "Compound Bow \"Red Dragon\"",
+      "define": "PARKER_PYTHON_ENGRAVED"
+    },
+    {
+      "item_id": 980,
+      "variationName": "Engraved II",
+      "name": ".30 R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_30R_RIFLE_PREMIUM_02"
+    },
+    {
+      "item_id": 981,
+      "variationName": "Engraved",
+      "name": "9.3x74R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_93X74R_02"
+    },
+    {
+      "item_id": 982,
+      "variationName": "Engraved",
+      "name": ".405 Lever Action Rifle",
+      "define": "LEVER_ACTION_405_ENGRAVED"
+    },
+    {
+      "item_id": 983,
+      "variationName": "Black",
+      "name": ".223 Semi-Automatic Rifle",
+      "define": "SEMI_AUTO_RIFLE_223_02"
+    },
+    {
+      "item_id": 984,
+      "variationName": "Engraved",
+      "name": "16GA/9.3x74R Drilling Combination Gun",
+      "define": "COMBINATION_GUN_93X74R_16GA_ENGRAVED"
+    },
+    {
+      "item_id": 985,
+      "variationName": "Arctic Winter Camo",
+      "name": "Ghillie Boots",
+      "define": "GHILLIE_BOOTS_03"
+    },
+    {
+      "item_id": 986,
+      "variationName": "Arctic Winter Camo",
+      "name": "Ghillie Hat",
+      "define": "GHILLIE_HAT_03"
+    },
+    {
+      "item_id": 987,
+      "variationName": "Arctic Winter Camo",
+      "name": "Ghillie Gloves",
+      "define": "GHILLIE_GLOVES_03"
+    },
+    {
+      "item_id": 988,
+      "variationName": "Arctic Winter Camo",
+      "name": "Ghillie Jacket",
+      "define": "GHILLIE_JACKET_03"
+    },
+    {
+      "item_id": 989,
+      "variationName": "Arctic Winter Camo",
+      "name": "Ghillie Pants",
+      "define": "GHILLIE_PANTS_03"
+    },
+    {
+      "item_id": 991,
+      "variationName": "Large Cube",
+      "name": "Deployable Target - Archery",
+      "define": "DEPLOYABLE_TARGET_ARCHER_01"
+    },
+    {
+      "item_id": 992,
+      "variationName": "Small Cube",
+      "name": "Deployable Target - Archery",
+      "define": "DEPLOYABLE_TARGET_ARCHER_02"
+    },
+    {
+      "item_id": 993,
+      "variationName": "Four Eyes",
+      "name": "Deployable Target - Archery",
+      "define": "DEPLOYABLE_TARGET_ARCHER_03"
+    },
+    {
+      "item_id": 994,
+      "variationName": "Bullseye",
+      "name": "Deployable Target - Archery",
+      "define": "DEPLOYABLE_TARGET_ARCHER_04"
+    },
+    {
+      "item_id": 995,
+      "variationName": "Grey Wolf",
+      "name": "Electronic Caller Add-on",
+      "define": "ELECTRONIC_CALLER_WOLF_USB"
+    },
+    {
+      "item_id": 996,
+      "variationName": "Veteran",
+      "name": "10-Year Anniversary Jacket",
+      "define": "ANNIVERSARY_JACKET_VETERAN"
+    },
+    {
+      "item_id": 997,
+      "variationName": "Elite",
+      "name": "10-Year Anniversary Jacket",
+      "define": "ANNIVERSARY_JACKET_ELITE"
+    },
+    {
+      "item_id": 998,
+      "variationName": "Legend",
+      "name": "10-Year Anniversary Jacket",
+      "define": "ANNIVERSARY_JACKET_LEGEND"
+    },
+    {
+      "item_id": 999,
+      "variationName": "theHunter Classic",
+      "name": "10-Year Anniversary T-Shirt",
+      "define": "ANNIVERSARY_SHIRT"
+    },
+    {
+      "item_id": 1000,
+      "variationName": "10 Year Anniversary",
+      "name": ".243 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_243_ULTIMA"
+    },
+    {
+      "item_id": 1011,
+      "variationName": "Forest Camo",
+      "name": "12 GA Blaser F3 Game O/U Shotgun",
+      "define": "OVER_AND_UNDER_SHOTGUN_BLASER_FC"
+    },
+    {
+      "item_id": 1012,
+      "variationName": "Summer Swamp Real Vegetation Camouflage",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_05"
+    },
+    {
+      "item_id": 1013,
+      "variationName": "Fall Field Real Vegetation Camouflage",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_06"
+    },
+    {
+      "item_id": 1014,
+      "variationName": "Tropical Forest Real Vegetation Camouflage",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_07"
+    },
+    {
+      "item_id": 1015,
+      "variationName": "Winter Camo",
+      "name": "20 GA Semi-Automatic Shotgun",
+      "define": "SEMI_AUTOMATIC_SHOTGUN_WC"
+    },
+    {
+      "item_id": 1016,
+      "variationName": "Arctic Winter Real Vegetation Camouflage",
+      "name": "Waterfowl Blind",
+      "define": "WATERFOWL_BLIND_08"
+    },
+    {
+      "item_id": 1017,
+      "variationName": "White Fur",
+      "name": "Arctic Jacket",
+      "define": "FOX_FUR_JACKET_01"
+    },
+    {
+      "item_id": 1018,
+      "variationName": "Snow White",
+      "name": "Arctic Pants",
+      "define": "FOX_FUR_PANTS_01"
+    },
+    {
+      "item_id": 1019,
+      "variationName": "White Fur",
+      "name": "Arctic Hat",
+      "define": "FOX_FUR_HAT_01"
+    },
+    {
+      "item_id": 1020,
+      "variationName": "White Fur",
+      "name": "Arctic Gloves",
+      "define": "FOX_FUR_GLOVES_01"
+    },
+    {
+      "item_id": 1021,
+      "variationName": "White Fur",
+      "name": "Arctic Boots",
+      "define": "FOX_FUR_BOOTS_01"
+    },
+    {
+      "item_id": 1022,
+      "variationName": "Polycarbonate",
+      "name": "Snow Goose Short Range Caller",
+      "define": "SNOW_GOOSE_SHORT_RANGE_01"
+    },
+    {
+      "item_id": 1023,
+      "variationName": "Acrylic White",
+      "name": "Snow Goose Long Range Caller",
+      "define": "SNOW_GOOSE_LONG_RANGE_01"
+    },
+    {
+      "item_id": 1024,
+      "variationName": "Black and White",
+      "name": "Snow Goose Flag Lure",
+      "define": "SNOW_GOOSE_FLAG_01"
+    },
+    {
+      "item_id": 1025,
+      "variationName": "Active Land & Water",
+      "name": "Snow Goose Decoy",
+      "define": "SNOW_GOOSE_DECOY_01"
+    },
+    {
+      "item_id": 1026,
+      "variationName": "Sentry Land & Water",
+      "name": "Snow Goose Decoy",
+      "define": "SNOW_GOOSE_DECOY_02"
+    },
+    {
+      "item_id": 1027,
+      "variationName": "Feeder Land & Water",
+      "name": "Snow Goose Decoy",
+      "define": "SNOW_GOOSE_DECOY_03"
+    },
+    {
+      "item_id": 1028,
+      "variationName": "Flapping Wings",
+      "name": "Snow Goose Decoy",
+      "define": "SNOW_GOOSE_SPINNING_DECOY_01"
+    },
+    {
+      "item_id": 1029,
+      "variationName": "3 Days",
+      "name": "Unlimited Ammo Subscription",
+      "define": "SERVICE_UNLIMITED_AMMO_1"
+    },
+    {
+      "item_id": 1030,
+      "variationName": "1 Month",
+      "name": "Unlimited Ammo Subscription",
+      "define": "SERVICE_UNLIMITED_AMMO_2"
+    },
+    {
+      "item_id": 1031,
+      "variationName": "3 Months",
+      "name": "Unlimited Ammo Subscription",
+      "define": "SERVICE_UNLIMITED_AMMO_3"
+    },
+    {
+      "item_id": 1032,
+      "variationName": "6 Months",
+      "name": "Unlimited Ammo Subscription",
+      "define": "SERVICE_UNLIMITED_AMMO_4"
+    },
+    {
+      "item_id": 1033,
+      "variationName": "12 Months",
+      "name": "Unlimited Ammo Subscription",
+      "define": "SERVICE_UNLIMITED_AMMO_5"
+    },
+    {
+      "item_id": 1034,
+      "variationName": "3 Days",
+      "name": "Unlimited Fuel Subscription",
+      "define": "SERVICE_UNLIMITED_FUEL_1"
+    },
+    {
+      "item_id": 1035,
+      "variationName": "1 Month",
+      "name": "Unlimited Fuel Subscription",
+      "define": "SERVICE_UNLIMITED_FUEL_2"
+    },
+    {
+      "item_id": 1036,
+      "variationName": "3 Months",
+      "name": "Unlimited Fuel Subscription",
+      "define": "SERVICE_UNLIMITED_FUEL_3"
+    },
+    {
+      "item_id": 1037,
+      "variationName": "6 Months",
+      "name": "Unlimited Fuel Subscription",
+      "define": "SERVICE_UNLIMITED_FUEL_4"
+    },
+    {
+      "item_id": 1038,
+      "variationName": "12 Months",
+      "name": "Unlimited Fuel Subscription",
+      "define": "SERVICE_UNLIMITED_FUEL_5"
+    },
+    {
+      "item_id": 1039,
+      "variationName": "Wood",
+      "name": "Maisto 12 GA Semi-Automatic Shotgun",
+      "define": "SHOTGUN_12GA_SA_WOOD"
+    },
+    {
+      "item_id": 1040,
+      "variationName": "Synthetic",
+      "name": "Maisto 12 GA Semi-Automatic Shotgun",
+      "define": "SHOTGUN_12GA_SA_SYNTHETIC"
+    },
+    {
+      "item_id": 1041,
+      "variationName": "Engraved",
+      "name": "Maisto 12 GA Semi-Automatic Shotgun",
+      "define": "SHOTGUN_12GA_SA_ENGRAVED"
+    },
+    {
+      "item_id": 1042,
+      "variationName": "Feral Hog",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_FERAL_HOG"
+    },
+    {
+      "item_id": 1043,
+      "variationName": "Moose",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_MOOSE"
+    },
+    {
+      "item_id": 1044,
+      "variationName": "Roosevelt Elk",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_ROOSEVELT_ELK"
+    },
+    {
+      "item_id": 1045,
+      "variationName": "Red Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_RED_DEER"
+    },
+    {
+      "item_id": 1046,
+      "variationName": "Turkey",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_TURKEY"
+    },
+    {
+      "item_id": 1047,
+      "variationName": "Whitetail Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_WHITETAIL_DEER"
+    },
+    {
+      "item_id": 1048,
+      "variationName": "Werewolf",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_WEREWOLF"
+    },
+    {
+      "item_id": 1049,
+      "variationName": "Hunting Together",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_EW_RINGTAIL_01"
+    },
+    {
+      "item_id": 1050,
+      "variationName": "Hunting Together",
+      "name": "Basic Cap",
+      "define": "BASIC_CAP_EW_RINGTAIL_01"
+    },
+    {
+      "item_id": 1051,
+      "variationName": null,
+      "name": "Resume Daily Missions Streak",
+      "define": "RESUME_DAILY_MISSIONS"
+    },
+    {
+      "item_id": 1052,
+      "variationName": "Mule Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_MULE_DEER"
+    },
+    {
+      "item_id": 1053,
+      "variationName": "Blacktail Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BLACKTAIL_DEER"
+    },
+    {
+      "item_id": 1054,
+      "variationName": "Black Bear",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BLACK_BEAR"
+    },
+    {
+      "item_id": 1055,
+      "variationName": "Wild Boar",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_WILD_BOAR"
+    },
+    {
+      "item_id": 1056,
+      "variationName": "Brown Bear",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BROWN_BEAR"
+    },
+    {
+      "item_id": 1057,
+      "variationName": "Bison",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BISON"
+    },
+    {
+      "item_id": 1058,
+      "variationName": "Feral Goat",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_FERAL_GOAT"
+    },
+    {
+      "item_id": 1059,
+      "variationName": "Dall Sheep",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_DALL_SHEEP"
+    },
+    {
+      "item_id": 1060,
+      "variationName": "Grizzly Bear",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_GRIZZLY_BEAR"
+    },
+    {
+      "item_id": 1061,
+      "variationName": "Roe Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_ROE_DEER"
+    },
+    {
+      "item_id": 1062,
+      "variationName": "3 days",
+      "name": "Daily Missions Streak Protection",
+      "define": "WEB_SERVICE_DAILY_MISSION_PROTECTION_1"
+    },
+    {
+      "item_id": 1063,
+      "variationName": "7 days",
+      "name": "Daily Missions Streak Protection",
+      "define": "WEB_SERVICE_DAILY_MISSION_PROTECTION_2"
+    },
+    {
+      "item_id": 1064,
+      "variationName": "15 days",
+      "name": "Daily Missions Streak Protection",
+      "define": "WEB_SERVICE_DAILY_MISSION_PROTECTION_3"
+    },
+    {
+      "item_id": 1065,
+      "variationName": "30 days",
+      "name": "Daily Missions Streak Protection",
+      "define": "WEB_SERVICE_DAILY_MISSION_PROTECTION_4"
+    },
+    {
+      "item_id": 1066,
+      "variationName": "Puma",
+      "name": "Electronic Caller Add-on",
+      "define": "ELECTRONIC_CALLER_PUMA_USB"
+    },
+    {
+      "item_id": 1067,
+      "variationName": null,
+      "name": "Puma Scent Spray",
+      "define": "PUMA_SCENT"
+    },
+    {
+      "item_id": 1068,
+      "variationName": "Puma",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_PUMA"
+    },
+    {
+      "item_id": 1069,
+      "variationName": "Red Kangaroo",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_RED_KANGAROO"
+    },
+    {
+      "item_id": 1070,
+      "variationName": "Sitka Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_SITKA_DEER"
+    },
+    {
+      "item_id": 1071,
+      "variationName": "Rocky Mountain Elk",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_ROCKY_MOUNTAIN_ELK"
+    },
+    {
+      "item_id": 1072,
+      "variationName": "Water Buffalo",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_WATER_BUFFALO"
+    },
+    {
+      "item_id": 1073,
+      "variationName": "Alpine Ibex",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_ALPINE_IBEX"
+    },
+    {
+      "item_id": 1074,
+      "variationName": "Reindeer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_REINDEER"
+    },
+    {
+      "item_id": 1075,
+      "variationName": "Arctic Fox",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_ARCTIC_FOX"
+    },
+    {
+      "item_id": 1076,
+      "variationName": "Wolf",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_WOLF"
+    },
+    {
+      "item_id": 1077,
+      "variationName": "Bobcat",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BOBCAT"
+    },
+    {
+      "item_id": 1078,
+      "variationName": "Coyote",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_COYOTE"
+    },
+    {
+      "item_id": 1079,
+      "variationName": "Bighorn Sheep",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BIGHORN_SHEEP"
+    },
+    {
+      "item_id": 1080,
+      "variationName": "Banteng",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_BANTENG"
+    },
+    {
+      "item_id": 1081,
+      "variationName": "Polar Bear",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_POLAR_BEAR"
+    },
+    {
+      "item_id": 1082,
+      "variationName": "Rusa Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_RUSA_DEER"
+    },
+    {
+      "item_id": 1083,
+      "variationName": "Sambar Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_SAMBAR_DEER"
+    },
+    {
+      "item_id": 1084,
+      "variationName": "Eurasian Lynx",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_EURASIAN_LYNX"
+    },
+    {
+      "item_id": 1085,
+      "variationName": "Cottontail Rabbit",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_COTTONTAIL_RABBIT"
+    },
+    {
+      "item_id": 1086,
+      "variationName": "European Rabbit",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_EUROPEAN_RABBIT"
+    },
+    {
+      "item_id": 1087,
+      "variationName": "Red Fox",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_RED_FOX"
+    },
+    {
+      "item_id": 1088,
+      "variationName": "Snowshoe Hare",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_SNOWSHOE_HARE"
+    },
+    {
+      "item_id": 1089,
+      "variationName": "Canada Goose",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_CANADA_GOOSE"
+    },
+    {
+      "item_id": 1090,
+      "variationName": "Magpie Goose",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_MAGPIE_GOOSE"
+    },
+    {
+      "item_id": 1091,
+      "variationName": "Snow Goose",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_SNOW_GOOSE"
+    },
+    {
+      "item_id": 1092,
+      "variationName": "Mallard",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_MALLARD"
+    },
+    {
+      "item_id": 1093,
+      "variationName": "Pheasant",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_PHEASANT"
+    },
+    {
+      "item_id": 1094,
+      "variationName": "Pintail",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_PINTAIL"
+    },
+    {
+      "item_id": 1095,
+      "variationName": "Ptarmigan Rock",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_PTARMIGAN_ROCK"
+    },
+    {
+      "item_id": 1096,
+      "variationName": "Ptarmigan Willow",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_PTARMIGAN_WILLOW"
+    },
+    {
+      "item_id": 1097,
+      "variationName": "Ptarmigan White Tailed",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_PTARMIGAN_WHITE_TAILED"
+    },
+    {
+      "item_id": 1098,
+      "variationName": "American Black Duck",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_AMERICAN_BLACK_DUCK"
+    },
+    {
+      "item_id": 1099,
+      "variationName": "Gadwall",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_GADWALL"
+    },
+    {
+      "item_id": 1100,
+      "variationName": "Tropical Forest Camo",
+      "name": "Hunting Cap",
+      "define": "TROPICAL_CAP_01"
+    },
+    {
+      "item_id": 1101,
+      "variationName": "Daily Missions Hero",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_DAILY_MISSIONS_01"
+    },
+    {
+      "item_id": 1102,
+      "variationName": "Hard Core Hunting",
+      "name": "Leather Jacket",
+      "define": "BASIC_JACKET_DAILY_MISSIONS_01"
+    },
+    {
+      "item_id": 1103,
+      "variationName": "Muddy Girl",
+      "name": ".300 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_MUDDY_GIRL_01"
+    },
+    {
+      "item_id": 1104,
+      "variationName": "Engraved",
+      "name": ".17 HMR Lever Action Rifle",
+      "define": "RIFLE_17HMR_02"
+    },
+    {
+      "item_id": 1105,
+      "variationName": "Mom's Day Shirt",
+      "name": "Basic T-Shirt",
+      "define": "BASIC_TSHIRT_MOMS_DAY_01"
+    },
+    {
+      "item_id": 1106,
+      "variationName": "Wood",
+      "name": "Axis Deer \"Scream\" Caller",
+      "define": "AXIS_DEER_SCREAM_CALL"
+    },
+    {
+      "item_id": 1107,
+      "variationName": null,
+      "name": "Axis Deer Urine Spray",
+      "define": "AXIS_DEER_URINE"
+    },
+    {
+      "item_id": 1108,
+      "variationName": "Axis Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_AXIS_DEER"
+    },
+    {
+      "item_id": 1109,
+      "variationName": "Halloween",
+      "name": "Van Helsing Hat",
+      "define": "COWBOY_HAT_VAN_HELSING_01"
+    },
+    {
+      "item_id": 1110,
+      "variationName": "Werewolf",
+      "name": "Halloween 2021 T-Shirt",
+      "define": "BASIC_TSHIRT_WOLF_FACE_01"
+    },
+    {
+      "item_id": 1111,
+      "variationName": null,
+      "name": "Skull Mount (immediate)",
+      "define": "SKULL_MOUNT_IMMEDIATE"
+    },
+    {
+      "item_id": 1112,
+      "variationName": null,
+      "name": "Skull Mount (delayed)",
+      "define": "SKULL_MOUNT_DELAYED"
+    },
+    {
+      "item_id": 1113,
+      "variationName": null,
+      "name": "Fallow Deer Urine Spray",
+      "define": "FALLOW_DEER_URINE"
+    },
+    {
+      "item_id": 1114,
+      "variationName": "Fallow Deer",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_FALLOW_DEER"
+    },
+    {
+      "item_id": 1115,
+      "variationName": "Monthly Winner Hemmeldal",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_01"
+    },
+    {
+      "item_id": 1116,
+      "variationName": "Monthly Winner Hirschfelden",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_02"
+    },
+    {
+      "item_id": 1117,
+      "variationName": "Monthly Winner Logger's Point",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_03"
+    },
+    {
+      "item_id": 1118,
+      "variationName": "Monthly Winner Piccabeen Bay",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_04"
+    },
+    {
+      "item_id": 1119,
+      "variationName": "Monthly Winner Redfeather Falls",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_05"
+    },
+    {
+      "item_id": 1120,
+      "variationName": "Monthly Winner Rougarou Bayou",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_06"
+    },
+    {
+      "item_id": 1121,
+      "variationName": "Monthly Winner Settler Creeks",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_07"
+    },
+    {
+      "item_id": 1122,
+      "variationName": "\tMonthly Winner Timbergold Trails",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_08"
+    },
+    {
+      "item_id": 1123,
+      "variationName": "Monthly Winner Val-des-Bois",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_09"
+    },
+    {
+      "item_id": 1124,
+      "variationName": "Monthly Winner Whitehart Island",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_10"
+    },
+    {
+      "item_id": 1125,
+      "variationName": "\tMonthly Winner Whiterime Ridge",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_11"
+    },
+    {
+      "item_id": 1126,
+      "variationName": "Monthly Winner Bushrangers Run",
+      "name": "Basic Jacket",
+      "define": "MONTHLY_WINNER_JACKET_12"
+    },
+    {
+      "item_id": 1127,
+      "variationName": "Grand Champion Jacket",
+      "name": "Leather Jacket",
+      "define": "GRAND_CHAMPION_JACKET_01"
+    },
+    {
+      "item_id": 1128,
+      "variationName": "Sneaky 3D Fall Field Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_11"
+    },
+    {
+      "item_id": 1129,
+      "variationName": "Sneaky 3D Arid Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_12"
+    },
+    {
+      "item_id": 1130,
+      "variationName": "Sneaky 3D Alpine Camouflage",
+      "name": "Hunting Backpack",
+      "define": "HUMAN_BACKPACK_13"
+    },
+    {
+      "item_id": 1131,
+      "variationName": "Sneaky 3D Alpine Camo",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_13"
+    },
+    {
+      "item_id": 1132,
+      "variationName": "April Fools Scarf",
+      "name": "Scarf",
+      "define": "BASIC_FACE_SCARF_14"
+    },
+    {
+      "item_id": 1133,
+      "variationName": null,
+      "name": "Community League Invitational 2022 Ticket",
+      "define": "COMMUNITY_LEAGUE_INVITATIONAL_2022_TICKET"
+    },
+    {
+      "item_id": 1134,
+      "variationName": null,
+      "name": "Wood Grouse Box Caller",
+      "define": "BOX_WOOD_GROUSE_CALL"
+    },
+    {
+      "item_id": 1135,
+      "variationName": null,
+      "name": "Wood Grouse Locator Call",
+      "define": "WOOD_GROUSE_CALLER_01"
+    },
+    {
+      "item_id": 1136,
+      "variationName": "Idle",
+      "name": "Male Wood Grouse Decoy",
+      "define": "WOOD_GROUSE_DECOY_01"
+    },
+    {
+      "item_id": 1137,
+      "variationName": "Idle",
+      "name": "Female Wood Grouse Decoy",
+      "define": "WOOD_GROUSE_DECOY_02"
+    },
+    {
+      "item_id": 1138,
+      "variationName": "Halloween",
+      "name": "Van Helsing Shirt",
+      "define": "OUTBACK_SHIRT_VAN_HELSING_01"
+    },
+    {
+      "item_id": 1139,
+      "variationName": "Halloween",
+      "name": "Van Helsing Pants",
+      "define": "OUTBACK_PANTS_VAN_HELSING_01"
+    },
+    {
+      "item_id": 1140,
+      "variationName": "Halloween",
+      "name": "Van Helsing Boots",
+      "define": "OUTBACK_BOOTS_VAN_HELSING_01"
+    },
+    {
+      "item_id": 1141,
+      "variationName": "Halloween",
+      "name": "Van Helsing Gloves",
+      "define": "GLOVES_VAN_HELSING_01"
+    },
+    {
+      "item_id": 1142,
+      "variationName": "Mythical",
+      "name": "Silver 12 GA Slug Shells",
+      "define": "SILVER_SLUG_SHELLS"
+    },
+    {
+      "item_id": 1143,
+      "variationName": "Wolfsbane",
+      "name": "Maisto 12 GA Sawed-Off Shotgun",
+      "define": "SHOTGUN_12GA_SA_WOLFSBANE"
+    },
+    {
+      "item_id": 1144,
+      "variationName": "BCKidd Shirt",
+      "name": "Forum Comp Winner",
+      "define": "BASIC_TSHIRT_BCKIDD_COMPS_01"
+    },
+    {
+      "item_id": 1145,
+      "variationName": "Wood Grouse",
+      "name": "Animal Trophy Shot Pose Pack",
+      "define": "TROPHY_SHOT_POSE_WOOD_GROUSE"
+    },
+    {
+      "item_id": 1146,
+      "variationName": "Engraved",
+      "name": "3-9x40mm Anschütz Rifle Scope",
+      "define": "RIFLE_SCOPE_ANSCHUTZ_03"
+    },
+    {
+      "item_id": 1147,
+      "variationName": "Engraved",
+      "name": "5.5-22x56mm Rifle Scope",
+      "define": "RIFLE_SCOPE_LONG_RANGE_56MM_02"
+    },
+    {
+      "item_id": 1148,
+      "variationName": "Engraved",
+      "name": "12x50mm Rifle Scope",
+      "define": "RIFLE_SCOPE_05"
+    },
+    {
+      "item_id": 1149,
+      "variationName": "Texas",
+      "name": "Trophy Lodge",
+      "define": "TROPHY_LODGE_TEXAS"
+    },
+    {
+      "item_id": 1150,
+      "variationName": "BinkieTheHunter",
+      "name": "Compound Bow \"Parker Python\"",
+      "define": "PARKER_PYTHON_BINKIETHEHUNTER"
+    },
+    {
+      "item_id": 1151,
+      "variationName": "Flinter",
+      "name": "Compound Bow \"Parker Python\"",
+      "define": "PARKER_PYTHON_FLINTER"
+    },
+    {
+      "item_id": 1152,
+      "variationName": "iBUYpremiums",
+      "name": "Park Ranger",
+      "define": "VEHICLE_JEEP_IBUYPREMIUMS"
+    },
+    {
+      "item_id": 1153,
+      "variationName": "JaxyBeard",
+      "name": ".30-06 Stutzen Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_3006_JAXYBEARD"
+    },
+    {
+      "item_id": 1154,
+      "variationName": "KillClynton",
+      "name": "Compound Bow \"Parker Python\"",
+      "define": "PARKER_PYTHON_KILLCLYNTON"
+    },
+    {
+      "item_id": 1155,
+      "variationName": "Kinsko",
+      "name": "7mm-08 Scout Bolt Action Rifle",
+      "define": "SCOUT_RIFLE_ELITE_243_KINSKO"
+    },
+    {
+      "item_id": 1156,
+      "variationName": "Mel",
+      "name": ".30-06 Stutzen Bolt Action Rifle",
+      "define": "STUTZEN_MANLY_LUXURY_MEL"
+    },
+    {
+      "item_id": 1157,
+      "variationName": "NockedUp",
+      "name": "Compound Bow \"Pulsar\"",
+      "define": "COMPOUND_BOW_07_NOCKEDUP"
+    },
+    {
+      "item_id": 1158,
+      "variationName": "Pro XCK",
+      "name": ".223 Semi-Automatic Rifle",
+      "define": "SEMI_AUTO_RIFLE_223_PROXCK"
+    },
+    {
+      "item_id": 1159,
+      "variationName": "ronMctube",
+      "name": ".223 Semi-Automatic Rifle",
+      "define": "SEMI_AUTO_RIFLE_223_RONMCTUBE"
+    },
+    {
+      "item_id": 1160,
+      "variationName": "Scarecrow",
+      "name": "6.5x55 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_SCARECROW"
+    },
+    {
+      "item_id": 1161,
+      "variationName": "TreeKiwi",
+      "name": ".405 Lever Action Rifle",
+      "define": "LEVER_ACTION_405_TREEKIWI"
+    },
+    {
+      "item_id": 1162,
+      "variationName": "Tweed",
+      "name": "Texas Gun Rack",
+      "define": "TROPHY_LODGE_TEXAS_GUNRACK"
+    },
+    {
+      "item_id": 1163,
+      "variationName": "Halloween",
+      "name": "Van Helsing Backpack",
+      "define": "HUMAN_BACKPACK_VAN_HELSING_01"
+    },
+    {
+      "item_id": 1164,
+      "variationName": "Halloween",
+      "name": "Van Helsing Cap",
+      "define": "VAN_HELSING_CAP_01"
+    },
+    {
+      "item_id": 1165,
+      "variationName": "Halloween",
+      "name": "Van Helsing Scarf",
+      "define": "VAN_HELSING_SCARF_01"
+    },
+    {
+      "item_id": 1166,
+      "variationName": "Halloween",
+      "name": "Van Helsing Jacket",
+      "define": "VAN_HELSING_JACKET_01"
+    },
+    {
+      "item_id": 1167,
+      "variationName": "BCKidd Scarf",
+      "name": "Forum Comp Winner",
+      "define": "BCKIDD_SCARF_01"
+    },
+    {
+      "item_id": 1168,
+      "variationName": "Blue",
+      "name": "Classicly Ugly Sweater",
+      "define": "HOLIDAY_SWEATER_UGLY_01"
+    },
+    {
+      "item_id": 1169,
+      "variationName": "Brown",
+      "name": "Classicly Ugly Sweater",
+      "define": "HOLIDAY_SWEATER_UGLY_02"
+    },
+    {
+      "item_id": 1170,
+      "variationName": "Red",
+      "name": "Classicly Ugly Sweater",
+      "define": "HOLIDAY_SWEATER_UGLY_03"
+    },
+    {
+      "item_id": 1171,
+      "variationName": null,
+      "name": "Community League Invitational 2023 Ticket",
+      "define": "COMMUNITY_LEAGUE_INVITATIONAL_2023_TICKET"
+    },
+    {
+      "item_id": 1172,
+      "variationName": "Blue",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_03"
+    },
+    {
+      "item_id": 1173,
+      "variationName": "Gray",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_04"
+    },
+    {
+      "item_id": 1174,
+      "variationName": "Pink",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_05"
+    },
+    {
+      "item_id": 1175,
+      "variationName": "Purple",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_06"
+    },
+    {
+      "item_id": 1176,
+      "variationName": "Red",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_07"
+    },
+    {
+      "item_id": 1177,
+      "variationName": "White",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_08"
+    },
+    {
+      "item_id": 1178,
+      "variationName": "Yellow",
+      "name": "Holiday Beanie",
+      "define": "HOLIDAY_BEANIE_09"
+    },
+    {
+      "item_id": 1182,
+      "variationName": "April Fools",
+      "name": "Blocktail Shirt",
+      "define": "BASIC_TSHIRT_BLOCKTAIL_O1"
+    },
+    {
+      "item_id": 1183,
+      "variationName": "Halloween",
+      "name": "Van Helsing Arctic Jacket",
+      "define": "FOX_FUR_JACKET_02"
+    },
+    {
+      "item_id": 1184,
+      "variationName": "Halloween",
+      "name": "Van Helsing Arctic Pants",
+      "define": "FOX_FUR_PANTS_02"
+    },
+    {
+      "item_id": 1185,
+      "variationName": "Halloween",
+      "name": "Van Helsing Arctic Hat",
+      "define": "FOX_FUR_HAT_02"
+    },
+    {
+      "item_id": 1186,
+      "variationName": "Halloween",
+      "name": "Van Helsing Arctic Gloves",
+      "define": "FOX_FUR_GLOVES_02"
+    },
+    {
+      "item_id": 1187,
+      "variationName": "Halloween",
+      "name": "Van Helsing Arctic Boots",
+      "define": "FOX_FUR_BOOTS_02"
+    },
+    {
+      "item_id": 1189,
+      "variationName": "Van Helsing",
+      "name": "Happy Camper Tent",
+      "define": "TENT14"
+    },
+    {
+      "item_id": 1190,
+      "variationName": "Van Helsing",
+      "name": "Trapper Tent",
+      "define": "TENT15"
+    },
+    {
+      "item_id": 1192,
+      "variationName": "Van Helsing",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT17"
+    },
+    {
+      "item_id": 1193,
+      "variationName": "Sweater",
+      "name": "Happy Camper Tent",
+      "define": "TENT18"
+    },
+    {
+      "item_id": 1194,
+      "variationName": "Snowy Night",
+      "name": "Happy Camper Tent",
+      "define": "TENT19"
+    },
+    {
+      "item_id": 1195,
+      "variationName": "Gingerbread",
+      "name": "Trapper Tent",
+      "define": "TENT20"
+    },
+    {
+      "item_id": 1196,
+      "variationName": "Christmas",
+      "name": "Santa Jacket",
+      "define": "SANTA_SUIT_JACKET_01"
+    },
+    {
+      "item_id": 1197,
+      "variationName": "Christmas",
+      "name": "Santa Pants",
+      "define": "SANTA_SUIT_PANTS_01"
+    },
+    {
+      "item_id": 1198,
+      "variationName": "Christmas",
+      "name": "Santa Gloves",
+      "define": "SANTA_SUIT_GLOVES_01"
+    },
+    {
+      "item_id": 1199,
+      "variationName": "Christmas",
+      "name": "Santa Boots",
+      "define": "SANTA_SUIT_BOOTS_01"
+    },
+    {
+      "item_id": 1200,
+      "variationName": "Sweater",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT21"
+    },
+    {
+      "item_id": 1201,
+      "variationName": "Snowy Night",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT22"
+    },
+    {
+      "item_id": 1202,
+      "variationName": "Wood",
+      "name": ".308 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_308_03"
+    },
+    {
+      "item_id": 1203,
+      "variationName": "Engraved II",
+      "name": ".308 Bolt Action Rifle",
+      "define": "BOLT_ACTION_RIFLE_308_04"
+    },
+    {
+      "item_id": 1204,
+      "variationName": "Engraved",
+      "name": "10mm Semi-Automatic Pistol",
+      "define": "PISTOL_10MM_01"
+    },
+    {
+      "item_id": 1205,
+      "variationName": "Camo",
+      "name": ".50 Inline Muzzleloading Pistol",
+      "define": "MUZZLE_PISTOL_01"
+    },
+    {
+      "item_id": 1206,
+      "variationName": "Black",
+      "name": "Maisto 12 GA Sawed-Off Shotgun",
+      "define": "SHOTGUN_12GA_SA_SAWED"
+    },
+    {
+      "item_id": 1207,
+      "variationName": "BCKidd Cap",
+      "name": "Forum Comp Winner",
+      "define": "BASIC_CAP_BCKIDD_COMPS_01"
+    },
+    {
+      "item_id": 1208,
+      "variationName": "Camo",
+      "name": "Bandana",
+      "define": "BANDANA_CAMO_01"
+    },
+    {
+      "item_id": 1209,
+      "variationName": "Drive Specialist",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_DRIVE_SPECIALIST_03"
+    },
+    {
+      "item_id": 1210,
+      "variationName": "Spawnmasher Extraordinaire",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_SPAWNMASHER_03"
+    },
+    {
+      "item_id": 1211,
+      "variationName": "Go with the Waoh",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_WAOH_03"
+    },
+    {
+      "item_id": 1212,
+      "variationName": "Fiesta",
+      "name": ".30 R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_30R_RIFLE_FIESTA"
+    },
+    {
+      "item_id": 1213,
+      "variationName": "Fiesta",
+      "name": "10 GA Lever Action Shotgun",
+      "define": "LEVER_ACTION_SHOTGUN_FIESTA"
+    },
+    {
+      "item_id": 1214,
+      "variationName": "Fiesta",
+      "name": ".17 HMR Lever Action Rifle",
+      "define": "RIFLE_17HMR_FIESTA"
+    },
+    {
+      "item_id": 1215,
+      "variationName": "Fiesta",
+      "name": "9.3x74R O/U Break Action Rifle",
+      "define": "OVER_AND_UNDER_93X74R_FIESTA"
+    },
+    {
+      "item_id": 1216,
+      "variationName": "Fiesta",
+      "name": "Casual T-Shirt",
+      "define": "CASUAL_TSHIRT_FIESTA"
+    },
+    {
+      "item_id": 1217,
+      "variationName": "Fiesta",
+      "name": "Straw Hat",
+      "define": "STRAW_HAT_FIESTA"
+    },
+    {
+      "item_id": 1218,
+      "variationName": "Fiesta",
+      "name": "Happy Camper Tent",
+      "define": "TENT23"
+    },
+    {
+      "item_id": 1219,
+      "variationName": "Engraved",
+      "name": "2-6x26mm Rifle Scope",
+      "define": "RIFLE_SCOPE_01_ENGRAVED"
+    },
+    {
+      "item_id": 1220,
+      "variationName": "Carbon",
+      "name": ".50 Inline Muzzleloader",
+      "define": "INLINE_MUZZLELOADER_02"
+    },
+    {
+      "item_id": 1221,
+      "variationName": "Black Grasshopper",
+      "name": ".22 Pistol",
+      "define": "HUNTING_PISTOL_02"
+    },
+    {
+      "item_id": 1222,
+      "variationName": "Black",
+      "name": "Tenpoint Carbon Fusion Crossbow",
+      "define": "CROSSBOW_CARBON_FUSION_BLACK"
+    },
+    {
+      "item_id": 1223,
+      "variationName": "Lady",
+      "name": "Tenpoint Carbon Fusion Crossbow",
+      "define": "CROSSBOW_CARBON_FUSION_LADY"
+    },
+    {
+      "item_id": 1224,
+      "variationName": "Halloween",
+      "name": "Happy Camper Tent",
+      "define": "TENT24"
+    },
+    {
+      "item_id": 1225,
+      "variationName": "Halloween",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT25"
+    },
+    {
+      "item_id": 1226,
+      "variationName": "Long Night",
+      "name": "Happy Camper Tent",
+      "define": "TENT26"
+    },
+    {
+      "item_id": 1227,
+      "variationName": "Long Night",
+      "name": "Happy Camper Heated Tent",
+      "define": "TENT27"
+    }
+  ]
+}

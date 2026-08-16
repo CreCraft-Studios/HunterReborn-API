@@ -1,0 +1,693 @@
+{
+    "dog_skills": [
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 1,
+      "xp": 46,
+      "id": 0
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STAMINA",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 2,
+      "xp": 92,
+      "id": 1
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_OWNER",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 3,
+      "xp": 162,
+      "id": 2
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_RABBIT",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_BLOOD",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 4,
+      "xp": 257,
+      "id": 3
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 5,
+      "xp": 382,
+      "id": 4
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 100,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 6,
+      "xp": 538,
+      "id": 5
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_CMD",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 7,
+      "xp": 730,
+      "id": 6
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOCUS",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 8,
+      "xp": 959,
+      "id": 7
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 300,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 9,
+      "xp": 1229,
+      "id": 8
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 10,
+      "xp": 1542,
+      "id": 9
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_STANCE",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 11,
+      "xp": 1903,
+      "id": 10
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_WATERFOWL",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_HEELING",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_AWARENESS",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 12,
+      "xp": 2314,
+      "id": 11
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STOICISM",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 13,
+      "xp": 2778,
+      "id": 12
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_SOFT_MOUTH",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_FOOTPRINT",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION_RECOVERY",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 14,
+      "xp": 3300,
+      "id": 13
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 15,
+      "xp": 3882,
+      "id": 14
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_CMD",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 16,
+      "xp": 4528,
+      "id": 15
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_OWNER",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 17,
+      "xp": 5243,
+      "id": 16
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 500,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 18,
+      "xp": 6031,
+      "id": 17
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_BLIND",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_FOCUS",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION_RANGE",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 19,
+      "xp": 6898,
+      "id": 18
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 20,
+      "xp": 7848,
+      "id": 19
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STAMINA",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 21,
+      "xp": 8887,
+      "id": 20
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_STANCE",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 22,
+      "xp": 10022,
+      "id": 21
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 700,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 23,
+      "xp": 11261,
+      "id": 22
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_MARK_BIRD",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_SPEED",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_CRITICAL_POSITION",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 24,
+      "xp": 12611,
+      "id": 23
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 25,
+      "xp": 14080,
+      "id": 24
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_CMD",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 26,
+      "xp": 15679,
+      "id": 25
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STAMINA",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 27,
+      "xp": 17419,
+      "id": 26
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_WATERFOWL",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_HEELING",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_AWARENESS",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 28,
+      "xp": 19312,
+      "id": 27
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 1000,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 29,
+      "xp": 21370,
+      "id": 28
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 30,
+      "xp": 23609,
+      "id": 29
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_STANCE",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 31,
+      "xp": 26044,
+      "id": 30
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOCUS",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 32,
+      "xp": 28694,
+      "id": 31
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STOICISM",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 33,
+      "xp": 31577,
+      "id": 32
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_RABBIT",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_BLOOD",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 34,
+      "xp": 34714,
+      "id": 33
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 35,
+      "xp": 38129,
+      "id": 34
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_HONORING",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_DISTANCE",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION_ACCURACY",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 36,
+      "xp": 41846,
+      "id": 35
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STAMINA",
+          "type": "loyalty"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_DISTANCE",
+          "type": "scent"
+        }
+      ],
+      "lvl": 37,
+      "xp": 45892,
+      "id": 36
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 2000,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 38,
+      "xp": 50298,
+      "id": 37
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_STANCE",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 39,
+      "xp": 55094,
+      "id": 38
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 40,
+      "xp": 60316,
+      "id": 39
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_MARK_BIRD",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_SPEED",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_CRITICAL_POSITION",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 41,
+      "xp": 66000,
+      "id": 40
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_SOFT_MOUTH",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_FOOTPRINT",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION_RECOVERY",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 42,
+      "xp": 72186,
+      "id": 41
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_CMD",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 43,
+      "xp": 78919,
+      "id": 42
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_BLIND",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_FOCUS",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION_RANGE",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 44,
+      "xp": 86244,
+      "id": 43
+    },
+    {
+      "unlocks": [
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 45,
+      "xp": 94214,
+      "id": 44
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_FOLLOW_STANCE",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 46,
+      "xp": 102884,
+      "id": 45
+    },
+    {
+      "unlocks": [
+        {
+          "data": [
+            {
+              "amount": 4000,
+              "type": "SILVER"
+            }
+          ],
+          "type": "rewards"
+        }
+      ],
+      "lvl": 47,
+      "xp": 112315,
+      "id": 46
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_CMD",
+          "type": "loyalty"
+        }
+      ],
+      "lvl": 48,
+      "xp": 122575,
+      "id": 47
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_RETRIEVE_HONORING",
+          "type": "retrieving"
+        },
+        {
+          "skill": "DOG_SKILL_TRACK_DISTANCE",
+          "type": "scent"
+        },
+        {
+          "skill": "DOG_SKILL_DETECTION_ACCURACY",
+          "type": "pointing"
+        }
+      ],
+      "lvl": 49,
+      "xp": 133741,
+      "id": 48
+    },
+    {
+      "unlocks": [
+        {
+          "skill": "DOG_SKILL_LOYALTY_STAMINA",
+          "type": "loyalty"
+        },
+        {
+          "type": "trophy",
+          "define": "RIBBON"
+        }
+      ],
+      "lvl": 50,
+      "xp": 145908,
+      "id": 49
+    }
+  ]
+}

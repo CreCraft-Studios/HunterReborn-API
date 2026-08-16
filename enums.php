@@ -1,0 +1,63 @@
+<?php
+
+    enum Animal: int {
+        case ALPINE_IBDEX = 19;
+        case AMERICAN_BLACK_DUCK = 28;
+        case ARCTIC_FOX = 23;
+        case AXIS_DEER = 54;
+        case BANTENG = 46;
+        case BIGHORN_SHEEP = 39;
+        case BISON = 24;
+        case BLACK_BEAR = 9;
+        case BLACKTAIL_DEER_NON_TYPICAL = 106;
+        case BLACKTAIL_DEER_TYPICAL = 6;
+        case BOBCAT = 43;
+        case BROWN_BEAR = 13;
+        case CANADA_GOOSE = 16;
+        case COTTONTAIL_RABBIT = 17;
+        case COYOTE = 4;
+        case DALL_SHEEP = 41;
+        case EURASIAN_LYNX = 49;
+        case EUROPEAN_RABBIT = 20;
+        case FALLOW_DEER = 55;
+        case FERAL_GOAT = 40;
+        case FERAL_HOG = 5;
+        case GADWALL = 29;
+        case GREY_WOLF = 36;
+        case GRIZZLY_BEAR = 37;
+        case MAGPIE_GOOSE = 47;
+        case MALLARD = 15;
+        case MOOSE = 8;
+        case MULE_DEER_NON_TYPICAL = 101;
+        case MULE_DEER_TYPICAL = 1;
+        case NORTHERN_PINTAIL = 27;
+        case PHEASANT = 7;
+        case POLAR_BEAR = 30;
+        case PUMA = 52;
+        case RED_DEER = 12;
+        case RED_FOX = 14;
+        case RED_KANGAROO = 21;
+        case REINDEER = 18;
+        case ROCK_PTARMIGAN = 34;
+        case ROCKY_MOUNTAIN_ELK = 38;
+        case ROE_DEER = 11;
+        case ROE_BIT = 53;
+        case ROOSEVELT_ELK = 3;
+        case RUSA_DEER = 44;
+        case SAMBAR_DEER = 45;
+        case SITKA_DEER = 26;
+        case SNOW_GOOSE = 51;
+        case SNOWSHOE_HARE = 25;
+        case TURKEY = 2;
+        case WATER_BUFFALO = 42;
+        case WENDIGO = 58;
+        case WEREWOLF = 50;
+        case WHITE_TAILED_PTARMIGAN = 35;
+        case WHITETAIL_DEER_NON_TYPICAL = 100;
+        case WHITETAIL_DEER_TYPICAL = 0;
+        case WILD_BOAR = 10;
+        case WILLOW_PTARMIGAN = 33;
+        case WOOD_GROUSE = 57;
+    }
+
+?>

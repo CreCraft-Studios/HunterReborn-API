@@ -1,0 +1,562 @@
+{
+    "species": [
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.69,
+      "variant_id": 0
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.8,
+      "variant_id": 1
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 0.6,
+      "variant_id": 2
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.68,
+      "variant_id": 3
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 200,
+        "vision_threat_incr": 150,
+        "hearing_threat_incr": 150
+      },
+      "scale_factor": 1,
+      "variant_id": 4
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 135,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 1,
+      "variant_id": 5
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.8,
+      "variant_id": 6
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 0.6,
+      "variant_id": 7
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 125,
+        "hearing_threat_incr": 75
+      },
+      "scale_factor": 0.6,
+      "variant_id": 8
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 180,
+        "vision_threat_incr": 80,
+        "hearing_threat_incr": 130
+      },
+      "scale_factor": 1,
+      "variant_id": 9
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 150,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 1,
+      "variant_id": 10
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 125,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 125
+      },
+      "scale_factor": 0.8,
+      "variant_id": 11
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 115,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.7,
+      "variant_id": 12
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 140,
+        "vision_threat_incr": 60,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 1,
+      "variant_id": 13
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 150,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 150
+      },
+      "scale_factor": 1,
+      "variant_id": 14
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 15
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 270,
+        "hearing_threat_incr": 180
+      },
+      "scale_factor": 1,
+      "variant_id": 16
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 125
+      },
+      "scale_factor": 1,
+      "variant_id": 17
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.93,
+      "variant_id": 18
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.93,
+      "variant_id": 19
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 125
+      },
+      "scale_factor": 1,
+      "variant_id": 20
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 125,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 21
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 125,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 22
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 150,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 150
+      },
+      "scale_factor": 1,
+      "variant_id": 23
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 125,
+        "hearing_threat_incr": 75
+      },
+      "scale_factor": 1,
+      "variant_id": 24
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 125
+      },
+      "scale_factor": 1,
+      "variant_id": 25
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.8,
+      "variant_id": 26
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 27
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 28
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 29
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 70,
+        "vision_threat_incr": 40,
+        "hearing_threat_incr": 60
+      },
+      "scale_factor": 1,
+      "variant_id": 30
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 60,
+        "hearing_threat_incr": 60
+      },
+      "scale_factor": 1,
+      "variant_id": 31
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 125,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 32
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 33
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 34
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 300,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1,
+      "variant_id": 35
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 160,
+        "vision_threat_incr": 80,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 36
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 80,
+        "vision_threat_incr": 45,
+        "hearing_threat_incr": 70
+      },
+      "scale_factor": 1,
+      "variant_id": 37
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.68,
+      "variant_id": 38
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 90,
+        "hearing_threat_incr": 80
+      },
+      "scale_factor": 0.93,
+      "variant_id": 39
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 80,
+        "vision_threat_incr": 80,
+        "hearing_threat_incr": 90
+      },
+      "scale_factor": 1,
+      "variant_id": 40
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 90,
+        "vision_threat_incr": 90,
+        "hearing_threat_incr": 110
+      },
+      "scale_factor": 0.93,
+      "variant_id": 41
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 140,
+        "vision_threat_incr": 110,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 0.9,
+      "variant_id": 42
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 255,
+        "hearing_threat_incr": 275
+      },
+      "scale_factor": 1.02,
+      "variant_id": 43
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 120,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 105
+      },
+      "scale_factor": 1,
+      "variant_id": 44
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 140,
+        "vision_threat_incr": 115,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 45
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 150,
+        "vision_threat_incr": 110,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 46
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 280,
+        "hearing_threat_incr": 190
+      },
+      "scale_factor": 1,
+      "variant_id": 47
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 125,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 120
+      },
+      "scale_factor": 1,
+      "variant_id": 48
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 260,
+        "hearing_threat_incr": 280
+      },
+      "scale_factor": 1.02,
+      "variant_id": 49
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 130,
+        "vision_threat_incr": 110,
+        "hearing_threat_incr": 130
+      },
+      "scale_factor": 1,
+      "variant_id": 50
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 270,
+        "hearing_threat_incr": 180
+      },
+      "scale_factor": 1,
+      "variant_id": 51
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 260,
+        "hearing_threat_incr": 200
+      },
+      "scale_factor": 1.02,
+      "variant_id": 52
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 125
+      },
+      "scale_factor": 1,
+      "variant_id": 53
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 1,
+      "variant_id": 54
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.51,
+      "variant_id": 55
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 1,
+      "variant_id": 56
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 0,
+        "vision_threat_incr": 400,
+        "hearing_threat_incr": 150
+      },
+      "scale_factor": 1,
+      "variant_id": 57
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 130,
+        "vision_threat_incr": 110,
+        "hearing_threat_incr": 130
+      },
+      "scale_factor": 1,
+      "variant_id": 58
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.69,
+      "variant_id": 100
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.66,
+      "variant_id": 101
+    },
+    {
+      "ai": {
+        "smell_threat_incr": 100,
+        "vision_threat_incr": 100,
+        "hearing_threat_incr": 100
+      },
+      "scale_factor": 0.8,
+      "variant_id": 106
+    }
+  ]
+}

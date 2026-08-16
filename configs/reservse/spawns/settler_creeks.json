@@ -1,0 +1,364 @@
+{
+    "populations": [
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgO-e55oJDA",
+      "index": 996,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 8,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "dog_labrador_retriever",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "dog_german_pointer",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": -1
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgIDW8Z4KDA",
+      "index": 998,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 8,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "dog_labrador_retriever",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "dog_bluetick_coonhound",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": -1
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchELEgpQb3B1bGF0aW9uGJFODA",
+      "index": 999,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 8,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "dog_labrador_retriever",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "dog_labrador_retriever",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": -1
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchMLEgpQb3B1bGF0aW9uGJGUugEM",
+      "index": 200,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 34,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 19,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "deer",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "deer",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchMLEgpQb3B1bGF0aW9uGILGuQEM",
+      "index": 201,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 10,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 6,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "turkey",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 23,
+        "max_females_in_group": 4,
+        "males": 21,
+        "min_group_size": 3,
+        "max_males_in_group": 4,
+        "radius": 25,
+        "average_group_size": 4,
+        "max_group_size": 6
+      },
+      "animal": "turkey",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchMLEgpQb3B1bGF0aW9uGIKb7gIM",
+      "index": 202,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 1,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 3,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "roosevelt_elk",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 37,
+        "max_females_in_group": 6,
+        "males": 13,
+        "min_group_size": 2,
+        "max_males_in_group": 5,
+        "radius": 30,
+        "average_group_size": 4,
+        "max_group_size": 6
+      },
+      "animal": "roosevelt_elk",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchMLEgpQb3B1bGF0aW9uGPL3uAEM",
+      "index": 203,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 1,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 7,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "feral_hog",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 30,
+        "max_females_in_group": 4,
+        "males": 10,
+        "min_group_size": 2,
+        "max_males_in_group": 2,
+        "radius": 15,
+        "average_group_size": 3,
+        "max_group_size": 5
+      },
+      "animal": "feral_hog",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchMLEgpQb3B1bGF0aW9uGJHp7gIM",
+      "index": 204,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 11,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 9,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "black_bear",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": null,
+      "animal": "black_bear",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchILEgpQb3B1bGF0aW9uGNGGAww",
+      "index": 205,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 18,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 18,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "rabbit",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 12,
+        "max_females_in_group": 1,
+        "males": 12,
+        "min_group_size": 1,
+        "max_males_in_group": 1,
+        "radius": 20,
+        "average_group_size": 2,
+        "max_group_size": 2
+      },
+      "animal": "rabbit",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    },
+    {
+      "key": "ahZzfnRoZWh1bnRlci1nYW1lZW5naW5lchcLEgpQb3B1bGF0aW9uGICAgLCqzZEKDA",
+      "index": 209,
+      "groups": [
+        {
+          "pos_z": 0,
+          "texture_id": -1,
+          "pos_x": 0,
+          "females": 8,
+          "min_weight": null,
+          "smell_sense_scale": null,
+          "vision_sense_scale": null,
+          "males": 5,
+          "enabled": null,
+          "feature": -1,
+          "health": null,
+          "radius": 0,
+          "wounded": null,
+          "hearing_sense_scale": null,
+          "max_weight": null
+        }
+      ],
+      "density_map": "bobcat",
+      "active_start": null,
+      "endangered": false,
+      "random_groups": {
+        "single_gender_group": 0,
+        "females": 3,
+        "max_females_in_group": 1,
+        "males": 3,
+        "min_group_size": 1,
+        "max_males_in_group": 1,
+        "radius": 20,
+        "average_group_size": 1,
+        "max_group_size": 2
+      },
+      "animal": "bobcat",
+      "spawn_license": 1,
+      "active_end": null,
+      "reserve": 3
+    }
+  ]
+}

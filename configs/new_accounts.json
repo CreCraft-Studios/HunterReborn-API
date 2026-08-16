@@ -1,0 +1,58 @@
+{
+    "profile": {
+        "local": "en_US",
+        "gender": 1,
+        "avatar": 1000015
+    },
+    "inventory": [
+        {
+            "item_id": 5,
+            "slot": 0,
+            "guid": "0",
+            "metadata": {},
+            "units": null
+        },
+        {
+            "item_id": 2,
+            "slot": 0,
+            "guid": "1",
+            "metadata": {},
+            "units": null
+        },
+        {
+            "item_id": 10,
+            "slot": 0,
+            "guid": "2",
+            "metadata": {},
+            "units": 10
+        },
+        {
+            "item_id": 257,
+            "slot": 0,
+            "guid": "3",
+            "metadata": {},
+            "units": null
+        },
+        {
+            "item_id": 14,
+            "slot": 0,
+            "guid": "4",
+            "metadata": {},
+            "units": 30
+        },
+        {
+            "item_id": 69,
+            "slot": 0,
+            "guid": "5",
+            "metadata": {},
+            "units": 30
+        },
+        {
+            "item_id": 113,
+            "slot": 0,
+            "guid": "6",
+            "metadata": {},
+            "units": 10
+        }
+    ]
+}
