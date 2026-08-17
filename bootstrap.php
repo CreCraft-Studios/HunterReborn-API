@@ -5,7 +5,8 @@
     define("ACCOUNT", __DIR__."/classes/Account.php");
     define("UTILS", __DIR__."/classes/Utils.php");
     define("CONFIGS", __DIR__."/configs/");
-    define("ENUMS", __DIR__."/enums.php");
+    define("E_ANIMALS", __DIR__."/enums/Animals.php");
+    define("LODGES", __DIR__."/classes/Lodges.php");
 
     foreach($_SERVER as $k => $v) {
         if (str_starts_with($k, "HUNTER_")) {

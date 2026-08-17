@@ -14,6 +14,8 @@
     `avatar` INT(11) UNSIGNED NOT NULL,
     `avatar_body` INT(11) UNSIGNED NOT NULL,
     `avatar_url` VARCHAR(100) NOT NULL COLLATE 'utf8mb4_general_ci',
+    `gms` INT(10) UNSIGNED NOT NULL DEFAULT 0,
+    `tokens` INT(10) UNSIGNED NOT NULL DEFAULT 0,
     PRIMARY KEY (`user_id`),
     UNIQUE KEY `uq_uuid` (`uuid`),
     UNIQUE KEY `uq_display_name` (`display_name`),
@@ -140,7 +142,60 @@ COLLATE=utf8mb4_general_ci;",
 
 ) ENGINE=InnoDB
 DEFAULT CHARSET=utf8mb4
-COLLATE=utf8mb4_general_ci;"
+COLLATE=utf8mb4_general_ci;",
+
+"CREATE TABLE game_sessions (
+    id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+    user_id INT(11) UNSIGNED NOT NULL,
+    token VARCHAR(64) NOT NULL,
+    refresh VARCHAR(64) NOT NULL,
+    session VARCHAR(64) NOT NULL,
+    start_time INT(11) NOT NULL,
+    lodge INT(11) NOT NULL,
+    x INT(11) NOT NULL,
+    y INT(11) NOT NULL,
+    z INT(11) NOT NULL,
+    dir_y INT(11) NOT NULL,
+    dir_x INT(11) NOT NULL,
+    dir_z INT(11) NOT NULL,
+    max_players INT(11) UNSIGNED NOT NULL DEFAULT 8,
+    singleplayer TINYINT(1) NOT NULL DEFAULT 1,
+
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_game_sessions_user_id (user_id),
+    UNIQUE KEY uq_game_sessions_token (token),
+    UNIQUE KEY uq_game_sessions_refresh (refresh),
+
+    CONSTRAINT fk_game_sessions_user_id
+        FOREIGN KEY (user_id)
+        REFERENCES profiles (user_id)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
+) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_general_ci;",
+
+  "CREATE TABLE tents (
+    tent_id INT(11) UNSIGNED NOT NULL,
+    user_id INT(11)UNSIGNED NOT NULL,
+    x INT(11) NOT NULL,
+    y INT(11) NOT NULL,
+    z INT(11) NOT NULL,
+    dir_x INT(11) NOT NULL,
+    dir_y INT(11) NOT NULL,
+    dir_z INT(11) NOT NULL,
+
+    PRIMARY KEY (tent_id),
+    UNIQUE KEY uq_tents (tent_id),
+
+    CONSTRAINT fk_tents_user_id
+        FOREIGN KEY (user_id)
+        REFERENCES profiles (user_id)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
+  ) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_general_ci;"
         ];
 
         public static function create() {
