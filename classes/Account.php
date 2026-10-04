@@ -1,26 +1,110 @@
 <?php
     require_once DATABASE;
     require_once UTILS;
+    require_once E_PROVIDERS;
 
     class Account {
-        public static function create(string $uuid, string $username): bool {
-            if (!Utils::isUsernameValid($username))
-                return false;
+        public static function create(string $sub, Providers $provider, string $uuid): bool {
 
             try {
                 $defaults = json_decode(file_get_contents(CONFIGS."new_accounts.json"));
 
-                DB::query("INSERT INTO profiles (uuid, display_name, hostname, local, gender, avatar) VALUES (:uuid, :display_name, :hostname, :local, :gender, :avatar)", array(":uuid"=>$uuid, ":display_name"=>$username, ":hostname"=>strtolower($username), ":local"=>$defaults->profile->local, ":gender"=>$defaults->profile->gender, ":avatar"=>$defaults->profile->avatar));
-                $user_id = DB::query("SELECT user_id FROM profiles WHERE uuid=:uuid", array(":uuid"=>$uuid))[0]["user_id"];
+                DB::query("INSERT INTO profiles (created, uuid, local, gender, avatar) VALUES (:created, :uuid, :local, :gender, :avatar)", array(":created"=>time(), ":uuid"=>$uuid, ":local"=>$defaults->profile->local, ":gender"=>$defaults->profile->gender, ":avatar"=>$defaults->profile->avatar));
+                $user_id = (int)DB::last_insert_id();
 
                 DB::query("INSERT INTO licenses (user_id, whitetail_deer_typical, whitetail_deer_non_typical, pheasant, cottontail_rabbit) VALUES (:user_id, :wtd, :wtdnt, :pheasant, :rabbit)", array(":user_id"=>$user_id, ":wtd"=>-1, ":wtdnt"=>-1, ":pheasant"=>-1, ":rabbit"=>-1));
                 DB::query("INSERT INTO inventory (user_id, items) VALUES (:user_id, :items)", array(":user_id"=>$user_id, ":items"=>json_encode($defaults->inventory)));
             
                 DB::query("INSERT INTO profile_levels (user_id) VALUES (:user_id)", array(":user_id"=>$user_id));
+
+                DB::query("INSERT INTO account_providers (user_id, provider_id, pro_account_id) VALUES (:user_id, :provider_id, :pro_account_id)", array(":user_id"=>$user_id, ":provider_id"=>$provider->value, ":pro_account_id"=>$sub));
+
+                return true;
             } catch( Exception $err) {
-                echo "Error: ".$err;
+                DB::rollback();
                 return false;
             }
+        }
+
+        public static function does_exist(string $sub, Providers $provider): array {
+            try {
+                $result = DB::query("SELECT user_id, provider_id, pro_account_id FROM account_providers WHERE provider_id=:provider_id AND pro_account_id=:pro_account_id", array(":provider_id"=>$provider->value, ":pro_account_id"=>$sub));
+                if ($result)
+                    return array("success"=>true, "exist"=>true);
+                else return array("success"=>true, "exist"=>false);
+            } catch(Exception $err) {
+                return array("success"=>false);
+            }
+        }
+
+        public static function login(string $sub, Providers $provider):bool {
+            try {
+                $userid = DB::query("SELECT user_id FROM account_providers WHERE provider_id=:pro_id AND pro_account_id=:account_id", array(":pro_id"=>$provider->value, ":account_id"=>$sub));
+                if (!$userid)
+                    return false;
+
+
+                $token = bin2hex(random_bytes(128));
+                $hashed = hash("sha256", $token);
+                $expire = time() + 7200;
+
+                DB::query("INSERT INTO login_sessions (user_id, token, expire) VALUES (:user_id, :token, :expire)", array(":user_id"=>$userid[0]['user_id'], ":token"=>$hashed, ":expire"=>$expire));
+                setcookie("hr_ses_t", $token, [
+                    "httponly"=>true,
+                    "expires"=>$expire,
+                    "secure"=>false,
+                    "samesite"=>"Lax",
+                    "path"=>"/"
+                ]);
+
+                return true;
+            } catch(Exception $err) {
+                return false;
+            }
+        }
+
+        public static function logout() {
+            DB::query("DELETE FROM login_sessions WHERE expire <= :time", array(":time"=>time()));
+            setcookie("hr_ses_t", 0, [
+                    "httponly"=>true,
+                    "expires"=>time() - 3600,
+                    "secure"=>false,
+                    "samesite"=>"Lax",
+                    "path"=>"/"
+                ]);
+        }
+
+        public static function get_logged_in_user_id():bool|int {
+            $token = $_COOKIE['hr_ses_t'] ?? '';
+            if ($token==='')
+                return false;
+
+            try {
+                $login = DB::query("SELECT id, user_id, expire FROM login_sessions WHERE token=:token", array(":token"=>hash("sha256", $token)));
+                if (!$login)
+                    return false;
+
+                $login = $login[0];
+                if (time()>=$login['expire']) {
+                    self::logout();
+                    return false;
+                }
+
+                return $login['user_id'];
+            } catch(Exception $err) {
+                return false;
+            }
+        }
+
+        public static function change_username(string $newName): bool {
+            if (!Utils::isUsernameValid($newName))
+                return false;
+
+            $id = self::get_logged_in_user_id();
+            if (!$id)
+                return false;
+
+            DB::query("UPDATE profiles SET display_name=:name, hostname=:host WHERE user_id=:id AND display_name IS NULL", array(":name"=>$newName, ":host"=>strtolower($newName), ":id"=>$id));
             return true;
         }
     }

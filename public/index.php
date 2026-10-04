@@ -3,7 +3,7 @@
     require_once ACCOUNT;
     require_once UTILS;
 
-    echo "hello";
+    //echo "hello";
     //Account::create(Utils::random_UUID(), "Cool_Boy_376");
 
     //SQL::create();

@@ -5,10 +5,11 @@
         private static array $sql = [
             "CREATE TABLE IF NOT EXISTS `profiles` (
     `user_id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+    `created` BIGINT(20) NOT NULL,
     `uuid` VARCHAR(36) NOT NULL COLLATE 'utf8mb4_general_ci',
     `local` VARCHAR(5) NOT NULL COLLATE 'utf8mb4_general_ci',
-    `display_name` VARCHAR(30) NOT NULL COLLATE 'utf8mb4_general_ci',
-    `hostname` VARCHAR(30) NOT NULL COLLATE 'utf8mb4_general_ci',
+    `display_name` VARCHAR(30) COLLATE 'utf8mb4_general_ci' NULL DEFAULT NULL,
+    `hostname` VARCHAR(30) COLLATE 'utf8mb4_general_ci' NULL DEFAULT NULL,
     `hunterscore` INT(11) UNSIGNED NOT NULL DEFAULT 0,
     `gender` TINYINT(1) NOT NULL,
     `avatar` INT(11) UNSIGNED NOT NULL,
@@ -152,6 +153,7 @@ COLLATE=utf8mb4_general_ci;",
     session VARCHAR(64) NOT NULL,
     start_time INT(11) NOT NULL,
     lodge INT(11) NOT NULL,
+    reserve INT(2) NOT NULL,
     x INT(11) NOT NULL,
     y INT(11) NOT NULL,
     z INT(11) NOT NULL,
@@ -195,6 +197,42 @@ COLLATE=utf8mb4_general_ci;",
         ON DELETE CASCADE
   ) ENGINE=InnoDB
   DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_general_ci;",
+
+  "CREATE TABLE account_providers (
+    id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+    user_id INT(11) UNSIGNED NOT NULL,
+    provider_id TINYINT(11) UNSIGNED NOT NULL,
+    pro_account_id VARCHAR(255) NOT NULL,
+
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_id (provider_id, pro_account_id),
+
+    CONSTRAINT uq_account_providers_user_id
+        FOREIGN KEY (user_id)
+        REFERENCES profiles (user_id)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
+  ) ENGINE=InnoDB,
+  DEFAULT CHARSET=utf8mb4,
+  COLLATE=utf8mb4_general_ci;",
+
+    "CREATE TABLE login_sessions (
+    id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+    user_id INT(11) UNSIGNED NOT NULL,
+    token VARCHAR(64) NOT NULL,
+    expire INT UNSIGNED NOT NULL,
+
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_id (token),
+
+    CONSTRAINT uq_login_sessions_user_id
+        FOREIGN KEY (user_id)
+        REFERENCES profiles (user_id)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
+  ) ENGINE=InnoDB,
+  DEFAULT CHARSET=utf8mb4,
   COLLATE=utf8mb4_general_ci;"
         ];
 

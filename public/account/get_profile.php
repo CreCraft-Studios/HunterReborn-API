@@ -1,0 +1,36 @@
+<?php
+
+    require_once ACCOUNT;
+    require_once APIBASE;
+
+    if ($_SERVER["REQUEST_METHOD"]==="OPTIONS") {
+        header("Access-Control-Allow-Methods: POST, OPTIONS");
+        http_response_code(204);
+        exit();
+    }
+
+
+    header("Content-Type: application/json");
+
+    $userid = Account::get_logged_in_user_id();
+
+    if (!$userid) {
+        http_response_code(403);
+        echo '{"success": false, "reason": "Access Denied"}';
+        exit();
+    }
+
+    if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+        http_response_code(405);
+        exit();
+    }
+
+    $profile = DB::query("SELECT display_name, hunterscore, avatar, avatar_url, gms, tokens FROM profiles WHERE user_id=:id", array(":id"=>$userid))[0];
+    $json = [
+        "success"=>true,
+        "profile"=>$profile
+    ];
+    echo json_encode($json);
+    exit;
+
+?>

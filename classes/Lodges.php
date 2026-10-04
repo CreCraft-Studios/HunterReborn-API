@@ -2,7 +2,33 @@
     require_once DATABASE;
 
     class Lodges {
-        public static function getLodgeLocation(int $id): stdClass {
+        private static function getTent(int $id): stdClass {
+            $tent = new stdClass();
+            $tent->dir = new stdClass();
+            $tent->pos = new stdClass();
+            $tent->success=true;
+
+            if (!DB::query("SELECT tent_id, user_id, x, y, z, dir_x, dir_y, dir_z WHERE tent_id=:tent_id", array(":tent_id"=>$id))) {
+                $tent->success=false;
+                return $tent;
+            }
+
+            $tentDB = DB::query("SELECT tent_id, user_id, x, y, z, dir_x, dir_y, dir_z WHERE tent_id=:tent_id", array(":tent_id"=>$id))[0];
+            $tent->pos->x=$tentDB['x'];
+            $tent->pos->y=$tentDB['y'];
+            $tent->pos->z=$tentDB['z'];
+
+            $tent->dir->dir_x=$tentDB['dir_x'];
+            $tent->dir->dir_y=$tentDB['dir_y'];
+            $tent->dir->dir_z=$tentDB['dir_z'];
+
+            return $tent;
+        }
+
+        public static function getLodgeLocation(int $id, string $type): stdClass {
+            if (str_starts_with($id, "TENT"))
+                return self::getTent($id);
+
             $lodge = new stdClass();
             $lodge->dir = new stdClass();
             $lodge->pos = new stdClass();
@@ -215,22 +241,8 @@
                     return $lodge;
 
                 default:
-                    if (!DB::query("SELECT tent_id, user_id, x, y, z, dir_x, dir_y, dir_z WHERE tent_id=:tent_id", array(":tent_id"=>$id))) {
-                        $lodge->success=false;
-                        return $lodge;
-                    }
-
-                    $tent = DB::query("SELECT tent_id, user_id, x, y, z, dir_x, dir_y, dir_z WHERE tent_id=:tent_id", array(":tent_id"=>$id))[0];
-
-                    $lodge->pos->x=$tent['x'];
-                    $lodge->pos->y=$tent['y'];
-                    $lodge->pos->z=$tent['z'];
-
-                    $lodge->dir->dir_x=$tent['dir_x'];
-                    $lodge->dir->dir_y=$tent['dir_y'];
-                    $lodge->dir->dir_z=$tent['dir_z'];
-
-                    return $lodge;
+                $lodge->success-false;
+                return $lodge;
             }
         }
     }
