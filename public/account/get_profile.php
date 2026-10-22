@@ -15,8 +15,8 @@
     $userid = Account::get_logged_in_user_id();
 
     if (!$userid) {
-        http_response_code(403);
-        echo '{"success": false, "reason": "Access Denied"}';
+        http_response_code(401);
+        echo '{"success": false, "reason": "Must be logged in"}';
         exit();
     }
 

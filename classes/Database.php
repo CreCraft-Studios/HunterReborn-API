@@ -5,7 +5,7 @@
 
         private static function connect(): PDO {
             if (self::$_pdo == null) {
-                self::$_pdo = new PDO("mysql:host={$_ENV['MYSQL_HOST']};dbname={$_ENV['MYSQL_DATABASE']};charset=utf8", $_ENV['MYSQL_USERNAME'], $_ENV['MYSQL_PWD']);
+                self::$_pdo = new PDO("mysql:host={$_ENV['MYSQL_HOST']};dbname={$_ENV['MYSQL_DATABASE']};charset=utf8mb4", $_ENV['MYSQL_USERNAME'], $_ENV['MYSQL_PWD']);
                 self::$_pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
                 self::$_pdo->setAttribute(PDO::ATTR_EMULATE_PREPARES, false);
             }
@@ -47,10 +47,15 @@
                 do {
                     $rows = $statement->fetchAll(PDO::FETCH_ASSOC);
 
-                    if (in_array($keys[$idx], $single, true))
-                        $results[$keys[$idx]] = $rows[0] ?? null;
+                    $key = $keys[$idx] ?? null;
+
+                    if ($key===null)
+                        throw new RuntimeException("Missiong result key for {$idx}");
+
+                    if (in_array($key, $single, true))
+                        $results[$key] = $rows[0] ?? null;
                     else
-                        $results[$keys[$idx]] = $rows;
+                        $results[$key] = $rows;
 
                     $idx++;
                 } while ($statement->nextRowset());
@@ -65,12 +70,17 @@
             self::connect()->beginTransaction();
         }
 
+        public static function is_in_transaction(): bool {
+            return self::connect()->inTransaction();
+        }
+
         public static function commit(): void {
             self::connect()->commit();
         }
 
         public static function rollback(): void {
-            self::connect()->rollback();
+            if (self::is_in_transaction())
+                self::connect()->rollBack();
         }
 
         public static function last_insert_id(): string {

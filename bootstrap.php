@@ -10,6 +10,8 @@
     define("LODGES", __DIR__."/classes/Lodges.php");
     define("CFGHANDLER", __DIR__."/classes/ConfigHandler.php");
     define("APIBASE", __DIR__."/APIBase.php");
+    define("JSON", __DIR__."/public/json/");
+    define("ITEM_INFOS", __DIR__."/classes/ItemInfos.php");
 
     define("GOOGLE", __DIR__.'/libs/google/vendor/autoload.php');
 

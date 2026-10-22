@@ -2,8 +2,15 @@ API = (function(){
 
     const ENDPOINT = Object.freeze({
         PROFILE: Object.freeze({
-            GET_PROFILE: 0,
-            SET_DISPLAY_NAME:1
+            GET_PROFILE: 100,
+            SET_DISPLAY_NAME:101,
+            LOGOUT:102,
+            PURCHASE: 103
+        }),
+        STORE: Object.freeze({
+            GET_CATALOG: 200,
+            GET_ITEMS: 201,
+            GET_CATEGORIES: 202
         })
     });
 
@@ -12,23 +19,61 @@ API = (function(){
             case ENDPOINT.PROFILE.GET_PROFILE:
                 return {
                     Url: `account/get_profile`,
-                    Method: "POST"
+                    Method: "POST",
+                    excludeCredentials: false
                 };
 
             case ENDPOINT.PROFILE.SET_DISPLAY_NAME:
                 return {
                     Url: 'account/set_display_name',
-                    Method: "POST"
+                    Method: "POST",
+                    excludeCredentials: false
                 };
+
+                case ENDPOINT.PROFILE.LOGOUT:
+                    return {
+                        Url: 'account/logout',
+                        Method:"POST",
+                    excludeCredentials: false
+                    }
+
+                    case ENDPOINT.PROFILE.PURCHASE:
+                        return {
+                            Url: 'v1/Inventory/buy',
+                            Method:"POST",
+                            excludeCredentials: false
+                        }
+
+            case ENDPOINT.STORE.GET_CATALOG:
+                return {
+                    Url: 'json/catalog.json',
+                    Method: "GET",
+                    excludeCredentials: true
+                }
+
+            case ENDPOINT.STORE.GET_ITEMS:
+                return {
+                    Url:"json/items.json",
+                    Method:"GET",
+                    excludeCredentials: true
+                }
+
+                case ENDPOINT.STORE.GET_CATEGORIES:
+                    return {
+                        Url:"json/category.json",
+                        excludeCredentials: true
+                    }
         }
     }
 
     async function send(api, params=null) {
         const data = getURLAndMethod(api);
         const options = {
-            method: data.Method,
-            credentials: "include"
+            method: data.Method
         };
+
+        if (!data.excludeCredentials)
+            options.credentials="include";
 
         if (params!==null) {
             const values = new URLSearchParams();

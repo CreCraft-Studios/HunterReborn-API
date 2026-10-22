@@ -9,6 +9,7 @@
             try {
                 $defaults = json_decode(file_get_contents(CONFIGS."new_accounts.json"));
 
+                DB::begin_transaction();
                 DB::query("INSERT INTO profiles (created, uuid, local, gender, avatar) VALUES (:created, :uuid, :local, :gender, :avatar)", array(":created"=>time(), ":uuid"=>$uuid, ":local"=>$defaults->profile->local, ":gender"=>$defaults->profile->gender, ":avatar"=>$defaults->profile->avatar));
                 $user_id = (int)DB::last_insert_id();
 
@@ -19,8 +20,10 @@
 
                 DB::query("INSERT INTO account_providers (user_id, provider_id, pro_account_id) VALUES (:user_id, :provider_id, :pro_account_id)", array(":user_id"=>$user_id, ":provider_id"=>$provider->value, ":pro_account_id"=>$sub));
 
+                DB::commit();
                 return true;
             } catch( Exception $err) {
+                error_log("Account::create exception {$err->getMessage()}");
                 DB::rollback();
                 return false;
             }
@@ -28,17 +31,22 @@
 
         public static function does_exist(string $sub, Providers $provider): array {
             try {
+                DB::begin_transaction();
                 $result = DB::query("SELECT user_id, provider_id, pro_account_id FROM account_providers WHERE provider_id=:provider_id AND pro_account_id=:pro_account_id", array(":provider_id"=>$provider->value, ":pro_account_id"=>$sub));
+                DB::commit();
                 if ($result)
                     return array("success"=>true, "exist"=>true);
                 else return array("success"=>true, "exist"=>false);
             } catch(Exception $err) {
+                error_log("Account::does_exist exception {$err->getMessage()}");
+                DB::rollback();
                 return array("success"=>false);
             }
         }
 
         public static function login(string $sub, Providers $provider):bool {
             try {
+                DB::begin_transaction();
                 $userid = DB::query("SELECT user_id FROM account_providers WHERE provider_id=:pro_id AND pro_account_id=:account_id", array(":pro_id"=>$provider->value, ":account_id"=>$sub));
                 if (!$userid)
                     return false;
@@ -56,22 +64,32 @@
                     "samesite"=>"Lax",
                     "path"=>"/"
                 ]);
-
+                DB::commit();
                 return true;
             } catch(Exception $err) {
+                error_log("Account::login exception {$err->getMessage()}");
+                DB::rollback();
                 return false;
             }
         }
 
         public static function logout() {
-            DB::query("DELETE FROM login_sessions WHERE expire <= :time", array(":time"=>time()));
-            setcookie("hr_ses_t", 0, [
-                    "httponly"=>true,
-                    "expires"=>time() - 3600,
-                    "secure"=>false,
-                    "samesite"=>"Lax",
-                    "path"=>"/"
-                ]);
+            try {
+                DB::begin_transaction();
+                DB::query("DELETE FROM login_sessions WHERE expire <= :time", array(":time"=>time()));
+                setcookie("hr_ses_t", 0, [
+                        "httponly"=>true,
+                        "expires"=>time() - 3600,
+                        "secure"=>false,
+                        "samesite"=>"Lax",
+                        "path"=>"/"
+                    ]);
+
+                DB::commit();
+            } catch(Throwable $err) {
+                error_log("Account::logout exception {$err->getMessage()}");
+                DB::rollback();
+            }
         }
 
         public static function get_logged_in_user_id():bool|int {
@@ -80,6 +98,7 @@
                 return false;
 
             try {
+                DB::begin_transaction();
                 $login = DB::query("SELECT id, user_id, expire FROM login_sessions WHERE token=:token", array(":token"=>hash("sha256", $token)));
                 if (!$login)
                     return false;
@@ -89,9 +108,11 @@
                     self::logout();
                     return false;
                 }
-
+                DB::commit();
                 return $login['user_id'];
             } catch(Exception $err) {
+                error_log("Account::get_logged_in_user_id exception {$err->getMessage()}");
+                DB::rollback();
                 return false;
             }
         }
@@ -104,7 +125,14 @@
             if (!$id)
                 return false;
 
-            DB::query("UPDATE profiles SET display_name=:name, hostname=:host WHERE user_id=:id AND display_name IS NULL", array(":name"=>$newName, ":host"=>strtolower($newName), ":id"=>$id));
+            try {
+                DB::begin_transaction();
+                DB::query("UPDATE profiles SET display_name=:name, hostname=:host WHERE user_id=:id AND display_name IS NULL", array(":name"=>$newName, ":host"=>strtolower($newName), ":id"=>$id));
+                DB::commit();
+            } catch(Throwable $err) {
+                error_log("Account::change_username exception {$err->getMessage()}");
+                DB::rollback();
+            }
             return true;
         }
     }

@@ -43,21 +43,6 @@
         exit();
     }
 
-    /*if ($result["exist"]) {
-        if (!Account::login($sub, $provider)) {
-            http_response_code(500);
-            exit();
-        } else header("Location: http://localhost:81");
-    } else {
-        if (!Account::create($sub, $provider, Utils::random_UUID())) {
-            http_response_code(500);
-            exit();
-        }
-
-        Account::login($sub, $provider);
-        header("Location: http://localhost:81");
-    }*/
-
     if (!$result["exist"]) {
         if (!Account::create($sub, $provider, Utils::random_UUID())) {
             http_response_code(500);
