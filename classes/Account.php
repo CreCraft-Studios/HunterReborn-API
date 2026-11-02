@@ -54,7 +54,7 @@
 
                 $token = bin2hex(random_bytes(128));
                 $hashed = hash("sha256", $token);
-                $expire = time() + 7200;
+                $expire = time() + (12 * 60 * 60);
 
                 DB::query("INSERT INTO login_sessions (user_id, token, expire) VALUES (:user_id, :token, :expire)", array(":user_id"=>$userid[0]['user_id'], ":token"=>$hashed, ":expire"=>$expire));
                 setcookie("hr_ses_t", $token, [
@@ -64,6 +64,8 @@
                     "samesite"=>"Lax",
                     "path"=>"/"
                 ]);
+
+                DB::query("DELETE FROM login_sessions WHERE expire<=:time", array(":time"=>time()));
                 DB::commit();
                 return true;
             } catch(Exception $err) {

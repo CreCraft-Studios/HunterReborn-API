@@ -233,7 +233,34 @@ COLLATE=utf8mb4_general_ci;",
         ON DELETE CASCADE
   ) ENGINE=InnoDB,
   DEFAULT CHARSET=utf8mb4,
-  COLLATE=utf8mb4_general_ci;"
+  COLLATE=utf8mb4_general_ci;",
+
+  "CREATE TABLE IF NOT EXISTS `gameserver_sessions` (
+    `session_id` INT(11) UNSIGNED NOT NULL,
+    `user_id` INT(11) UNSIGNED NOT NULL,
+    `token` VARCHAR(64) NOT NULL,
+    `expire` INT(10) UNSIGNED NOT NULL,
+
+    INDEX `idx_session_id` (`session_id`),
+    INDEX `idx_user_id` (`user_id`),
+    UNIQUE INDEX `idx_token` (`token`),
+    INDEX `idx_expire` (`expire`),
+
+    CONSTRAINT `fk_gameserver_sessions_session`
+        FOREIGN KEY (`session_id`)
+        REFERENCES `game_sessions` (`id`)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE,
+
+    CONSTRAINT `fk_gameserver_sessions_user`
+        FOREIGN KEY (`user_id`)
+        REFERENCES `profiles` (`user_id`)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
+
+) ENGINE=InnoDB
+DEFAULT CHARSET=utf8mb4
+COLLATE=utf8mb4_general_ci;"
         ];
 
         public static function create() {

@@ -109,13 +109,6 @@
                 $column_name = $ownedColumns[$item_id];
                 if (!$inventory[$column_name]) {
                     DB::query("UPDATE inventory SET ".$column_name." = TRUE WHERE user_id=:id", array(":id"=>$userid));
-                    DB::query("UPDATE profiles SET gms=:balance WHERE user_id=:id", array(":id"=>$userid, ":balance"=>$balance));
-                    DB::commit();
-                    echo json_encode([
-                        "success"=>true,
-                        "balance"=>$balance
-                    ]);
-                    exit();
                 } else {
                     DB::rollback();
                     echo '{"success":false,"reason":"Already own this item"}';
@@ -130,35 +123,17 @@
             foreach($ownedItems as $invItem) {
                 if ($invItem->item_id === $item->id) {
                     if ($item->canOwnMultiple) {
-                        if ($item->units!==null) {
-                            $invItem->units += ($item->units * $amount);
-                            DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode($ownedItems), ":id"=>$userid));
-                            DB::query("UPDATE profiles SET gms=:balance WHERE user_id=:id", array(":id"=>$userid, ":balance"=>$balance));
-                            DB::commit();
-                            echo json_encode([
-                                "success"=>true,
-                                "balance"=>$balance
-                            ]);
-                            exit();
-                        } else if ($amount!==1) {
-                            DB::rollback();
-                            http_response_code(400);
-                            echo json_encode([
-                                "success"=>false,
-                                "reason"=>"Can only purchase one ".$item->name." at a time"
-                            ]);
-                            exit();
+                        for($i=0; $i<$amount; $i++) {
+                            $guid = generate_random_guid($ownedItems);
+                            $newItem = new stdClass();
+                            $newItem->item_id = $item->id;
+                            $newItem->slot=0;
+                            $newItem->guid = $guid;
+                            $newItem->metadata=new stdClass();
+                            $newItem->units=$item->units;
+                            $ownedItems[] = $newItem;
                         }
 
-                        $guid = generate_random_guid($ownedItems);
-                        $newItem = new stdClass();
-                        $newItem->item_id = $item->id;
-                        $newItem->slot=0;
-                        $newItem->guid = $guid;
-                        $newItem->metadata=new stdClass();
-                        $newItem->units=null;
-
-                        $ownedItems[] = $newItem;
                         DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode($ownedItems), ":id"=>$userid));
                         DB::query("UPDATE profiles SET gms=:balance WHERE user_id=:id", array(":id"=>$userid, ":balance"=>$balance));
                         DB::commit();
@@ -178,29 +153,16 @@
                 }
             }
 
-            $guid = generate_random_guid($ownedItems);
-            $newItem = new stdClass();
-            $newItem->item_id = $item->id;
-            $newItem->slot=0;
-            $newItem->guid = $guid;
-            $newItem->metadata=new stdClass();
-
-            if ($item->units!==null)
-                $newItem->units = $item->units * $amount;
-            else {
-                $newItem->units = null;
-                if ($amount!==1){
-                        DB::rollback();
-                        http_response_code(400);
-                        echo json_encode([
-                            "success"=>false,
-                            "reason"=>"Can only purchase one ".$item->name." at a time"
-                        ]);
-                        exit();
-                }
+            for($i=0; $i<$amount; $i++) {
+                $guid = generate_random_guid($ownedItems);
+                $newItem = new stdClass();
+                $newItem->item_id = $item->id;
+                $newItem->slot=0;
+                $newItem->guid = $guid;
+                $newItem->metadata=new stdClass();
+                $newItem->units=$item->units;
+                $ownedItems[]=$newItem;
             }
-
-            $ownedItems[]=$newItem;
 
             DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode($ownedItems), ":id"=>$userid));
             DB::query("UPDATE profiles SET gms=:balance WHERE user_id=:id", array(":id"=>$userid, ":balance"=>$balance));

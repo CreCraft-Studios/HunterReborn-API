@@ -52,9 +52,9 @@
         exit();
     }
 
-    DB::begin_transaction();
-
     try {
+        DB::begin_transaction();
+
         DB::query("INSERT INTO game_sessions
         (user_id, token, refresh, session, start_time, lodge, reserve, x, y, z, dir_y, dir_x, dir_z, max_players, singleplayer)
         VALUES (:user_id, :token, :refresh, :session, :start_time, :lodge, :reserve, :x, :y, :z, :dir_y, :dir_x, :dir_z, :max_players, :singleplayer)
@@ -80,14 +80,23 @@
         ":x"=>$lodge->pos->x, ":y"=>$lodge->pos->y, ":z"=>$lodge->pos->z,
         ":dir_y"=>$lodge->dir->y, ":dir_x"=>$lodge->dir->x, ":dir_z"=>$lodge->dir->z, ":max_players"=>1, ":singleplayer"=>true));
         DB::commit();
-    } catch(Throwable $err) {
+
+        $json = json_encode($session, flags: JSON_THROW_ON_ERROR);
+        echo $json;
+        header("Content-Type: application/json");
+        exit();
+    } catch (JsonException $err) {
+        error_log("start endpoint json exception {$err->getMessage()}");
+        DB::rollback();
+        http_response_code(500);
+        exit();
+    } 
+    catch(Throwable $err) {
         error_log("start endpoint exception {$err->getMessage()}");
         DB::rollback();
         http_response_code(500);
         exit();
     }
 
-    echo json_encode($session);
-    header("Content-Type: application/json");
-    exit();
+    
 ?>

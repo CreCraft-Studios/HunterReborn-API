@@ -9,6 +9,11 @@
         exit();
     }
 
+    if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+        http_response_code(405);
+        exit();
+    }
+
 
     header("Content-Type: application/json");
 
@@ -20,12 +25,15 @@
         exit();
     }
 
-    if ($_SERVER["REQUEST_METHOD"] !== "POST") {
-        http_response_code(405);
+    $profile = DB::query("SELECT display_name, hunterscore, avatar, avatar_url, gms, tokens FROM profiles WHERE user_id=:id", array(":id"=>$userid));
+    
+    if (empty($profile)) {
+        http_response_code(404);
+        echo '{"success":false,"reason":"Profile not found"}';
         exit();
     }
-
-    $profile = DB::query("SELECT display_name, hunterscore, avatar, avatar_url, gms, tokens FROM profiles WHERE user_id=:id", array(":id"=>$userid))[0];
+    $profile = $profile[0];
+    
     $json = [
         "success"=>true,
         "profile"=>$profile

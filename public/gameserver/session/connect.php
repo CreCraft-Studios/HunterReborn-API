@@ -1,11 +1,19 @@
 <?php
-    require_once DATABASE;
-    header("Content-Type: application/json");
+    if ($_SERVER["REQUEST_METHOD"]==="OPTIONS") {
+        header("Access-Control-Allow-Methods: POST, OPTIONS");
+        http_response_code(204);
+        exit();
+    }
 
     if ($_SERVER["REQUEST_METHOD"] !=="POST") {
         http_response_code(405);
         exit();
     }
+
+    require_once DATABASE;
+    require_once API_GAMESERVER;
+
+    header("Content-Type: application/json");
 
     $session = $_POST['session'] ?? null;
 
@@ -68,8 +76,15 @@
 
         $result["game_session"] = $game_session;
 
-        $json = json_encode($result, JSON_THROW_ON_ERROR);
+        
 
+        $gs_token = bin2hex(random_bytes(32));
+        $gs_expire = time() + (9 * 60 * 60);
+        DB::query("INSERT INTO gameserver_sessions (session_id, user_id, token, expire) VALUES (:session_id, :user_id, :token, :expire)", array(":session_id"=>$game_session["id"], ":user_id"=>$game_session["user_id"], ":token"=>hash("sha256", $gs_token), ":expire"=>$gs_expire));
+
+        $result["server"]["token"]=$gs_token;
+
+        $json = json_encode($result, flags: JSON_THROW_ON_ERROR);
         DB::commit();
         echo $json;
         exit();
