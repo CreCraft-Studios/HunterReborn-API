@@ -28,7 +28,6 @@
 
         $session = DB::query("SELECT session_id, user_id, expire FROM gameserver_sessions WHERE token=:token", array(":token"=>hash("sha256", $token)));
         if (empty($session)) {
-            DB::rollback();
             http_response_code(404);
             echo json_encode([
                 "success"=>false,

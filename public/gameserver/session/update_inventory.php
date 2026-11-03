@@ -1,0 +1,171 @@
+<?php
+
+    require_once API_GAMESERVER_TOKEN;
+
+    if ($sessionid===null || $userid===null) {
+        http_response_code(500);
+        echo json_encode([
+                "success"=>false,
+                "reason"=>"Server Error",
+                "code"=>500
+            ]);
+        exit();
+    }
+
+    $changedItems = $_POST["inventory"] ?? null;
+    if ($changedItems === null || empty($changedItems)) {
+        http_response_code(400);
+        echo json_encode([
+                "success"=>false,
+                "reason"=>"Missing JSON",
+                "code"=>400
+            ]);
+        exit();
+    }
+
+    require_once DATABASE;
+
+    try {
+        $changedItems = json_decode($changedItems, true, flags:JSON_THROW_ON_ERROR);
+        if (!is_array($changedItems)) {
+            http_response_code(400);
+            echo json_encode([
+                "success"=>false,
+                "reason"=>"JSON not array",
+                "code"=>400
+            ]);
+            exit();
+        }
+
+        foreach($changedItems as $guid => $item) {
+            if (!is_array($item) || !array_key_exists("units", $item) ||!array_key_exists("metadata", $item)) {
+                http_response_code(400);
+                echo json_encode([
+                    "success"=>false,
+                    "reason"=>"Invalid json data provided.",
+                    "code"=>400
+                ]);
+                exit();
+            }
+
+            if ($item["units"]!==null && !is_int($item["units"])) {
+                http_response_code(400);
+                echo json_encode([
+                    "success"=>false,
+                    "reason"=>"Units must be null or integer",
+                    "code"=>400
+                ]);
+                exit();
+            }
+
+            if (!is_array($item["metadata"])) {
+                http_response_code(400);
+                echo json_encode([
+                    "success"=>false,
+                    "reason"=>"Missing metadata",
+                    "code"=>400
+                ]);
+                exit();
+            }
+
+            if (!isset($item["item_id"]) || !is_int($item["item_id"])) {
+                http_response_code(400);
+                echo json_encode([
+                    "success"=>false,
+                    "reason"=>"Invalid item ID",
+                    "code"=>400
+                ]);
+                exit();
+            }
+        }
+    } catch(JsonException $err) {
+        error_log("Malformed json provided from gameserver ".$err->getMessage());
+        http_response_code(400);
+        echo json_encode([
+                "success"=>false,
+                "reason"=>"Not valid JSON",
+                "code"=>400
+        ]);
+        exit();
+    }
+
+
+    DB::begin_transaction();
+    try {
+        $inventory = DB::query("SELECT user_id, items FROM inventory WHERE user_id=:id FOR UPDATE", array(":id"=>$userid));
+        if (empty($inventory)) {
+            DB::rollback();
+            http_response_code(404);
+            echo json_encode([
+                "success"=>false,
+                "reason"=>"Can't find profile",
+                "code"=>404
+            ]);
+            exit();
+        }
+
+        $inventory=$inventory[0];
+        $items = json_decode($inventory["items"], true, flags:JSON_THROW_ON_ERROR);
+
+        foreach($items as $key => &$item) {
+            if (isset($changedItems[$item["guid"]])) {
+                if ($changedItems[$item["guid"]]["item_id"]!==$item["item_id"]) {
+                    DB::rollback();
+                    http_response_code(400);
+                    echo json_encode([
+                        "success"=>false,
+                        "reason"=>"Mismatch item id and guid",
+                        "code"=>400
+                    ]);
+                    exit();
+                }
+
+                if ($item["units"]!==null) {
+                    $units = $changedItems[$item["guid"]]["units"];
+
+                    if ($units<=0) {
+                        unset($items[$key]);
+                        continue;
+                    }
+                    $item["units"] = $units;
+                }
+
+                $item["metadata"] = $changedItems[$item["guid"]]["metadata"];
+            }
+
+            if (empty($item["metadata"]))
+                $item["metadata"] = (object)[];
+        }
+        unset($item);
+        $items = array_values($items);
+
+        $itemsJson = json_encode($items, flags:JSON_THROW_ON_ERROR);
+        DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>$itemsJson, ":id"=>$userid));
+        DB::commit();
+        echo json_encode([
+                "success"=>true,
+                "code"=>200]);
+
+    } catch(JsonException $err) {
+        error_log("Incorrect json data thrown error ".$err->getMessage());
+        DB::rollback();
+        http_response_code(500);
+        echo json_encode([
+                "success"=>false,
+                "reason"=>"Server error",
+                "code"=>500
+            ]);
+        exit();
+    } 
+    catch(Throwable $err) {
+        error_log("Exception with update_inventory API ".$err->getMessage());
+        DB::rollback();
+        http_response_code(500);
+        echo json_encode([
+                "success"=>false,
+                "reason"=>"Server error",
+                "code"=>500
+            ]);
+        exit();
+    }
+?>

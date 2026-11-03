@@ -260,7 +260,34 @@ COLLATE=utf8mb4_general_ci;",
 
 ) ENGINE=InnoDB
 DEFAULT CHARSET=utf8mb4
-COLLATE=utf8mb4_general_ci;"
+COLLATE=utf8mb4_general_ci;
+
+CREATE TABLE IF NOT EXISTS `harvests` (
+    `id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+    `hunt_id` INT(11) UNSIGNED NOT NULL,
+    `user_id` INT(11) UNSIGNED NOT NULL,
+    `harvest_time` INT(10) UNSIGNED NOT NULL,
+    `json` LONGTEXT COLLATE utf8mb4_bin NOT NULL,
+    `shot_json` LONGTEXT COLLATE utf8mb4_bin NOT NULL,
+    `score` FLOAT UNSIGNED NOT NULL,
+    `type` VARCHAR(1) COLLATE utf8mb4_general_ci DEFAULT NULL,
+    `css` FLOAT UNSIGNED NOT NULL,
+    `disqualified` BOOLEAN NOT NULL DEFAULT FALSE,
+
+    PRIMARY KEY (`id`),
+
+    INDEX `idx_hunt_id` (`hunt_id`),
+    INDEX `idx_user_id` (`user_id`),
+
+    CONSTRAINT `fk_harvests_profiles_user_id`
+        FOREIGN KEY (`user_id`)
+        REFERENCES `profiles` (`user_id`)
+        ON DELETE CASCADE
+        ON UPDATE CASCADE
+
+) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_general_ci;"
         ];
 
         public static function create() {

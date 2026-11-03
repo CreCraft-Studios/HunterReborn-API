@@ -3,7 +3,7 @@
     header("Pragma: no-cache");
     header("Expires: 0");
 
-    $headers = getallheaders();
+    $headers = array_change_key_case(getallheaders(), CASE_LOWER);
 
     $userAgent = $headers["user-agent"] ?? null;
     $auth = $headers["authorization"] ?? null;
