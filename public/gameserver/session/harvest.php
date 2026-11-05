@@ -17,9 +17,10 @@
     $type = $_POST["type"] ?? null;
     $css = $_POST["css"] ?? null;
     $disqualified = $_POST["disqualified"] ?? null;
+    $animal_id = $_POST["animal_id"] ?? null;
     $disqualified = filter_var($disqualified, FILTER_VALIDATE_BOOL, FILTER_NULL_ON_FAILURE);
 
-    if ($animal === null || !is_string($animal) || $score === null || $css === null || $disqualified === null || !is_string($score) || !is_string($css) || !is_bool($disqualified) || (!is_string($type) && strlen($type)!==1 && $type!==null)) {
+    if ($animal_id===null || !is_string($animal_id) || $animal === null || !is_string($animal) || $score === null || $css === null || $disqualified === null || !is_string($score) || !is_string($css) || !is_bool($disqualified) || (!is_string($type) && strlen($type)!==1 && $type!==null)) {
         http_response_code(400);
         echo json_encode([
             "success"=>false,
@@ -28,10 +29,10 @@
         ]);
         exit();
     }
-
     $score = filter_var($score, FILTER_VALIDATE_FLOAT, FILTER_NULL_ON_FAILURE);
     $css = filter_var($css, FILTER_VALIDATE_FLOAT, FILTER_NULL_ON_FAILURE);
-    if ($score===null || $css===null || !is_finite($score) || !is_finite($css) || $score<0 || $css<0) {
+    $animal_id = filter_var($animal_id, FILTER_VALIDATE_INT, FILTER_NULL_ON_FAILURE);
+    if ($score===null || $css===null || !is_finite($score) || !is_finite($css) || $score<0 || $css<0 || $animal_id===null || !is_finite($animal_id) || $animal_id<0 || $animal_id>106) {
         http_response_code(400);
         echo json_encode([
             "success"=>false,
@@ -56,10 +57,11 @@
 
         $antlers = json_encode($json["score"], flags: JSON_THROW_ON_ERROR);
         $shots = json_encode($json["shots"], flags: JSON_THROW_ON_ERROR);
+        $animal_json = json_encode($json["data"], flags: JSON_THROW_ON_ERROR);
 
         DB::begin_transaction();
-        DB::query("INSERT INTO harvests (hunt_id, user_id, harvest_time, json, shot_json, score, type, css, disqualified) VALUES (:hunt_id, :user_id, :time, :json, :shot, :score, :type, :css, :dis)", array(":hunt_id"=>$sessionid, ":user_id"=>$userid, ":time"=>time(), ":json"=>$antlers, ":shot"=>$shots, ":score"=>$score, ":type"=>$type, ":css"=>$css, ":dis"=>$disqualified));
-        $harvestId = DB::last_insert_id();
+        DB::query("INSERT INTO harvests (hunt_id, user_id, harvest_time, score_json, shot_json, animal_json, score, type, css, disqualified, animal_id) VALUES (:hunt_id, :user_id, :time, :json, :shot, :animal_json, :score, :type, :css, :dis, :animal_id)", array(":hunt_id"=>$sessionid, ":user_id"=>$userid, ":time"=>time(), ":json"=>$antlers, ":shot"=>$shots, ":animal_json"=>$animal_json, ":score"=>$score, ":type"=>$type, ":css"=>$css, ":dis"=>$disqualified, ":animal_id"=>$animal_id));
+        $harvestId = intval(DB::last_insert_id());
 
         if (!$disqualified) {
             $balance = DB::query("SELECT gms FROM profiles WHERE user_id=:id FOR UPDATE", array(":id"=>$userid));

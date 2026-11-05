@@ -267,12 +267,14 @@ CREATE TABLE IF NOT EXISTS `harvests` (
     `hunt_id` INT(11) UNSIGNED NOT NULL,
     `user_id` INT(11) UNSIGNED NOT NULL,
     `harvest_time` INT(10) UNSIGNED NOT NULL,
-    `json` LONGTEXT COLLATE utf8mb4_bin NOT NULL,
+    `score_json` LONGTEXT COLLATE utf8mb4_bin NOT NULL,
     `shot_json` LONGTEXT COLLATE utf8mb4_bin NOT NULL,
+    `animal_json` LONGTEXT COLLATE utf8mb4_bin NOT NULL,
     `score` FLOAT UNSIGNED NOT NULL,
     `type` VARCHAR(1) COLLATE utf8mb4_general_ci DEFAULT NULL,
     `css` FLOAT UNSIGNED NOT NULL,
     `disqualified` BOOLEAN NOT NULL DEFAULT FALSE,
+    `animal_id` TINYINT(2) UNSIGNED NOT NULL,
 
     PRIMARY KEY (`id`),
 
