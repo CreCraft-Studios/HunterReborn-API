@@ -24,4 +24,18 @@
         }
     }
 
+    if (empty($_ENV["MYSQL_HOST"]) || empty($_ENV["MYSQL_DATABASE"]) || empty($_ENV["MYSQL_USERNAME"])) {
+        http_response_code(500);
+        echo "Server doesn't have MYSQL configured correctly";
+        exit();
+    }
+
+    if (empty($_ENV["AUTH_GOOGLE_CLIENT_ID"]))
+        $_ENV["AUTH_GOOGLE_CLIENT_ID"]=null;
+
+    if (empty($_ENV["GS_AGENT"]) || empty($_ENV["BACKEND_SERVER_HASH"]) || empty($_ENV["KEY"])) {
+        http_response_code(500);
+        echo "Server not configured correctly to communicate with the game server";
+        exit();
+    }
 ?>

@@ -5,6 +5,12 @@
         exit();
     }
 
+    if (empty($_ENV["AUTH_GOOGLE_CLIENT_ID"]) || $_ENV["AUTH_GOOGLE_CLIENT_ID"]===null) {
+        http_response_code(500);
+        echo "Server admin hasn't configured support for Google Auth";
+        exit();
+    }
+
     $csrfCookie = $_COOKIE['g_csrf_token'] ?? '';
     $csrfPost = $_POST['g_csrf_token'] ?? '';
 
