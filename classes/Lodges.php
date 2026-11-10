@@ -2,34 +2,42 @@
     require_once DATABASE;
 
     class Lodges {
-        private static function getTent(int $id): stdClass {
+        private static function getTent(int $id, int $userid): stdClass {
             $tent = new stdClass();
             $tent->dir = new stdClass();
             $tent->pos = new stdClass();
-            $tent->success=true;
+            $tent->success=false;
 
-            if (!DB::query("SELECT tent_id, user_id, x, y, z, dir_x, dir_y, dir_z WHERE tent_id=:tent_id", array(":tent_id"=>$id))) {
-                $tent->success=false;
+            $tentDB = DB::query("SELECT tent_id, x, y, z, dir_x, dir_y, dir_z FROM tents WHERE tent_id=:tent_id AND user_id=:user_id", array(":tent_id"=>$id, ":user_id"=>$userid));
+            if (empty($tentDB))
                 return $tent;
-            }
 
-            $tentDB = DB::query("SELECT tent_id, user_id, x, y, z, dir_x, dir_y, dir_z WHERE tent_id=:tent_id", array(":tent_id"=>$id))[0];
+            $tentDB = $tentDB[0];
+
             $tent->pos->x=$tentDB['x'];
             $tent->pos->y=$tentDB['y'];
             $tent->pos->z=$tentDB['z'];
 
-            $tent->dir->dir_x=$tentDB['dir_x'];
-            $tent->dir->dir_y=$tentDB['dir_y'];
-            $tent->dir->dir_z=$tentDB['dir_z'];
+            $tent->dir->x=$tentDB['dir_x'];
+            $tent->dir->y=$tentDB['dir_y'];
+            $tent->dir->z=$tentDB['dir_z'];
+            $tent->id = $tentDB["tent_id"];
 
+            $tent->success=true;
             return $tent;
         }
 
-        public static function getLodgeLocation(int $id, string $type): stdClass {
-            if (str_starts_with($id, "TENT"))
-                return self::getTent($id);
+        public static function getLodgeLocation(int $id, string $type, int $userid): stdClass {
+            if (str_starts_with($type, "TENT"))
+                return self::getTent($id, $userid);
 
             $lodge = new stdClass();
+
+            if ($type!=="LODGE") {
+                $lodge->success=false;
+                return $lodge;
+            }
+            
             $lodge->dir = new stdClass();
             $lodge->pos = new stdClass();
 
@@ -241,7 +249,7 @@
                     return $lodge;
 
                 default:
-                $lodge->success-false;
+                $lodge->success=false;
                 return $lodge;
             }
         }

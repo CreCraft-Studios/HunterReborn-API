@@ -14,6 +14,8 @@
     define("ITEM_INFOS", __DIR__."/classes/ItemInfos.php");
     define("API_GAMESERVER", __DIR__."/classes/api/GameServer_Base.php");
     define("API_GAMESERVER_TOKEN", __DIR__."/classes/api/GameServer_TokenBase.php");
+    define("HTTP_GAME_SERVER", __DIR__."/classes/GameServer/HTTPGameServer.php");
+    define("JWT", __DIR__."/classes/JWT.php");
 
     define("GOOGLE", __DIR__.'/libs/google/vendor/autoload.php');
 
@@ -33,9 +35,15 @@
     if (empty($_ENV["AUTH_GOOGLE_CLIENT_ID"]))
         $_ENV["AUTH_GOOGLE_CLIENT_ID"]=null;
 
-    if (empty($_ENV["GS_AGENT"]) || empty($_ENV["BACKEND_SERVER_HASH"]) || empty($_ENV["KEY"])) {
+    if (empty($_ENV["GS_AGENT"]) || empty($_ENV["BACKEND_SERVER_HASH"]) || empty($_ENV["KEY"]) || empty($_ENV["GAME_SERVER_HOST"])) {
         http_response_code(500);
         echo "Server not configured correctly to communicate with the game server";
+        exit();
+    }
+
+    if (empty($_ENV["JWT_PRIVATE"]) || empty($_ENV["JWT_PUBLIC"])) {
+        http_response_code(500);
+        echo "JWT not configured";
         exit();
     }
 ?>

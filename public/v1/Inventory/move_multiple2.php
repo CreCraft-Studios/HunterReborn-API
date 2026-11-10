@@ -1,8 +1,9 @@
 <?php
 
-    header("Access-Control-Allow-Origin: *");
+    header("Access-Control-Allow-Origin: http://webgui");
     if ($_SERVER["REQUEST_METHOD"]==="OPTIONS") {
         header("Access-Control-Allow-Methods: OPTIONS, POST");
+        header("Access-Control-Allow-Headers: Authorization, Content-Type");
         http_response_code(204);
         exit();
     }
@@ -12,25 +13,45 @@
         exit();
     }
 
-    $mapping = $_POST["mapping"] ?? null;
-    $oauth_token = $_POST["oauth_access_token"] ?? null;
-    unset($_POST["oauth_access_token"]);
-
-    if ($mapping===null || $oauth_token===null) {
-        http_response_code(400);
-        exit();
-    }
-    $oauth_token = hash("sha256", $oauth_token);
-
-    require_once DATABASE;
-
     try {
+        /*$body = file_get_contents("php://input");
+        $json = json_decode($body, true, flags:JSON_THROW_ON_ERROR);
+        if (!is_array($json) || array_is_list($json)) {
+            http_response_code(400);
+            exit();
+        }*/
+
+        $mapping = $_POST["mapping"] ?? null;
+        $oauth_token = $_POST["oauth_access_token"] ?? null;
+
+        if ($mapping===null || $oauth_token===null) {
+            http_response_code(400);
+            exit();
+        }
+
+        require_once JWT;
+        require_once DATABASE;
+
+        $jwt = new JWT();
+        $result = $jwt->verify($oauth_token);
+        if ($result===false) {
+            http_response_code(401);
+            exit();
+        }
+
+        if (!isset($result["exp"]) || (isset($result["exp"]) && $result["exp"]<=time())) {
+            http_response_code(401);
+            exit();
+        }
+
+        $oauth_token = hash("sha256", $result["jti"]);
+
 
         DB::begin_transaction();
-        $userid = DB::query("SELECT user_id FROM game_sessions WHERE token=:token", array(":token"=>$oauth_token));
+        $userid = DB::query("SELECT user_id FROM game_sessions WHERE token=:token AND user_id=:id", array(":token"=>$oauth_token, ":id"=>$result["user_id"]));
         if (empty($userid)) {
             DB::rollback();
-            http_response_code(401);
+            http_response_code(412);
             exit();
         }
 
@@ -116,7 +137,7 @@
         DB::commit();
 
     }   catch(JsonException $err) {
-        error_log("client sen't incorrect json. Exception {$err->getMessage()}");
+        error_log("client sent incorrect json. Exception {$err->getMessage()}");
         DB::rollback();
         http_response_code(400);
         exit();
@@ -129,5 +150,10 @@
     }
 
     header("Content-Type: application/json");
-    echo "null";
+    //header("Access-Control-Allow-Credentials: true");
+    header("Vary: Origin");
+    header("Cache-Control: no-cache");
+    http_response_code(200);
+    echo json_encode(null);
+    exit();
 ?>
