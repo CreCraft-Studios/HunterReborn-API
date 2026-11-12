@@ -86,7 +86,7 @@ API = (function(){
             options.body=values;
         }
 
-        const res = await fetch(`http://localhost:82/${data.Url}`, options);
+        const res = await fetch(`https://api-hr.crecraftstudios.com/${data.Url}`, options);
         return await res.json();
     }
 
