@@ -120,8 +120,10 @@
                     exit();
                 }
 
+                $itemToChange = $changedItems[$item["guid"]];
+
                 if ($item["units"]!==null) {
-                    $units = $changedItems[$item["guid"]]["units"];
+                    $units = $itemToChange["units"];
 
                     if ($units<=0) {
                         unset($items[$key]);
@@ -130,7 +132,54 @@
                     $item["units"] = $units;
                 }
 
-                $item["metadata"] = $changedItems[$item["guid"]]["metadata"];
+                $item["metadata"] = $itemToChange["metadata"];
+
+                if (array_key_exists("direction", $itemToChange) && is_array($itemToChange["direction"])) {
+                    if (!array_key_exists("x", $itemToChange["direction"]) || !array_key_exists("y", $itemToChange["direction"]) || !array_key_exists("z", $itemToChange["direction"])) {
+                        DB::rollback();
+                        http_response_code(400);
+                        echo json_encode([
+                            "success"=>false,
+                            "reason"=>"direction is missing xyz value(s)",
+                            "code"=>400
+                        ]);
+                        exit();
+                    }
+
+                    $item["direction"] = [
+                        "x"=>$itemToChange["direction"]["x"],
+                        "y"=>$itemToChange["direction"]["y"],
+                        "z"=>$itemToChange["direction"]["z"]
+                    ];
+                }
+
+                if (array_key_exists("position", $itemToChange) && is_array($itemToChange["position"])) {
+                    if (!array_key_exists("x", $itemToChange["position"]) || !array_key_exists("y", $itemToChange["position"]) || !array_key_exists("z", $itemToChange["position"])) {
+                        DB::rollback();
+                        http_response_code(400);
+                        echo json_encode([
+                            "success"=>false,
+                            "reason"=>"position is missing xyz value(s)",
+                            "code"=>400
+                        ]);
+                        exit();
+                    }
+
+                    $item["position"] = [
+                        "x"=>$itemToChange["position"]["x"],
+                        "y"=>$itemToChange["position"]["y"],
+                        "z"=> $itemToChange["position"]["z"]
+                    ];
+                }
+
+                if (array_key_exists("remove_position", $itemToChange))
+                    unset($item["position"]);
+
+                if (array_key_exists("remove_direction", $itemToChange))
+                    unset($item["direction"]);
+
+                if (!empty($itemToChange["slot"]))
+                    $item["slot"]=$itemToChange["slot"];
             }
 
             if (empty($item["metadata"]))

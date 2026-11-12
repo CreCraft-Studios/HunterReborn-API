@@ -1634,7 +1634,7 @@
     "name": "Bear Bait Barrel",
     "variation": "Blue",
     "description": "This amazing Bear Bait Barrel allows you to attract bears while hunting, relaxing or even when at the office! You'll never have to stalk elusive bears again!\n\nThe Bear Bait Barrel requires a steady supply of Bear Bait in order to attract bears. It needs to be positioned in a location where bears are likely to roam. When a barrel contains bait, it will attract bears in the vicinity. Once the bait runs out the barrel will immediately lose its attraction.\n\nA barrel takes 4 hours (real time) to become active after adding bait. During this short delay, the barrel will not attract bears. Afterwards, the barrel is fully active and will attract bears. Shooting bears next to or in the area around the barrel will cause the barrel to temporarily lose its attraction for a period of 30 minutes (real time). During this time bears will no longer be attracted to the barrel.\n\nA maximum of 4 bait sites can be placed in each reserve. This includes all sites, including Bear Bait Barrels, Hog Feeders and Goat Mineral Feeders. For example, you can have 2 Bear Bait Barrels and 2 Hog Feeders in a reserve, but not 4 Bear Bait Barrels and 2 Hog Feeders.",
-    "notBuyable": false,
+    "notBuyable": true,
     "units": null
   },
   {
@@ -1646,7 +1646,7 @@
     "name": "Bear Bait",
     "variation": null,
     "description": "Sweet Corn Bear Bait is a patented mix of corn and multiple types of grease. This old family recipe is scientifically proven to be truly irresistible to hungry bears!\n\nDisclaimer: Baiting without a Bait Barrel is illegal in the EHR. Sweet Corn & Son's take no responsibility for potential deaths caused by: (a) Excessive consumption of the product, (b) Contact with angry bears while deploying the product.\n\nCharacteristics:\n* Attracts: Black Bear, Brown Bear",
-    "notBuyable": false,
+    "notBuyable": true,
     "units": 50
   },
   {
@@ -2355,7 +2355,7 @@
     "name": "Hog Feeder",
     "variation": "Green",
     "description": "This amazing Broadcast Feeder will help attract Feral Hogs and Wild Boars. It needs to be positioned in a location where hogs or boars are likely to roam. The feeder requires a steady supply of Hog Bait in order to attract hogs or boars. When armed with hog bait, the feeder will attract any hogs or boars in the vicinity. Once the feeder runs out of hog bait the feeder will immediately lost its attraction.\n\nA feeder takes 4 hours (real time) to become active after adding hog bait. During this short delay, the feeder will not attract hogs or boars. Afterwards, the feeder is fully active and will attract hogs or boars. Shooting hogs or boars next to or in the area around the feeder will cause the feeder to temporarily lose its attraction for a period of 30 minutes (real time). During this time hogs and boars will no longer be attracted to the feeder.\n\nA maximum of 4 bait sites can be placed in each reserve. This includes all sites, including Bear Bait Barrels, Hog Feeders and Goat Mineral Feeders. For example, you can have 2 Bear Bait Barrels and 2 Hog Feeders in a reserve, but not 4 Bear Bait Barrels and 2 Hog Feeders.",
-    "notBuyable": false,
+    "notBuyable": true,
     "units": null
   },
   {
@@ -2367,7 +2367,7 @@
     "name": "Hog Bait",
     "variation": null,
     "description": "From the producers of “Sweet Corn Bear Bait” comes this new revolutionary hog mix. Tried and tested in the field over decades by the Sweet Corn family this amazing mix has been proven to be irresistible to Wild Boar & Hogs while scorned by everyone else. The secret is a patented mix that contains things so foul and disgusting that no deer, raccoon or bear would ever dare to touch it.\n\nDisclaimer: Baiting without a proper feeder is illegal in the EHR. Sweet Corn & Son's take no responsibility for potential deaths caused by: (a) Excessive consumption of the product, (b) Contact with angry hogs while deploying the product (c) Excessive inhalation of the patented stink.\n\nCharacteristics:\n* Attracts: Wild Boar, Feral Hog",
-    "notBuyable": false,
+    "notBuyable": true,
     "units": 50
   },
   {
@@ -8597,7 +8597,7 @@
     "name": "Goat Mineral Feeder",
     "variation": "Blue",
     "description": "This amazing Goat Mineral Feeder allows you to attract Feral Goats while hunting, relaxing or even when at the office! You'll never have to stalk skittish goats again!\n\nThe Mineral Feeder requires a steady supply of Mineral blocks in order to attract Feral Goats. It needs to be positioned in a location where Feral Goats are likely to roam. When a feeder contains a mineral block, it will attract goats in the vicinity. Once the block runs out the feeder will immediately lose its attraction.\n\nA feeder takes 4 hours (real time) to become active after adding a mineral block. During this short delay, the feeder will not attract goats. Afterwards, the feeder is fully active and will attract Feral Goats. Shooting goats next to or in the area around the feeder will cause the feeder to temporarily lose its attraction for a period of 30 minutes (real time). During this time Feral Goats will no longer be attracted to the feeder.\n\nA maximum of 4 bait sites can be placed in each reserve. This includes all sites, including Goat Mineral Feeders, Bear Bait Barrels and Hog Feeders. For example, you can have 2 Goat Mineral Feeders and 2 Hog Feeders in a reserve, but not 4 Goat Mineral Feeders and 2 Hog Feeders.",
-    "notBuyable": false,
+    "notBuyable": true,
     "units": null
   },
   {
@@ -8609,7 +8609,7 @@
     "name": "Mineral Block",
     "variation": null,
     "description": "Goat Mineral Block is scientifically proven to be truly irresistible to hungry Feral Goats.\n\nDisclaimer: Baiting without a Goat Mineral Feeder is illegal in the EHR.\n\nCharacteristics:\n* Attracts: Feral Goats",
-    "notBuyable": false,
+    "notBuyable": true,
     "units": 50
   },
   {

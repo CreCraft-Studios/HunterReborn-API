@@ -19,12 +19,12 @@
 
     define("GOOGLE", __DIR__.'/libs/google/vendor/autoload.php');
 
-    foreach($_SERVER as $k => $v) {
+    /*foreach($_SERVER as $k => $v) {
         if (str_starts_with($k, "HUNTER_")) {
             $key = substr($k, strlen("HUNTER_"));
             $_ENV[$key] = $v;
         }
-    }
+    }*/
 
     if (empty($_ENV["MYSQL_HOST"]) || empty($_ENV["MYSQL_DATABASE"]) || empty($_ENV["MYSQL_USERNAME"])) {
         http_response_code(500);

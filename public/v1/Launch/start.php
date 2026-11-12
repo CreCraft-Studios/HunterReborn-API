@@ -64,7 +64,7 @@
 
                 require_once HTTP_GAME_SERVER;
                 $result = HTTPGameServer::send_post("api_server/force_end_hunt", ["x-profile-uuid: $uuid"]);
-                if ($result["success"]===false) {
+                if ($result["success"]===false && $result["code"]!==404) {
                     error_log("Failed to send force_end_hunt. ".$result["reason"]);
                     return false;
                 }
