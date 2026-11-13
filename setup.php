@@ -213,8 +213,8 @@ COLLATE=utf8mb4_general_ci;",
         REFERENCES profiles (user_id)
         ON UPDATE CASCADE
         ON DELETE CASCADE
-  ) ENGINE=InnoDB,
-  DEFAULT CHARSET=utf8mb4,
+  ) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",
 
     "CREATE TABLE login_sessions (
@@ -231,8 +231,8 @@ COLLATE=utf8mb4_general_ci;",
         REFERENCES profiles (user_id)
         ON UPDATE CASCADE
         ON DELETE CASCADE
-  ) ENGINE=InnoDB,
-  DEFAULT CHARSET=utf8mb4,
+  ) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",
 
   "CREATE TABLE IF NOT EXISTS `gameserver_sessions` (
@@ -260,9 +260,9 @@ COLLATE=utf8mb4_general_ci;",
 
 ) ENGINE=InnoDB
 DEFAULT CHARSET=utf8mb4
-COLLATE=utf8mb4_general_ci;
+COLLATE=utf8mb4_general_ci;",
 
-CREATE TABLE IF NOT EXISTS `harvests` (
+            "CREATE TABLE IF NOT EXISTS `harvests` (
     `id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
     `hunt_id` INT(11) UNSIGNED NOT NULL,
     `user_id` INT(11) UNSIGNED NOT NULL,
