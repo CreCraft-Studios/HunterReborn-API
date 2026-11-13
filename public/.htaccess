@@ -1,4 +1,4 @@
-php_value auto_prepend_file "A:\Xampp\htdocs\hunter\hunter-reborn-api\bootstrap.php"
+php_value auto_prepend_file "/var/www/bootstrap.php"
 
 Options -Indexes
 
