@@ -46,21 +46,21 @@
     $result = Account::does_exist($sub, $provider);
     if (!$result["success"]) {
         http_response_code(500);
-        echo "Failed To Locate Account";
+        error_log("Failed To Locate Account");
         exit();
     }
 
     if (!$result["exist"]) {
         if (!Account::create($sub, $provider, Utils::random_UUID())) {
             http_response_code(500);
-            echo "Account Creation Failed";
+            error_log("Account Creation Failed");
             exit();
         }
     }
 
     if (!Account::login($sub, $provider)) {
         http_response_code(500);
-        echo "Login Failed";
+        error_log("Login Failed");
         exit();
     }
 
