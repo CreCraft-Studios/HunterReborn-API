@@ -18,7 +18,7 @@
             $js = "<script>(function(){
 
                 if (!window.opener) {
-                    alert('Login successfull. You can close this window');
+                    alert('Login successful. You can close this window');
                     window.close();
                     return;
                 }
