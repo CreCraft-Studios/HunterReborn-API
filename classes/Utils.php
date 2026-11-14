@@ -31,6 +31,10 @@
 
             echo $js;
         }
+
+        public static function get_default_avatar_url(string $avatar_id): string {
+            return "https://static-hr.crecraftstudios.com/static/img/avatar/$avatar_id.png";
+        }
     }
 
 ?>
