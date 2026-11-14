@@ -10,7 +10,7 @@
                 $defaults = json_decode(file_get_contents(CONFIGS."new_accounts.json"));
 
                 DB::begin_transaction();
-                DB::query("INSERT INTO profiles (created, uuid, local, gender, avatar) VALUES (:created, :uuid, :local, :gender, :avatar)", array(":created"=>time(), ":uuid"=>$uuid, ":local"=>$defaults->profile->local, ":gender"=>$defaults->profile->gender, ":avatar"=>$defaults->profile->avatar));
+                DB::query("INSERT INTO profiles (created, uuid, local, gender, avatar, avatar_body) VALUES (:created, :uuid, :local, :gender, :avatar, :avatar_body)", array(":created"=>time(), ":uuid"=>$uuid, ":local"=>$defaults->profile->local, ":gender"=>$defaults->profile->gender, ":avatar"=>$defaults->profile->avatar, ":avatar_body"=>$defaults->profile->avatar));
                 $user_id = (int)DB::last_insert_id();
 
                 DB::query("INSERT INTO licenses (user_id, whitetail_deer_typical, whitetail_deer_non_typical, pheasant, cottontail_rabbit) VALUES (:user_id, :wtd, :wtdnt, :pheasant, :rabbit)", array(":user_id"=>$user_id, ":wtd"=>-1, ":wtdnt"=>-1, ":pheasant"=>-1, ":rabbit"=>-1));
