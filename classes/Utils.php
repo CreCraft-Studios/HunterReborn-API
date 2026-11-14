@@ -13,6 +13,24 @@
 
             return vsprintf('%s%s-%s-%s-%s-%s%s%s', str_split(bin2hex($data), 4));
         }
+
+        public static function login_success() {
+            $js = "<script>(function(){
+
+                if (!window.opener) {
+                    alert('Login successfull. You can close this window');
+                    window.close();
+                    return;
+                }
+
+
+                window.opener.postMessage({type: 'LOGIN_SUCCESS'}, 'https://hunterreborn.crecraftstudios.com');
+
+                window.close();
+            })();</script>";
+
+            echo $js;
+        }
     }
 
 ?>

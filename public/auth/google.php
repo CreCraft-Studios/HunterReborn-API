@@ -61,5 +61,6 @@
         exit();
     }
 
-    header("Location: http://localhost:81");
+    Utils::login_success();
+    //header("Location: https://hunterreborn.crecraftstudios.com/");
 ?>
