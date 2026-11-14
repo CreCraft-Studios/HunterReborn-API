@@ -45,19 +45,22 @@
 
     $result = Account::does_exist($sub, $provider);
     if (!$result["success"]) {
-        header("HTTP/1.1 500 Server Error - Failed To Locate Account");
+        http_response_code(500);
+        echo "Failed To Locate Account";
         exit();
     }
 
     if (!$result["exist"]) {
         if (!Account::create($sub, $provider, Utils::random_UUID())) {
-            header("HTTP/1.1 500 Server Error - Account Creation Failed");
+            http_response_code(500);
+            echo "Account Creation Failed";
             exit();
         }
     }
 
     if (!Account::login($sub, $provider)) {
-        header("HTTP/1.1 500 Server Error - Login Failed");
+        http_response_code(500);
+        echo "Login Failed";
         exit();
     }
 
