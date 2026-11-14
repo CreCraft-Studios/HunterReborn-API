@@ -9,11 +9,11 @@
     define("E_PROVIDERS", __DIR__.'/enums/AuthProviders.php');
     define("LODGES", __DIR__."/classes/Lodges.php");
     define("CFGHANDLER", __DIR__."/classes/ConfigHandler.php");
-    define("APIBASE", __DIR__."/classes/api/Base.php");
+    define("APIBASE", __DIR__."/classes/API/Base.php");
     define("JSON", __DIR__."/public/json/");
     define("ITEM_INFOS", __DIR__."/classes/ItemInfos.php");
-    define("API_GAMESERVER", __DIR__."/classes/api/GameServer_Base.php");
-    define("API_GAMESERVER_TOKEN", __DIR__."/classes/api/GameServer_TokenBase.php");
+    define("API_GAMESERVER", __DIR__."/classes/API/GameServer_Base.php");
+    define("API_GAMESERVER_TOKEN", __DIR__."/classes/API/GameServer_TokenBase.php");
     define("HTTP_GAME_SERVER", __DIR__."/classes/GameServer/HTTPGameServer.php");
     define("JWT", __DIR__."/classes/JWT.php");
 
