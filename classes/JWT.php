@@ -1,4 +1,3 @@
-
 <?php
 
 class JWT
@@ -107,3 +106,5 @@ class JWT
         }
     }
 }
+
+?>
