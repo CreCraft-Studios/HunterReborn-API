@@ -63,7 +63,7 @@
         $result["levels"]["spotting_xp"] = json_decode($result["levels"]["spotting_xp"], flags: JSON_THROW_ON_ERROR);
         $result["levels"]["shooting_xp"] = json_decode($result["levels"]["shooting_xp"], flags: JSON_THROW_ON_ERROR);
 
-        $result["inventory"]["items"] = json_decode($result["inventory"]["items"], true, flags: JSON_THROW_ON_ERROR);
+        $result["inventory"]["items"] = json_decode($result["inventory"]["items"], flags: JSON_THROW_ON_ERROR);
 
         $game_session["singleplayer"] = (bool)$game_session["singleplayer"];
         $result["inventory"]["own_upgrade_capacity"] = (bool)$result["inventory"]["own_upgrade_capacity"];
