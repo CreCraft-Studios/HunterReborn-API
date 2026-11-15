@@ -205,7 +205,7 @@
         unset($item);
         //$items = array_values($items);
 
-        $itemsJson = json_encode($items, flags:JSON_THROW_ON_ERROR);
+        $itemsJson = json_encode((object)$items, flags:JSON_THROW_ON_ERROR);
         DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>$itemsJson, ":id"=>$userid));
         DB::commit();
         echo json_encode([
