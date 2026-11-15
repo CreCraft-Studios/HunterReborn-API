@@ -121,6 +121,9 @@
                 throw new RuntimeException("Invalid inventory format");
 
             foreach($ownedItems as $invItem) {
+                if (isset($invItem["metadata"]) && $invItem["metadata"]===[])
+                    $invItem["metadata"]=new stdClass();
+
                 if ($invItem["item_id"] === $item->id) {
                     if ($item->canOwnMultiple) {
                         for($i=0; $i<$amount; $i++) {
