@@ -141,7 +141,7 @@
                                 "units"=>$item->units
                             ];
 
-                            $ownedItems[$guid] = $newItem;
+                            $ownedItems["G_".$guid] = $newItem;
                         }
 
                         DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode((object)$ownedItems), ":id"=>$userid));
@@ -181,7 +181,7 @@
                                 "units"=>$item->units
                             ];
 
-                            $ownedItems[$guid] = $newItem;
+                            $ownedItems["G_".$guid] = $newItem;
             }
 
             DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode((object)$ownedItems), ":id"=>$userid));

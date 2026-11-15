@@ -86,7 +86,7 @@
                 exit();
             }
 
-            $updates[$item["guid"]] = $item;
+            $updates["G_".$item["guid"]] = $item;
         }
     } catch(JsonException $err) {
         error_log("Malformed json provided from gameserver ".$err->getMessage());
