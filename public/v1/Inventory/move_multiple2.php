@@ -109,7 +109,7 @@
                 exit();
             }
 
-            $item_id = $current_inventory_layout[$key]["item_guid"];
+            $item_id = $current_inventory_layout[$key]["item_id"];
 
             if (!Item_Info::can_item_go_in_slot($item_id, $locs["slot_id"])) {
                 DB::rollback();
