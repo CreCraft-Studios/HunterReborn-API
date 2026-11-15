@@ -20,6 +20,8 @@
     $animal_id = $_POST["animal_id"] ?? null;
     $disqualified = filter_var($disqualified, FILTER_VALIDATE_BOOL, FILTER_NULL_ON_FAILURE);
 
+    error_log("Data received: '".$disqualified."'");
+
     if ($animal_id===null || !is_string($animal_id) || $animal === null || !is_string($animal) || $score === null || $css === null || $disqualified === null || !is_string($score) || !is_string($css) || !is_bool($disqualified) || (!is_string($type) && strlen($type)!==1 && $type!==null)) {
         http_response_code(400);
         echo json_encode([
@@ -60,7 +62,7 @@
         $animal_json = json_encode($json["data"], flags: JSON_THROW_ON_ERROR);
 
         DB::begin_transaction();
-        DB::query("INSERT INTO harvests (hunt_id, user_id, harvest_time, score_json, shot_json, animal_json, score, type, css, disqualified, animal_id) VALUES (:hunt_id, :user_id, :time, :json, :shot, :animal_json, :score, :type, :css, :dis, :animal_id)", array(":hunt_id"=>$sessionid, ":user_id"=>$userid, ":time"=>time(), ":json"=>$antlers, ":shot"=>$shots, ":animal_json"=>$animal_json, ":score"=>$score, ":type"=>$type, ":css"=>$css, ":dis"=>$disqualified, ":animal_id"=>$animal_id));
+        DB::query("INSERT INTO harvests (hunt_id, user_id, harvest_time, score_json, shot_json, animal_json, score, type, css, disqualified, animal_id) VALUES (:hunt_id, :user_id, :time, :json, :shot, :animal_json, :score, :type, :css, :dis, :animal_id)", array(":hunt_id"=>$sessionid, ":user_id"=>$userid, ":time"=>time(), ":json"=>$antlers, ":shot"=>$shots, ":animal_json"=>$animal_json, ":score"=>$score, ":type"=>$type, ":css"=>$css, ":dis"=>(int)$disqualified, ":animal_id"=>$animal_id));
         $harvestId = intval(DB::last_insert_id());
 
         if (!$disqualified) {
