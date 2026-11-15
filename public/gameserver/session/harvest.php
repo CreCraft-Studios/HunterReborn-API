@@ -22,7 +22,7 @@
 
     error_log("Data received: '".$disqualified."'");
 
-    if ($animal_id===null || !is_string($animal_id) || $animal === null || !is_string($animal) || $score === null || $css === null || $disqualified === null || !is_string($score) || !is_string($css) || !is_bool($disqualified) || (!is_string($type) && strlen($type)!==1 && $type!==null)) {
+    if ($animal_id===null || !is_string($animal_id) || $animal === null || !is_string($animal) || $score === null || $css === null || $disqualified === null || !is_string($score) || !is_string($css) || !is_bool($disqualified) || $type!==null || (!is_string($type) && strlen($type)!==1)) {
         http_response_code(400);
         echo json_encode([
             "success"=>false,
