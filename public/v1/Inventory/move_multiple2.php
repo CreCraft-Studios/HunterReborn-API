@@ -80,7 +80,7 @@
             exit();
         }
 
-        if (!is_array($current_inventory_layout) || !array_is_list($current_inventory_layout))
+        if (!is_array($current_inventory_layout))
             throw new UnexpectedValueException("Invalid inventory items json data in database");
 
         require_once ITEM_INFOS;
@@ -101,10 +101,30 @@
                 exit();
             }
 
-            $guid_exist=false;
-            foreach($current_inventory_layout as &$item) {
-                if ($item["guid"]===(string)$locs["item_guid"]) {
-                    $item_id = $item["item_id"];
+            $key = "G_".$locs["item_guid"];
+
+            if (!isset($current_inventory_layout[$key])) {
+                DB::rollback();
+                http_response_code(422);
+                exit();
+            }
+
+            $item_id = $current_inventory_layout[$key]["item_guid"];
+
+            if (!Item_Info::can_item_go_in_slot($item_id, $locs["slot_id"])) {
+                DB::rollback();
+                http_response_code(422);
+                exit();
+            }
+
+            $current_inventory_layout[$key]["slot"] = $locs["slot_id"];
+            $current_guids[$locs["item_guid"]]=true;
+
+            /*foreach($current_inventory_layout as &$i) {
+                if (isset($i["metadata"]) && $i["metadata"]===[])
+                    $i["metadata"]=(object)[];
+                if ($i["guid"]===(string)$locs["item_guid"]) {
+                    $item_id = $i["item_id"];
                     if (!Item_Info::can_item_go_in_slot($item_id, $locs["slot_id"])) {
                         DB::rollback();
                         http_response_code(422);
@@ -117,13 +137,13 @@
                     break;
                 }
             }
-            unset($item);
+            unset($item);*/
 
-            if (!$guid_exist) {
+            /*if (!$guid_exist) {
                 DB::rollback();
                 http_response_code(422);
                 exit();
-            }
+            }*/
         }
 
         foreach($current_inventory_layout as &$i) {
