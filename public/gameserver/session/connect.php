@@ -55,15 +55,15 @@
         unset($result["inventory"]["user_id"]);
         unset($result["licenses"]["user_id"]);
 
-        $result["levels"]["tracking"] = json_decode($result["levels"]["tracking"]);
-        $result["levels"]["spotting"] = json_decode($result["levels"]["spotting"]);
-        $result["levels"]["shooting"] = json_decode($result["levels"]["shooting"]);
+        $result["levels"]["tracking"] = json_decode($result["levels"]["tracking"], flags: JSON_THROW_ON_ERROR);
+        $result["levels"]["spotting"] = json_decode($result["levels"]["spotting"], flags: JSON_THROW_ON_ERROR);
+        $result["levels"]["shooting"] = json_decode($result["levels"]["shooting"], flags: JSON_THROW_ON_ERROR);
 
-        $result["levels"]["tracking_xp"] = json_decode($result["levels"]["tracking_xp"]);
-        $result["levels"]["spotting_xp"] = json_decode($result["levels"]["spotting_xp"]);
-        $result["levels"]["shooting_xp"] = json_decode($result["levels"]["shooting_xp"]);
+        $result["levels"]["tracking_xp"] = json_decode($result["levels"]["tracking_xp"], flags: JSON_THROW_ON_ERROR);
+        $result["levels"]["spotting_xp"] = json_decode($result["levels"]["spotting_xp"], flags: JSON_THROW_ON_ERROR);
+        $result["levels"]["shooting_xp"] = json_decode($result["levels"]["shooting_xp"], flags: JSON_THROW_ON_ERROR);
 
-        $result["inventory"]["items"] = json_decode($result["inventory"]["items"]);
+        $result["inventory"]["items"] = json_decode($result["inventory"]["items"], true, flags: JSON_THROW_ON_ERROR);
 
         $game_session["singleplayer"] = (bool)$game_session["singleplayer"];
         $result["inventory"]["own_upgrade_capacity"] = (bool)$result["inventory"]["own_upgrade_capacity"];
@@ -88,8 +88,15 @@
         DB::commit();
         echo $json;
         exit();
-    } catch(Throwable $err) {
-        error_log("connect endpoint exception {$err->getMessage()}");
+    } catch(JsonException $err) {
+        error_log("Connect endpoint json decode error ".$err->getMessage());
+        DB::rollback();
+        http_response_code(500);
+        echo '{"success":false}';
+        exit();
+    } 
+    catch(Throwable $err) {
+        error_log("connect endpoint exception ".$err->getMessage());
         DB::rollback();
         http_response_code(500);
         echo '{"success":false}';

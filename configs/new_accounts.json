@@ -4,118 +4,132 @@
         "gender": 1,
         "avatar": 1000001
     },
-    "inventory": [
-  {
-    "item_id": 5,
+    "inventory": {
+  "0": {
+    "item_id": 10,
     "slot": 0,
     "guid": "0",
     "metadata": {},
-    "units": null
+    "units": 10
   },
-  {
-    "item_id": 2,
+  "1": {
+    "item_id": 14,
     "slot": 0,
     "guid": "1",
     "metadata": {},
-    "units": null
+    "units": 30
   },
-  {
-    "item_id": 10,
+  "2": {
+    "item_id": 69,
     "slot": 0,
     "guid": "2",
     "metadata": {},
-    "units": 10
+    "units": 30
   },
-  {
-    "item_id": 257,
+  "3": {
+    "item_id": 113,
     "slot": 0,
     "guid": "3",
     "metadata": {},
-    "units": null
+    "units": 10
   },
-  {
-    "item_id": 14,
+  "4": {
+    "item_id": 5,
     "slot": 0,
     "guid": "4",
     "metadata": {},
-    "units": 30
+    "units": null
   },
-  {
-    "item_id": 69,
+  "5": {
+    "item_id": 2,
     "slot": 0,
     "guid": "5",
     "metadata": {},
-    "units": 30
+    "units": null
   },
-  {
-    "item_id": 113,
+  "6": {
+    "item_id": 257,
     "slot": 0,
     "guid": "6",
     "metadata": {},
-    "units": 10
+    "units": null
   },
-  {
+  "7": {
     "item_id": 188,
     "slot": 18,
     "guid": "7",
     "metadata": {},
     "units": null
   },
-  {
+  "8": {
     "item_id": 525,
     "slot": 0,
     "guid": "8",
     "metadata": {},
     "units": null
   },
-  {
+  "9": {
     "item_id": 512,
     "slot": 0,
     "guid": "9",
     "metadata": {},
     "units": null
   },
-  {
+  "10": {
     "item_id": 499,
     "slot": 0,
     "guid": "10",
     "metadata": {},
     "units": null
   },
-  {
+  "11": {
     "item_id": 497,
     "slot": 0,
     "guid": "11",
     "metadata": {},
     "units": null
   },
-  {
+  "12": {
     "item_id": 39,
     "slot": 19,
     "guid": "12",
     "metadata": {},
     "units": null
   },
-  {
+  "13": {
     "item_id": 27,
     "slot": 18,
     "guid": "13",
     "metadata": {},
     "units": null
   },
-  {
+  "14": {
     "item_id": 59,
     "slot": 20,
     "guid": "14",
     "metadata": {},
     "units": null
   },
-  {
+  "15": {
     "item_id": 498,
     "slot": 0,
     "guid": "15",
     "metadata": {},
     "units": null
+  },
+  "16": {
+    "item_id": 20,
+    "slot": 0,
+    "guid": "16",
+    "metadata": {},
+    "units": null
+  },
+  "17": {
+    "item_id": 1,
+    "slot": 0,
+    "guid": "17",
+    "metadata": {},
+    "units": null
   }
-]
+}
 }
