@@ -145,7 +145,7 @@ COLLATE=utf8mb4_general_ci;",
 DEFAULT CHARSET=utf8mb4
 COLLATE=utf8mb4_general_ci;",
 
-"CREATE TABLE game_sessions (
+"CREATE TABLE IF NOT EXISTS game_sessions (
     id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
     user_id INT(11) UNSIGNED NOT NULL,
     token VARCHAR(64) NOT NULL,
@@ -177,7 +177,7 @@ COLLATE=utf8mb4_general_ci;",
   DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",
 
-  "CREATE TABLE tents (
+  "CREATE TABLE IF NOT EXISTS tents (
     tent_id INT(11) UNSIGNED NOT NULL,
     user_id INT(11)UNSIGNED NOT NULL,
     x INT(11) NOT NULL,
@@ -199,7 +199,7 @@ COLLATE=utf8mb4_general_ci;",
   DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",
 
-  "CREATE TABLE account_providers (
+  "CREATE TABLE IF NOT EXISTS `account_providers` (
     id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
     user_id INT(11) UNSIGNED NOT NULL,
     provider_id TINYINT(11) UNSIGNED NOT NULL,
@@ -217,7 +217,7 @@ COLLATE=utf8mb4_general_ci;",
   DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",
 
-    "CREATE TABLE login_sessions (
+    "CREATE TABLE IF NOT EXISTS login_sessions (
     id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
     user_id INT(11) UNSIGNED NOT NULL,
     token VARCHAR(64) NOT NULL,
