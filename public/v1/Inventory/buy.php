@@ -120,7 +120,7 @@
             if (!is_array($ownedItems))
                 throw new RuntimeException("Invalid inventory format");
 
-            foreach($ownedItems as $invItem) {
+            foreach($ownedItems as &$invItem) {
                 if (isset($invItem["metadata"]) && $invItem["metadata"]===[])
                     $invItem["metadata"]=new stdClass();
 
@@ -128,13 +128,6 @@
                     if ($item->canOwnMultiple) {
                         for($i=0; $i<$amount; $i++) {
                             $guid = generate_random_guid($ownedItems);
-                            /*$newItem = new stdClass();
-                            $newItem->item_id = $item->id;
-                            $newItem->slot=0;
-                            $newItem->guid = $guid;
-                            $newItem->metadata=new stdClass();
-                            $newItem->units=$item->units;
-                            $ownedItems[] = $newItem;*/
 
                             $newItem = [
                                 "item_id"=>$item->id,
@@ -165,16 +158,10 @@
                     }
                 }
             }
+            unset($invItem);
 
             for($i=0; $i<$amount; $i++) {
                 $guid = generate_random_guid($ownedItems);
-                /*$newItem = new stdClass();
-                $newItem->item_id = $item->id;
-                $newItem->slot=0;
-                $newItem->guid = $guid;
-                $newItem->metadata=new stdClass();
-                $newItem->units=$item->units;
-                $ownedItems[]=$newItem;*/
 
                 $newItem = [
                                 "item_id"=>$item->id,
@@ -215,13 +202,6 @@
     }
 
     function does_exist(int $id, array $ownedItems): bool {
-        /*foreach($ownedItems as $i) {
-            if ($i->guid === (string)$id)
-                return true;
-        }
-
-        return false;*/
-
-        return array_key_exists((string)$id, $ownedItems);
+        return array_key_exists((string)"G_".$id, $ownedItems);
     }
 ?>
