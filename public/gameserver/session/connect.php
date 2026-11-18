@@ -85,6 +85,7 @@
         $result["server"]["token"]=$gs_token;
 
         $json = json_encode($result, flags: JSON_THROW_ON_ERROR);
+        $json = str_replace('"metadata": []', '"metadata": {}', $json);
         DB::commit();
         echo $json;
         exit();

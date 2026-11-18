@@ -39,7 +39,7 @@
             exit();
         }
 
-        if (!isset($result["exp"]) || (isset($result["exp"]) && $result["exp"]<=time())) {
+        if (!isset($result["exp"]) || $result["exp"]<=time()) {
             http_response_code(401);
             exit();
         }
@@ -66,7 +66,7 @@
 
         $item_locs = json_decode($mapping, true, flags: JSON_THROW_ON_ERROR);
         try {
-            $current_inventory_layout = json_decode($inventory[0]["items"], true, flags: JSON_THROW_ON_ERROR);
+            $current_inventory_layout = json_decode($inventory[0]["items"], false, flags: JSON_THROW_ON_ERROR);
         } catch(JsonException $err) {
             DB::rollback();
             error_log("move_multiple2 grabbing items from database inventory decode json exception {$err->getMessage()}");
@@ -80,7 +80,7 @@
             exit();
         }
 
-        if (!is_array($current_inventory_layout))
+        if (!is_object($current_inventory_layout))
             throw new UnexpectedValueException("Invalid inventory items json data in database");
 
         require_once ITEM_INFOS;
@@ -103,13 +103,19 @@
 
             $key = "G_".$locs["item_guid"];
 
-            if (!isset($current_inventory_layout[$key])) {
+            if (!property_exists($current_inventory_layout, $key)) {
                 DB::rollback();
                 http_response_code(422);
                 exit();
             }
 
-            $item_id = $current_inventory_layout[$key]["item_id"];
+            if (!isset($current_inventory_layout->{$key}->item_id, $current_inventory_layout->{$key}->slot)) {
+                DB::rollback();
+                http_response_code(422);
+                exit();
+            }
+
+            $item_id = $current_inventory_layout->{$key}->item_id;
 
             if (!Item_Info::can_item_go_in_slot($item_id, $locs["slot_id"])) {
                 DB::rollback();
@@ -117,40 +123,9 @@
                 exit();
             }
 
-            $current_inventory_layout[$key]["slot"] = $locs["slot_id"];
+            $current_inventory_layout->{$key}->slot = $locs["slot_id"];
             $current_guids[$locs["item_guid"]]=true;
-
-            /*foreach($current_inventory_layout as &$i) {
-                if (isset($i["metadata"]) && $i["metadata"]===[])
-                    $i["metadata"]=(object)[];
-                if ($i["guid"]===(string)$locs["item_guid"]) {
-                    $item_id = $i["item_id"];
-                    if (!Item_Info::can_item_go_in_slot($item_id, $locs["slot_id"])) {
-                        DB::rollback();
-                        http_response_code(422);
-                        exit();
-                    }
-
-                    $item["slot"] = $locs["slot_id"];
-                    $guid_exist=true;
-                    $current_guids[$locs["item_guid"]]=true;
-                    break;
-                }
-            }
-            unset($item);*/
-
-            /*if (!$guid_exist) {
-                DB::rollback();
-                http_response_code(422);
-                exit();
-            }*/
         }
-
-        foreach($current_inventory_layout as &$i) {
-                if (isset($i["metadata"]) && $i["metadata"] === [])
-                        $i["metadata"]= (object)[];
-            }
-            unset($i);
 
         $inventory_json = json_encode($current_inventory_layout, JSON_THROW_ON_ERROR);
         DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>$inventory_json, ":id"=>$userid));

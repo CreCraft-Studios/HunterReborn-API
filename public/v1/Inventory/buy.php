@@ -116,20 +116,17 @@
                 }
             }
 
-            $ownedItems = json_decode($inventory["items"], true, 20, JSON_THROW_ON_ERROR);
-            if (!is_array($ownedItems))
+            $ownedItems = json_decode($inventory["items"], false, 20, JSON_THROW_ON_ERROR);
+            if (!is_object($ownedItems))
                 throw new RuntimeException("Invalid inventory format");
 
-            foreach($ownedItems as &$invItem) {
-                if (isset($invItem["metadata"]) && $invItem["metadata"]===[])
-                    $invItem["metadata"]=new stdClass();
-
-                if ($invItem["item_id"] === $item->id) {
+            foreach($ownedItems as $key => $invItem) {
+                if ($invItem->item_id === $item->id) {
                     if ($item->canOwnMultiple) {
                         for($i=0; $i<$amount; $i++) {
                             $guid = generate_random_guid($ownedItems);
 
-                            $newItem = [
+                            $newItem = (object)[
                                 "item_id"=>$item->id,
                                 "slot"=>0,
                                 "guid"=>$guid,
@@ -137,10 +134,11 @@
                                 "units"=>$item->units
                             ];
 
-                            $ownedItems["G_".$guid] = $newItem;
+                            $ownedItems->{"G_".$guid} = $newItem;
                         }
 
-                        DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode((object)$ownedItems), ":id"=>$userid));
+                        $newItemsJson = json_encode($ownedItems, flags: JSON_THROW_ON_ERROR);
+                        DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>$newItemsJson, ":id"=>$userid));
                         DB::query("UPDATE profiles SET gms=:balance WHERE user_id=:id", array(":id"=>$userid, ":balance"=>$balance));
                         DB::commit();
                         echo json_encode([
@@ -158,12 +156,11 @@
                     }
                 }
             }
-            unset($invItem);
 
             for($i=0; $i<$amount; $i++) {
                 $guid = generate_random_guid($ownedItems);
 
-                $newItem = [
+                $newItem = (object)[
                                 "item_id"=>$item->id,
                                 "slot"=>0,
                                 "guid"=>$guid,
@@ -171,10 +168,12 @@
                                 "units"=>$item->units
                             ];
 
-                            $ownedItems["G_".$guid] = $newItem;
+                            $ownedItems->{"G_".$guid} = $newItem;
             }
 
-            DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>json_encode((object)$ownedItems), ":id"=>$userid));
+            $newItemsJson = json_encode($ownedItems, flags: JSON_THROW_ON_ERROR);
+
+            DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>$newItemsJson, ":id"=>$userid));
             DB::query("UPDATE profiles SET gms=:balance WHERE user_id=:id", array(":id"=>$userid, ":balance"=>$balance));
             DB::commit();
             echo json_encode([
@@ -193,7 +192,7 @@
         exit();
     }
 
-    function generate_random_guid(array $ownedItems): string {
+    function generate_random_guid(stdClass $ownedItems): string {
         do {
             $id = random_int(4, 4294967295);
         } while(does_exist($id, $ownedItems));
@@ -201,7 +200,7 @@
         return (string)$id;
     }
 
-    function does_exist(int $id, array $ownedItems): bool {
-        return array_key_exists((string)"G_".$id, $ownedItems);
+    function does_exist(int $id, stdClass $ownedItems): bool {
+        return property_exists($ownedItems, "G_".$id);
     }
 ?>

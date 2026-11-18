@@ -26,8 +26,8 @@
     require_once DATABASE;
 
     try {
-        $changedItems = json_decode($changedItems, true, flags:JSON_THROW_ON_ERROR);
-        if (!is_array($changedItems)) {
+        $changedItems = json_decode($changedItems, false, flags:JSON_THROW_ON_ERROR);
+        if (!is_array($changedItems) || !array_is_list($changedItems)) {
             http_response_code(400);
             echo json_encode([
                 "success"=>false,
@@ -40,12 +40,12 @@
         $updates=[];
 
         foreach($changedItems as $item) {
-            if (!is_array($item)
-                || !isset($item["guid"])
-                || !is_string($item["guid"])
-                || $item["guid"] === ""
-                || !array_key_exists("units", $item)
-                || !array_key_exists("metadata", $item)) {
+            if (!is_object($item)
+                || !isset($item->guid)
+                || !is_string($item->guid)
+                || $item->guid === ""
+                || !property_exists($item, "units")
+                || !property_exists($item, "metadata")) {
 
                 http_response_code(400);
                 echo json_encode([
@@ -56,7 +56,7 @@
                 exit();
             }
 
-            if ($item["units"]!==null && !is_int($item["units"])) {
+            if ($item->units!==null && !is_int($item->units)) {
                 http_response_code(400);
                 echo json_encode([
                     "success"=>false,
@@ -66,17 +66,17 @@
                 exit();
             }
 
-            if (!is_array($item["metadata"])) {
+            if (!is_object($item->metadata)) {
                 http_response_code(400);
                 echo json_encode([
                     "success"=>false,
-                    "reason"=>"Missing metadata",
+                    "reason"=>"Invalid metadata",
                     "code"=>400
                 ]);
                 exit();
             }
 
-            if (!isset($item["item_id"]) || !is_int($item["item_id"])) {
+            if (!isset($item->item_id) || !is_int($item->item_id)) {
                 http_response_code(400);
                 echo json_encode([
                     "success"=>false,
@@ -86,7 +86,7 @@
                 exit();
             }
 
-            $updates["G_".$item["guid"]] = $item;
+            $updates["G_".$item->guid] = $item;
         }
     } catch(JsonException $err) {
         error_log("Malformed json provided from gameserver ".$err->getMessage());
@@ -115,14 +115,17 @@
         }
 
         $inventory=$inventory[0];
-        $items = json_decode($inventory["items"], true, flags:JSON_THROW_ON_ERROR);
+        $items = json_decode($inventory["items"], false, flags:JSON_THROW_ON_ERROR);
+
+        if (!is_object($items))
+            throw new UnexpectedValueException("Invalid inventory format");
 
         foreach($items as $guid => &$item) {
             if (isset($updates[$guid])) {
 
                 $itemToChange = $updates[$guid];
 
-                if ($itemToChange["item_id"]!==$item["item_id"]) {
+                if ($itemToChange->item_id!==$item->item_id) {
                     DB::rollback();
                     http_response_code(400);
                     echo json_encode([
@@ -133,22 +136,23 @@
                     exit();
                 }
 
-                if ($item["units"]!==null) {
-                    $units = $itemToChange["units"];
+                if ($item->units!==null) {
+                    $units = $itemToChange->units;
 
                     if ($units<=0) {
-                        unset($items[$guid]);
+                        unset($items->{$guid});
                         continue;
                     }
-                    $item["units"] = $units;
+                    $item->units = $units;
                 }
 
-                $item["metadata"] = $itemToChange["metadata"];
+                $item->metadata = $itemToChange->metadata;
 
-                if (array_key_exists("direction", $itemToChange) && is_array($itemToChange["direction"])) {
-                    if (!array_key_exists("x", $itemToChange["direction"])
-                        || !array_key_exists("y", $itemToChange["direction"])
-                        || !array_key_exists("z", $itemToChange["direction"])) {
+                if (property_exists($itemToChange, "direction") && is_object($itemToChange->direction)) {
+                    if (!is_object($itemToChange->direction)
+                    || !property_exists($itemToChange->direction, "x")
+                    || !property_exists($itemToChange->direction, "y")
+                    || !property_exists($itemToChange->direction, "z")) {
 
                         DB::rollback();
                         http_response_code(400);
@@ -160,17 +164,14 @@
                         exit();
                     }
 
-                    $item["direction"] = [
-                        "x"=>$itemToChange["direction"]["x"],
-                        "y"=>$itemToChange["direction"]["y"],
-                        "z"=>$itemToChange["direction"]["z"]
-                    ];
+                    $item->direction = $itemToChange->direction;
                 }
 
-                if (array_key_exists("position", $itemToChange) && is_array($itemToChange["position"])) {
-                    if (!array_key_exists("x", $itemToChange["position"])
-                        || !array_key_exists("y", $itemToChange["position"])
-                        || !array_key_exists("z", $itemToChange["position"])) {
+                if (property_exists($itemToChange, "position") && is_object($itemToChange->position)) {
+                    if (!is_object($itemToChange->position)
+                        || !property_exists($itemToChange->position, "x")
+                        || !property_exists($itemToChange->position, "y")
+                        || !property_exists($itemToChange->position, "z")) {
 
                         DB::rollback();
                         http_response_code(400);
@@ -182,30 +183,22 @@
                         exit();
                     }
 
-                    $item["position"] = [
-                        "x"=>$itemToChange["position"]["x"],
-                        "y"=>$itemToChange["position"]["y"],
-                        "z"=> $itemToChange["position"]["z"]
-                    ];
+                    $item->position = $itemToChange->position;
                 }
 
-                if (array_key_exists("remove_position", $itemToChange))
-                    unset($item["position"]);
+                if (property_exists($itemToChange, "remove_position"))
+                    unset($item->position);
 
-                if (array_key_exists("remove_direction", $itemToChange))
-                    unset($item["direction"]);
+                if (property_exists($itemToChange, "remove_direction"))
+                    unset($item->direction);
 
-                if (!empty($itemToChange["slot"]))
-                    $item["slot"]=$itemToChange["slot"];
+                if (property_exists($itemToChange, "slot"))
+                    $item->slot = $itemToChange->slot;
             }
-
-            if (empty($item["metadata"]))
-                $item["metadata"] = (object)[];
         }
         unset($item);
-        //$items = array_values($items);
 
-        $itemsJson = json_encode((object)$items, flags:JSON_THROW_ON_ERROR);
+        $itemsJson = json_encode($items, flags:JSON_THROW_ON_ERROR);
         DB::query("UPDATE inventory SET items=:items WHERE user_id=:id", array(":items"=>$itemsJson, ":id"=>$userid));
         DB::commit();
         echo json_encode([
