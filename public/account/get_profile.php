@@ -25,7 +25,7 @@
         exit();
     }
 
-    $profile = DB::query("SELECT display_name, hunterscore, avatar, avatar_url, gms, tokens FROM profiles WHERE user_id=:id", array(":id"=>$userid));
+    $profile = DB::query("SELECT display_name, hostname, hunterscore, avatar, avatar_url, gms, tokens FROM profiles WHERE user_id=:id", array(":id"=>$userid));
     
     if (empty($profile)) {
         http_response_code(404);

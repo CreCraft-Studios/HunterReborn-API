@@ -14,12 +14,23 @@
     }
 
     try {
+        //This is to support the latest version. For some reason the game crashes and haven't found out why yet.
+
         /*$body = file_get_contents("php://input");
         $json = json_decode($body, true, flags:JSON_THROW_ON_ERROR);
         if (!is_array($json) || array_is_list($json)) {
             http_response_code(400);
             exit();
-        }*/
+        }
+        $headers = array_change_key_case(getallheaders(), CASE_LOWER);
+
+        $oauth_token = $headers["authorization"] ?? null;
+        if ($oauth_token === null || !str_starts_with($oauth_token, "Bearer ")) {
+            http_response_code(401);
+            exit();
+        }
+        $oauth_token = substr($oauth_token, 7);
+        $mapping = $json["mapping"];*/
 
         $mapping = $_POST["mapping"] ?? null;
         $oauth_token = $_POST["oauth_access_token"] ?? null;
@@ -35,11 +46,13 @@
         $jwt = new JWT();
         $result = $jwt->verify($oauth_token);
         if ($result===false) {
+            error_log("Failed to auth token: $oauth_token");
             http_response_code(401);
             exit();
         }
 
         if (!isset($result["exp"]) || $result["exp"]<=time()) {
+            error_log("token expired");
             http_response_code(401);
             exit();
         }

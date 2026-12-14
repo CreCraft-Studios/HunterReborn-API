@@ -1,39 +1,62 @@
 <?php
     require_once DATABASE;
+    require_once UTILS;
 
     class Lodges {
-        private static function getTent(int $id, int $userid): stdClass {
+        private static function getTent(int $id, int $userid, string $guid): stdClass {
             $tent = new stdClass();
             $tent->dir = new stdClass();
             $tent->pos = new stdClass();
             $tent->success=false;
 
-            $tentDB = DB::query("SELECT tent_id, x, y, z, dir_x, dir_y, dir_z FROM tents WHERE tent_id=:tent_id AND user_id=:user_id", array(":tent_id"=>$id, ":user_id"=>$userid));
-            if (empty($tentDB))
+            $inventory = DB::query("SELECT items FROM inventory WHERE user_id=:userid", array(":userid"=>$userid));
+            if (empty($inventory))
                 return $tent;
 
-            $tentDB = $tentDB[0];
+            $inventory = $inventory[0]["items"];
+            try {
+                $items = json_decode($inventory, true, flags: JSON_THROW_ON_ERROR);
+                if (!array_key_exists("G_".$guid, $items))
+                    return $tent;
 
-            $tent->pos->x=$tentDB['x'];
-            $tent->pos->y=$tentDB['y'];
-            $tent->pos->z=$tentDB['z'];
+                $tentObj = $items["G_".$guid];
 
-            $tent->dir->x=$tentDB['dir_x'];
-            $tent->dir->y=$tentDB['dir_y'];
-            $tent->dir->z=$tentDB['dir_z'];
-            $tent->id = $tentDB["tent_id"];
+                if (!array_key_exists("direction", $tentObj) ||
+                    !array_key_exists("x", $tentObj["direction"]) ||
+                    !array_key_exists("y", $tentObj["direction"]) ||
+                    !array_key_exists("z", $tentObj["direction"]))
+                    return $tent;
 
-            $tent->success=true;
-            return $tent;
+                if (!array_key_exists("position", $tentObj) ||
+                    !array_key_exists("x", $tentObj["position"]) ||
+                    !array_key_exists("y", $tentObj["position"]) ||
+                    !array_key_exists("z", $tentObj["position"]))
+                    return $tent;
+
+                $tent->pos->x=(int)$tentObj["position"]["x"] / 1000;
+                $tent->pos->y=(int)$tentObj["position"]["y"] / 1000;
+                $tent->pos->z=(int)$tentObj["position"]["z"] / 1000;
+
+                $tent->dir->x=$tentObj["direction"]["x"];
+                $tent->dir->y=$tentObj["direction"]["y"];
+                $tent->dir->z=$tentObj["direction"]["z"];
+                $tent->id = Utils::reserve_to_first_lodge(intval($tentObj["metadata"]["reserve"]));
+                $tent->success=true;
+                return $tent;
+            } catch(Throwable $err) {
+                error_log("Error with decoding json for inventory items in Lodges::getTent: ".$err->getMessage());
+                return $tent;
+            }
         }
 
-        public static function getLodgeLocation(int $id, string $type, int $userid): stdClass {
-            if (str_starts_with($type, "TENT"))
-                return self::getTent($id, $userid);
+        public static function getLodgeLocation(int $id, int $type, int $userid, string $guid=""): stdClass {
+            if ($type===1)
+                return self::getTent($id, $userid, $guid);
 
             $lodge = new stdClass();
 
-            if ($type!=="LODGE") {
+            if ($type!==0) {
+                error_log("it's false");
                 $lodge->success=false;
                 return $lodge;
             }

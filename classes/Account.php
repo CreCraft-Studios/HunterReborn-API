@@ -4,9 +4,10 @@
     require_once E_PROVIDERS;
 
     class Account {
-        public static function create(string $sub, Providers $provider, string $uuid): bool {
+        public static function create(#[SensitiveParameter] string $sub, Providers $provider, string $uuid): bool {
 
             try {
+                $hash_sub = hash_hmac("sha256", $sub, $_ENV["HMAC_KEY"]);
                 $defaults = json_decode(file_get_contents(CONFIGS."new_accounts.json"));
 
                 DB::begin_transaction();
@@ -18,7 +19,7 @@
             
                 DB::query("INSERT INTO profile_levels (user_id) VALUES (:user_id)", array(":user_id"=>$user_id));
 
-                DB::query("INSERT INTO account_providers (user_id, provider_id, pro_account_id) VALUES (:user_id, :provider_id, :pro_account_id)", array(":user_id"=>$user_id, ":provider_id"=>$provider->value, ":pro_account_id"=>$sub));
+                DB::query("INSERT INTO account_providers (user_id, provider_id, pro_account_id) VALUES (:user_id, :provider_id, :pro_account_id)", array(":user_id"=>$user_id, ":provider_id"=>$provider->value, ":pro_account_id"=>$hash_sub));
 
                 DB::commit();
                 return true;
@@ -29,10 +30,12 @@
             }
         }
 
-        public static function does_exist(string $sub, Providers $provider): array {
+        public static function does_exist(#[SensitiveParameter] string $sub, Providers $provider): array {
             try {
+                $hash_sub = hash_hmac("sha256", $sub, $_ENV["HMAC_KEY"]);
+                
                 DB::begin_transaction();
-                $result = DB::query("SELECT user_id, provider_id, pro_account_id FROM account_providers WHERE provider_id=:provider_id AND pro_account_id=:pro_account_id", array(":provider_id"=>$provider->value, ":pro_account_id"=>$sub));
+                $result = DB::query("SELECT user_id, provider_id, pro_account_id FROM account_providers WHERE provider_id=:provider_id AND pro_account_id=:pro_account_id", array(":provider_id"=>$provider->value, ":pro_account_id"=>$hash_sub));
                 DB::commit();
                 if ($result)
                     return array("success"=>true, "exist"=>true);
@@ -44,10 +47,11 @@
             }
         }
 
-        public static function login(string $sub, Providers $provider):bool {
+        public static function login(#[SensitiveParameter] string $sub, Providers $provider):bool {
             try {
+                $hash_sub = hash_hmac("sha256", $sub, $_ENV["HMAC_KEY"]);
                 DB::begin_transaction();
-                $userid = DB::query("SELECT user_id FROM account_providers WHERE provider_id=:pro_id AND pro_account_id=:account_id", array(":pro_id"=>$provider->value, ":account_id"=>$sub));
+                $userid = DB::query("SELECT user_id FROM account_providers WHERE provider_id=:pro_id AND pro_account_id=:account_id", array(":pro_id"=>$provider->value, ":account_id"=>$hash_sub));
                 if (!$userid)
                     return false;
 
@@ -76,9 +80,13 @@
         }
 
         public static function logout() {
+            $id = self::get_logged_in_user_id();
+            if (!$id)
+                return;
+
             try {
                 DB::begin_transaction();
-                DB::query("DELETE FROM login_sessions WHERE expire <= :time", array(":time"=>time()));
+                DB::query("DELETE FROM login_sessions WHERE user_id=:id", array(":id"=>$id));
                 setcookie("hr_ses_t", 0, [
                         "httponly"=>true,
                         "expires"=>time() - 3600,
@@ -127,15 +135,33 @@
             if (!$id)
                 return false;
 
-            try {
-                DB::begin_transaction();
-                DB::query("UPDATE profiles SET display_name=:name, hostname=:host WHERE user_id=:id AND display_name IS NULL", array(":name"=>$newName, ":host"=>strtolower($newName), ":id"=>$id));
-                DB::commit();
-            } catch(Throwable $err) {
-                error_log("Account::change_username exception {$err->getMessage()}");
-                DB::rollback();
-            }
+            DB::begin_transaction();
+            DB::query("UPDATE profiles SET display_name=:name, hostname=:host WHERE user_id=:id AND display_name IS NULL", array(":name"=>$newName, ":host"=>strtolower($newName), ":id"=>$id));
+            DB::commit();
             return true;
+        }
+
+        public static function delete(): bool {
+            $id = self::get_logged_in_user_id();
+            if (!$id)
+                return false;
+
+            try {
+                self::logout();
+
+                DB::begin_transaction();
+                DB::query("DELETE FROM account_providers WHERE user_id=:user_id AND is_banned=0", array(":user_id"=>$id));
+                DB::query("DELETE FROM gameserver_sessions WHERE user_id=:user_id", array(":user_id"=>$id));
+                DB::query("DELETE FROM game_sessions WHERE user_id=:user_id", array(":user_id"=>$id));
+                DB::query("DELETE FROM harvests WHERE user_id=:user_id", array(":user_id"=>$id));
+                DB::query("DELETE FROM profiles WHERE user_id=:user_id", array(":user_id"=>$id));
+                DB::commit();
+                return true;
+            } catch(Throwable $err) {
+                error_log("Account::delete Failed to delete profile exception: ".$err->getMessage());
+                DB::rollback();
+                return false;
+            }
         }
     }
 

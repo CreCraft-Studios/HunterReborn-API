@@ -1,6 +1,6 @@
 <?php
 
-    header("Access-Control-Allow-Origin: https://hunterreborn.crecraftstudios.com");
+    header("Access-Control-Allow-Origin: ".$_ENV["HOST"]);
     header("Access-Control-Allow-Credentials: true");
 
     if ($_SERVER["REQUEST_METHOD"] === "OPTIONS") {

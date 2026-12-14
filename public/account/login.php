@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Hunter Reborn</title>
+        <link rel="icon" type="image/png" href="<?php echo $_ENV["HOST"];?>/images/icon.png">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
         <script src="https://accounts.google.com/gsi/client" async defer></script>
     </head>
@@ -18,12 +19,15 @@
                     <div class="modal-body">
                         <center>
                             <p>Choose your sign in method<br>More providers will be added over time</p>
-                            <div id="g_id_onload" data-client_id="129361755722-83abi6ustisg0enhrlcdl3lp96hppcum.apps.googleusercontent.com" data-ux_mode="redirect" data-login_uri="https://api-hr.crecraftstudios.com/auth/google" data-auto_prompt="false">
-                            </div>
-                            <div class="g_id_signin" data-type="standard" data-size="large" data-theme="outline" data-text="continue_with" data-shape="rectangular" data-logo_alignment="left">
-                            </div>
+                            <?php
+                                if (!empty($_ENV["AUTH_GOOGLE_CLIENT_ID"]) && $_ENV["AUTH_GOOGLE_CLIENT_ID"]!==null) {?>
+                                <div id="g_id_onload" data-client_id="<?php echo $_ENV["AUTH_GOOGLE_CLIENT_ID"];?>" data-ux_mode="redirect" data-login_uri="<?php echo $_ENV["API"];?>/auth/google" data-auto_prompt="false">
+                                </div>
+                                <div class="g_id_signin" data-type="standard" data-size="large" data-theme="outline" data-text="continue_with" data-shape="rectangular" data-logo_alignment="left">
+                                </div>
+                                <?php } ?>
 
-                            <p>By creating an account you agree to the <a style="color: #f9370d;" href="https://hunterreborn.crecraftstudios.com/#terms" target="_blank" rel="noopener noreferrer">Terms of Use</a> and <a style="color: #f9370d;" href="https://hunterreborn.crecraftstudios.com/#privacy" target="_blank"  rel="noopener noreferrer">Privacy Policy</a></p>
+                            <p>By creating an account you agree to the <a style="color: #f9370d;" href="<?php echo $_ENV["HOST"];?>/#terms" target="_blank" rel="noopener noreferrer">Terms of Use</a> and <a style="color: #f9370d;" href="<?php echo $_ENV["HOST"];?>/#privacy" target="_blank"  rel="noopener noreferrer">Privacy Policy</a></p>
                         </center>
                     </div>
                 </div>

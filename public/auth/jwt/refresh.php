@@ -1,6 +1,4 @@
 <?php
-    
-
     header("Cache-Control: no-store");
 
     try {
@@ -8,12 +6,6 @@
         $json = json_decode($body, true, flags: JSON_THROW_ON_ERROR);
         if (!is_array($json) || array_is_list($json)) {
             http_response_code(400);
-            exit();
-        }
-
-        $apptoken = $json["application_token"] ?? null;
-        if ($apptoken===null || !is_string($apptoken) || $apptoken === ""){
-            http_response_code(500);
             exit();
         }
 

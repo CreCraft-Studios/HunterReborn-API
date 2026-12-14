@@ -27,11 +27,11 @@
 
     try {
         $changedItems = json_decode($changedItems, false, flags:JSON_THROW_ON_ERROR);
-        if (!is_array($changedItems) || !array_is_list($changedItems)) {
+        if (!is_object($changedItems)){
             http_response_code(400);
             echo json_encode([
                 "success"=>false,
-                "reason"=>"JSON not array",
+                "reason"=>"JSON not an object",
                 "code"=>400
             ]);
             exit();
@@ -146,11 +146,11 @@
                     $item->units = $units;
                 }
 
-                $item->metadata = $itemToChange->metadata;
+                if (property_exists($itemToChange, "metadata") && is_object($itemToChange->metadata))
+                    $item->metadata=$itemToChange->metadata;
 
                 if (property_exists($itemToChange, "direction") && is_object($itemToChange->direction)) {
-                    if (!is_object($itemToChange->direction)
-                    || !property_exists($itemToChange->direction, "x")
+                    if (!property_exists($itemToChange->direction, "x")
                     || !property_exists($itemToChange->direction, "y")
                     || !property_exists($itemToChange->direction, "z")) {
 
@@ -186,11 +186,10 @@
                     $item->position = $itemToChange->position;
                 }
 
-                if (property_exists($itemToChange, "remove_position"))
-                    unset($item->position);
-
-                if (property_exists($itemToChange, "remove_direction"))
-                    unset($item->direction);
+                if (property_exists($itemToChange, "remove") && is_array($itemToChange->remove)) {
+                    foreach($itemToChange->remove as $remove)
+                        unset($item->{$remove});
+                }
 
                 if (property_exists($itemToChange, "slot"))
                     $item->slot = $itemToChange->slot;

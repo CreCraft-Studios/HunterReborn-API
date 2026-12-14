@@ -27,12 +27,11 @@
 
     $item_id = isset($_POST["item_id"]) ? filter_var($_POST["item_id"], FILTER_VALIDATE_INT) : null;
     $amount = isset($_POST["amount"]) ? filter_var($_POST["amount"], FILTER_VALIDATE_INT) : null;
-    $item_index = isset($_POST["index"]) ? filter_var($_POST["index"], FILTER_VALIDATE_INT) : null;
 
-    if ($item_id===null || $amount===null || $item_index===null || $amount<1
-    || $item_id===false || $amount===false || $item_index===false) {
+    if ($item_id===null || $amount===null || $amount<1
+    || $item_id===false || $amount===false) {
         http_response_code(400);
-        echo '{"success": false, "reason": "Missing need POST data"}';
+        echo '{"success": false, "reason": "Missing needed POST data"}';
         exit();
     }
 
@@ -44,14 +43,14 @@
 
     try {
         $items = json_decode(file_get_contents(JSON."items.json"), false, 20, JSON_THROW_ON_ERROR);
-        if (!isset($items[$item_index])) {
+        if (!property_exists($items, "I_$item_id")) {
             http_response_code(400);
-            echo '{"success":false,"reason":"Invalid index"}';
+            echo '{"success":false,"reason":"Invalid item id"}';
             exit();
         }
 
 
-        $item = $items[$item_index];
+        $item = $items->{"I_$item_id"};
 
         if ($item===null || $item->id!=$item_id) {
             http_response_code(400);
@@ -97,11 +96,12 @@
         $balance -= $price;        
 
             $ownedColumns = [
-                    92=>"own_dog_gps_collar_01",
+                    92=>"own_upgrade_capacity",
                     178=>"own_small_item_pouch_01",
                     179=>"own_small_item_pouch_02",
                     180=>"own_small_item_pouch_03",
                     181=>"own_small_weapon_holster_01",
+                    674=>"own_dog_gps_collar_01",
                     782=>"own_waterfowl_caller_necklace"
             ];
             
@@ -120,6 +120,7 @@
             if (!is_object($ownedItems))
                 throw new RuntimeException("Invalid inventory format");
 
+            $newItem = (object)[];
             foreach($ownedItems as $key => $invItem) {
                 if ($invItem->item_id === $item->id) {
                     if ($item->canOwnMultiple) {
@@ -145,6 +146,21 @@
                             "success"=>true,
                             "balance"=>$balance
                         ]);
+
+                        $hunt = DB::query("SELECT session FROM game_sessions WHERE user_id=:user_id", array($userid));
+                        if (!empty($hunt)) {
+                            $hunt = $hunt[0]["session"];
+                            require_once HTTP_GAME_SERVER;
+
+                            $result = HTTPGameServer::send_post("api_server/add_item", ["x-session: $hunt"], ["item"=>$newItem]);
+                            if ($result["code"]===404) {
+                                DB::begin_transaction();
+                                DB::query("DELETE FROM gameserver_sessions WHERE user_id=:user_id", array(":user_id"=>$userid));
+                                DB::query("DELETE FROM game_sessions WHERE user_id=:user_id", array(":user_id"=>$userid));
+                                DB::commit();
+                            }
+                        }
+
                         exit();
                     } else {
                         DB::rollback();
@@ -180,6 +196,20 @@
                 "success"=>true,
                 "balance"=>$balance
             ]);
+
+            $hunt = DB::query("SELECT session FROM game_sessions WHERE user_id=:user_id", array($userid));
+                        if (!empty($hunt)) {
+                            $hunt = $hunt[0]["session"];
+                            require_once HTTP_GAME_SERVER;
+
+                            $result = HTTPGameServer::send_post("api_server/add_item", ["x-session: $hunt"], ["item"=>$newItem]);
+                            if ($result["code"]===404) {
+                                DB::begin_transaction();
+                                DB::query("DELETE FROM gameserver_sessions WHERE user_id=:user_id", array(":user_id"=>$userid));
+                                DB::query("DELETE FROM game_sessions WHERE user_id=:user_id", array(":user_id"=>$userid));
+                                DB::commit();
+                            }
+                        }
             exit();
 
     }
@@ -194,7 +224,7 @@
 
     function generate_random_guid(stdClass $ownedItems): string {
         do {
-            $id = random_int(4, 4294967295);
+            $id = random_int(5, 4294967295);
         } while(does_exist($id, $ownedItems));
 
         return (string)$id;

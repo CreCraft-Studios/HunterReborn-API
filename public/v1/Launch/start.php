@@ -24,17 +24,17 @@
     }
 
     $startLocation = filter_var($_POST['start'] ?? null, FILTER_VALIDATE_INT);
-    $locationType = $_POST['loctype'] ?? null;
+    $locationType = filter_var($_POST['loctype'] ?? null, FILTER_VALIDATE_INT);
     $reserve = filter_var($_POST['reserve'] ?? null, FILTER_VALIDATE_INT);
     $time = filter_var($_POST['time'] ?? null, FILTER_VALIDATE_INT);
     $loadoutId = filter_var($_POST['loadout_id'] ?? null, FILTER_VALIDATE_INT);
-
-    if ($startLocation===false || $locationType === false || $reserve===false || $time===false||$loadoutId===false || !is_string($locationType)) {
+    $guid = $_POST["guid"] ?? "";
+    if ($startLocation===false || $locationType === false || $reserve===false || $time===false||$loadoutId===false || !is_int($locationType)) {
         http_response_code(400);
         exit();
     }
 
-    if ($locationType!=="LODGE" && !str_starts_with($locationType, "TENT")) {
+    if ($locationType!==0 && $locationType!==1) {
         http_response_code(400);
         exit();
     }
@@ -43,11 +43,10 @@
     $session->access_token = bin2hex(random_bytes(32));
     $session->refresh_token = bin2hex(random_bytes(32));
     $session->session = bin2hex(random_bytes(20));
-
-    $lodge = Lodges::getLodgeLocation($startLocation, $locationType, $userid);
+    $lodge = Lodges::getLodgeLocation($startLocation, $locationType, $userid, $guid);
 
     if (!$lodge->success) {
-        http_response_code(400);
+        http_response_code(404);
         exit();
     }
 
@@ -57,8 +56,10 @@
         private static function clear_hunt(int $userid): bool {
             try {
                 $uuid = DB::query("SELECT uuid FROM profiles WHERE user_id=:id", array(":id"=>$userid));
-                if (empty($uuid))
+                if (empty($uuid)) {
+                    error_log("Failed to find user uuid to delete current game session");
                     return false;
+                }
 
                 $uuid = $uuid[0]["uuid"];
 
@@ -73,7 +74,6 @@
                 DB::query("DELETE FROM gameserver_sessions WHERE user_id=:id", array(":id"=>$userid));
                 DB::query("DELETE FROM game_sessions WHERE user_id=:id", array(":id"=>$userid));
                 DB::commit();
-
                 return true;
             } catch(Throwable $err) {
                 error_log("Exception when clearing hunt: ".$err->getMessage());

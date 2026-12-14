@@ -177,42 +177,22 @@ COLLATE=utf8mb4_general_ci;",
   DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",
 
-  "CREATE TABLE IF NOT EXISTS tents (
-    tent_id INT(11) UNSIGNED NOT NULL,
-    user_id INT(11)UNSIGNED NOT NULL,
-    x INT(11) NOT NULL,
-    y INT(11) NOT NULL,
-    z INT(11) NOT NULL,
-    dir_x INT(11) NOT NULL,
-    dir_y INT(11) NOT NULL,
-    dir_z INT(11) NOT NULL,
-
-    PRIMARY KEY (tent_id),
-    UNIQUE KEY uq_tents (tent_id),
-
-    CONSTRAINT fk_tents_user_id
-        FOREIGN KEY (user_id)
-        REFERENCES profiles (user_id)
-        ON UPDATE CASCADE
-        ON DELETE CASCADE
-  ) ENGINE=InnoDB
-  DEFAULT CHARSET=utf8mb4
-  COLLATE=utf8mb4_general_ci;",
-
   "CREATE TABLE IF NOT EXISTS `account_providers` (
     id INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
-    user_id INT(11) UNSIGNED NOT NULL,
+    user_id INT(11) UNSIGNED DEFAULT NULL,
     provider_id TINYINT(11) UNSIGNED NOT NULL,
     pro_account_id VARCHAR(255) NOT NULL,
+    is_banned TINYINT(1) NOT NULL DEFAULT 0,
 
     PRIMARY KEY (id),
     UNIQUE KEY uq_id (provider_id, pro_account_id),
+    KEY `idx_user_id` (`user_id`),
 
     CONSTRAINT uq_account_providers_user_id
         FOREIGN KEY (user_id)
         REFERENCES profiles (user_id)
         ON UPDATE CASCADE
-        ON DELETE CASCADE
+        ON DELETE SET NULL
   ) ENGINE=InnoDB
   DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_general_ci;",

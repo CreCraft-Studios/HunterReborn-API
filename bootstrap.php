@@ -19,12 +19,12 @@
 
     define("GOOGLE", __DIR__.'/libs/google/vendor/autoload.php');
 
-    /*foreach($_SERVER as $k => $v) {
+    foreach($_SERVER as $k => $v) {
         if (str_starts_with($k, "HUNTER_")) {
             $key = substr($k, strlen("HUNTER_"));
             $_ENV[$key] = $v;
         }
-    }*/
+    }
 
     if (empty($_ENV["MYSQL_HOST"]) || empty($_ENV["MYSQL_DATABASE"]) || empty($_ENV["MYSQL_USERNAME"])) {
         http_response_code(500);
@@ -44,6 +44,18 @@
     if (empty($_ENV["JWT_PRIVATE"]) || empty($_ENV["JWT_PUBLIC"])) {
         http_response_code(500);
         echo "JWT not configured";
+        exit();
+    }
+
+    if (empty($_ENV["HMAC_KEY"])) {
+        http_response_code(500);
+        echo "HMAC not configured";
+        exit();
+    }
+
+    if (empty($_ENV["HOST"]) || empty($_ENV["API"]) || empty($_ENV["STATIC"])) {
+        http_response_code(500);
+        echo "HOST and API not configured";
         exit();
     }
 ?>
