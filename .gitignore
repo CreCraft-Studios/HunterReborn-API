@@ -5,3 +5,6 @@ public/client.html
 public/client-backup.html
 public/dev.php
 public/json/old_items.json
+
+bootstrap.php
+public/.htaccess
