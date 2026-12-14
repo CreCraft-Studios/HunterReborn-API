@@ -18,7 +18,7 @@ Hunter Reborn is separated into independently maintained components.
 |---|---|
 | [Hunter Reborn Website](https://github.com/CreCraft-Studios/HunterReborn-Website) | Static frontend website. |
 | **Hunter Reborn API** | Backend API responsible for website and account-related services (this repository). |
-| Hunter Reborn Game Server | Backend services responsible for communicating with the original theHunter Classic game client and providing game functionality. |
+| [Hunter Reborn Game Server](https://github.com/CreCraft-Studios/HunterReborn-Gameserver) | Backend services responsible for communicating with the original theHunter Classic game client and providing game functionality. |
 | [Hunter Reborn Launcher](https://github.com/CreCraft-Studios/HunterRebornLauncher) | Windows application used to launch and connect the original game client. |
 | [Hunter Reborn News](https://github.com/CreCraft-Studios/HunterReborn) | Hosts the JSON files used by the news window. |
 
