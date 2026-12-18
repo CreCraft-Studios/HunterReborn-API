@@ -64,7 +64,7 @@
                 setcookie("hr_ses_t", $token, [
                     "httponly"=>true,
                     "expires"=>$expire,
-                    "secure"=>false,
+                    "secure"=>true,
                     "samesite"=>"Lax",
                     "path"=>"/"
                 ]);
@@ -90,7 +90,7 @@
                 setcookie("hr_ses_t", 0, [
                         "httponly"=>true,
                         "expires"=>time() - 3600,
-                        "secure"=>false,
+                        "secure"=>true,
                         "samesite"=>"Lax",
                         "path"=>"/"
                     ]);
