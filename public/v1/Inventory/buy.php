@@ -224,7 +224,7 @@
 
     function generate_random_guid(stdClass $ownedItems): string {
         do {
-            $id = random_int(5, 4294967295);
+            $id = random_int(5, 2147483647);
         } while(does_exist($id, $ownedItems));
 
         return (string)$id;
